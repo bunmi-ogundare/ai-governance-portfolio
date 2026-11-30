@@ -1,5 +1,7 @@
 # AI Governance Portfolio — HireFlow AI
 
+**Read it as plain text here: [hireflow-ai-portfolio.txt](hireflow-ai-portfolio.txt) — the full portfolio, Govern, Map, Measure and Manage, written out in plain text. The PDF version is also in this repo.**
+
 **By Bunmi Ogundare, QA and System Test Engineer moving into AI governance and compliance**
 
 ## What this is
@@ -33,7 +35,9 @@ Recommendation: **conditional no-go** — pilot in one department only, with eve
 
 ## How to read it
 
-Read the PDF in this repo: `ai-governance-nist-rmf-portfolio-hireflow.pdf` (19 pages).
+Start with the plain-text version: `hireflow-ai-portfolio.txt` — the full 19-page portfolio, written out in plain text so you can read it straight through on GitHub.
+
+The PDF version is also here: `ai-governance-nist-rmf-portfolio-hireflow.pdf` (19 pages).
 
 It ends with a traceability chain — risk → metric → test → result → decision → monitoring — for three risks, plus a skills coverage map and interview talking points.
 

@@ -2,7 +2,7 @@
 
 **Read it as plain text here: [hireflow-ai-portfolio.txt](hireflow-ai-portfolio.txt) — the full portfolio, Govern, Map, Measure and Manage, written out in plain text. The PDF version is also in this repo.**
 
-**By Bunmi Ogundare, QA and System Test Engineer moving into AI governance and compliance**
+**By Bunmi Ogundare, AI governance and compliance Manager**
 
 ## What this is
 

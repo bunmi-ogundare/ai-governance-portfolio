@@ -2,7 +2,7 @@
 
 **Read it as plain text here: [hireflow-ai-portfolio.txt](hireflow-ai-portfolio.txt) — the full portfolio, Govern, Map, Measure and Manage, written out in plain text. The PDF version is also in this repo.**
 
-**By Bunmi Ogundare, AI governance and compliance Manager**
+**By Bunmi Ogundare, QA and System Test Engineer moving into AI governance and compliance**
 
 ## What this is
 
@@ -44,3 +44,15 @@ It ends with a traceability chain — risk → metric → test → result → de
 ## My background
 
 I am a QA and System Test Engineer. This portfolio shows how I transfer that testing mindset — test strategy, edge cases, traceability and release gates — into AI governance: evaluation plans, risk assessments and obligation-to-control work.
+
+## Second portfolio piece — Risk Tiering: The 12 Generative AI Risk Areas
+
+**Read it as plain text here: [risk-tiering-12-areas.txt](risk-tiering-12-areas.txt) — the full risk tiering portfolio, written out in plain text. The PDF version is also in this repo: `ai-governance-risk-tiering-12-areas.pdf` (20 pages).**
+
+A second fictional worked example, using one real-world scenario throughout: **ShopAssist AI**, a generative AI customer assistant at **Northgate Retail Ltd**, a fictional UK retailer with 120 stores plus an online shop. It answers shoppers' questions, drafts replies for agents to check and send, summarises customer reviews, and helps staff as a copilot.
+
+It tiers all **12 generative AI risk areas in the NIST Generative AI Profile (NIST AI 600-1)** — CBRN, confabulation, dangerous / violent / hateful content, data privacy, environmental impacts, harmful bias and homogenisation, human-AI configuration, information integrity, information security, intellectual property, obscene / degrading / abusive content, and value chain and component integration — each with what it is, how it shows up in ShopAssist AI, a concrete example, likelihood and impact, its tier and why, controls, residual tier, and testing and monitoring.
+
+**Headline result: 6 High, 4 Medium, 2 Low, and none Critical.** The six High risks are confabulation, data privacy, harmful bias, human-AI configuration, information integrity, and information security. The system is Limited risk under the EU AI Act (Article 50 transparency duties), but High internally for the customer-facing uses — so the decision is a **conditional GO**, with six evidenced conditions, release-gate tests, monitoring and stop rules.
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.

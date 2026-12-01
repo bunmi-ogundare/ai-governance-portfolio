@@ -1,0 +1,208 @@
+
+DATA GOVERNANCE POLICY
+
+A company-ready policy for AI and data generally, with a worked example
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0  |  Next review: June 2026
+
+This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, presented to show how I govern data in practice. It is not work done for a real employer, and it is not legal advice. Where a decision matters for a real system, check the law and the Information Commissioner's guidance, and take advice from your Data Protection Officer.
+
+How I use this document: Part A is the policy itself — the rules I would expect any organisation I work for to adopt and follow. Part B is a short fictional worked example showing the policy in use, including a request I approved and a request I refused, so a reader can see the policy doing real work rather than sitting on a shelf.
+
+
+CONTENTS
+
+Part A — The Data Governance Policy
+1. Purpose and scope
+2. Data principles
+3. Lawful basis and purpose limitation
+4. Data quality and provenance
+5. Training-data approval
+6. Retention and deletion
+7. Access and security
+8. Special category data
+9. Data sharing and transfers
+10. Roles and responsibilities
+11. Breaches
+12. Review
+Part B — Worked example: reusing customer data to train a model (fictional)
+What I would say about this document in an interview
+Document control
+
+
+PART A — THE DATA GOVERNANCE POLICY
+
+
+1. Purpose and scope
+
+I wrote this policy because data governance is what makes AI governance possible. An AI system is only as lawful, fair and reliable as the data underneath it. If the data is collected without a basis, kept for too long, shared without control, or of poor quality, no amount of model testing will fix the system built on it.
+
+This policy applies to all personal data the organisation holds or processes — in AI systems and everywhere else — and to all staff, contractors and vendors who handle that data on our behalf. It applies from the moment data is collected to the moment it is deleted. It covers structured data (databases, spreadsheets, CRM records), unstructured data (emails, call recordings, documents, images) and data created by AI systems themselves, including inferences, scores and generated content.
+
+This policy works alongside the organisation's AI policy, its AI use-case intake process, its DPIA process and its information security policy. Where they overlap, the stricter rule applies. If this policy and a vendor's terms disagree, this policy wins for our data — and if a vendor cannot accept that, I do not approve the vendor.
+
+
+2. Data principles
+
+I expect every use of data in the organisation to meet the UK GDPR principles, and I test each one in practice, not just on paper:
+
+- Lawfulness, fairness and transparency: data is processed on a lawful basis, people are told what happens to their data in plain language, and nothing is done with data that a reasonable person would find surprising.
+- Purpose limitation: data collected for one purpose is not reused for a different, incompatible purpose without a new lawful basis and, where needed, new transparency.
+- Data minimisation: we collect only the data we need for the stated purpose — no 'just in case' fields, no bulk copying of whole databases into a training set.
+- Accuracy: data is kept accurate and up to date; where data is wrong, it is corrected or deleted promptly, and downstream systems that used it are told.
+- Storage limitation: data is kept only as long as needed for its purpose, then deleted or anonymised — including data in logs, backups and model training sets, so far as that is technically possible.
+- Integrity and confidentiality: data is protected by appropriate technical and organisational measures — access control, encryption, logging and training.
+- Accountability: we can evidence all of the above: records, decisions, approvals and tests, kept and available to show to a regulator, an auditor or an affected person.
+My rule of thumb, which I use in every review: if I cannot explain, in one paragraph, why we hold a piece of data, on what basis, for what purpose and for how long, we should not hold it.
+
+
+3. Lawful basis and purpose limitation
+
+Every purpose needs its own lawful basis, recorded before the processing starts. Training a model is processing. Operating a model is processing. Monitoring a model is processing. 'We already hold this data' is not a lawful basis for a new purpose — it is a reason to ask the question, not an answer to it.
+
+I record, for each dataset and each purpose: the lawful basis (consent, contract, legal obligation, vital interests, public task or legitimate interests), the purpose in plain language, and the evidence for the basis. Where I rely on legitimate interests, I complete and file a written balancing test: what is the legitimate interest, is the processing necessary for it, and do the individual's interests override it? If the test is close, I do not proceed without advice from the Data Protection Officer.
+
+Purpose changes are treated as new processing. If a team wants to use data collected for billing to train a marketing model, or data collected for support calls to train a chatbot, that is a new purpose: it needs a new basis, new transparency to the people affected, and — where the risk is high — a DPIA. I stop such reuse at intake if those steps have not been done. The worked example in Part B shows exactly that decision.
+
+Consent, where it is used, must be freely given, specific, informed and unambiguous, and as easy to withdraw as it was to give. I never use consent as the basis where the person has no real choice — for example, an employee asked to consent to workplace monitoring — because consent given under pressure is not valid consent, and a system built on it will fail when challenged.
+
+
+4. Data quality and provenance
+
+Poor data is a governance failure, not just a quality issue. A model trained on out-of-date, unrepresentative or mislabelled data will produce out-of-date, unrepresentative or wrong outputs — and under the EU AI Act, data governance is a legal duty for high-risk systems (Article 10). I therefore require, for every dataset used in an AI system:
+
+- Provenance: where the data came from, who collected it, under what terms, and what licence or permission covers its use. Every dataset has a source register entry. If I cannot trace a dataset's origin, I do not approve it for use.
+- Relevance and representativeness: the data must be relevant to the purpose and representative of the people the system will affect. Training data from another country, another decade or another population is flagged and tested, not assumed to transfer.
+- Bias examination: training, validation and test data are examined for bias before use — including proxy variables that stand in for a protected characteristic, such as a postcode standing in for ethnicity, or 'recent continuous employment' standing in for age. I record what was checked, what was found and what was done about it.
+- Accuracy and completeness: known errors, gaps and duplicates are documented, with their likely effect on the system. Data is not silently 'cleaned' in a way that changes who is represented.
+- Labelling and versioning: datasets are versioned, with a record of what changed, when and by whom — the same discipline I apply to code and to test data in QA. If I cannot reproduce the dataset a model was trained on, I cannot re-test the model.
+Test data gets the same treatment as production data. I do not use live personal data in a test environment unless there is no alternative, and if I must, it is masked or minimised, access is limited, and it is deleted when the test is done. Production data copied into a test system is a breach waiting to happen.
+
+
+5. Training-data approval
+
+No dataset is used to train, fine-tune or evaluate a model until it has been approved under this policy. Approval is a recorded decision, not a conversation. I approve training data only when I can answer yes to all of these:
+
+- The source and licence are recorded, and the licence permits this use.
+- The lawful basis for training is recorded, and people have been told — in the privacy notice — that their data may be used this way.
+- Special category data has been identified, and the extra condition for it is recorded (see Section 8).
+- The data has been examined for bias and representativeness, and the findings are recorded.
+- Data minimisation has been applied: only the fields needed for training are included.
+- Retention for the training set is set, including what happens to the data if the model is retired.
+- Where a vendor supplies the model, the vendor has confirmed in writing what data it was trained on, whether our data will be used to train its models, and how to opt out.
+I refuse training-data requests that fail any of these, or I approve them with conditions and a date — for example, 'approved for a curated, consented sample of 500 conversations, not the full call archive'. A conditional approval is a normal outcome, not a failure. Part B shows both an approval and a refusal from the same policy.
+
+One risk I always check: data put into a model does not come back out cleanly. It can shape outputs, appear in logs, and in some cases be partly memorised by the model, and it is very hard to remove afterwards. So the decision that matters is the one made before data goes in — what goes in, why, and on what basis. Deletion requests that touch a trained model are handled by a documented process (see Section 6), and I am honest with the person about what can and cannot be removed.
+
+
+6. Retention and deletion
+
+Every dataset, log and training set has a retention period, set when it is created and recorded in the AI inventory. The periods I use as defaults — to be adjusted per system and recorded with reasons — are:
+
+Data type | Default retention | Notes
+Customer / applicant inputs (forms, CVs, applications) | For the life of the purpose, then delete | Delete promptly once the decision is made, unless a legal retention duty applies.
+AI outputs (scores, rankings, decisions) | 12 months from the decision | Long enough to handle challenges and appeals; then delete or anonymise.
+Logs (who accessed what, when) | 12 months | Kept for audit and incident investigation; access is itself logged.
+Training and test datasets | For the life of the model version, then review | Retrain or retire the set with the model; record what was deleted and when.
+Call recordings and transcripts | 90 days, unless needed for a live case | Do not keep 'for training' by default — training use needs its own approval (Section 5).
+Backups | Next backup cycle after deletion | Deletion takes effect when the backup is replaced; this is recorded, not left vague.
+
+When the retention period ends, data is deleted or anonymised — including in backups, where deletion takes effect on the next backup cycle, and in logs. Deletion is tested, not assumed: I periodically ask for a record to be deleted and check that it is gone from every system that held it, including vendor systems. A retention rule that nobody tests is a wish, not a control.
+
+Subject access, erasure and correction requests are answered completely and honestly, including what is held in logs and what the model has inferred about the person. If data baked into model weights cannot be deleted like a database row, I say so plainly, explain what was done instead (for example, minimising what entered training, suppressing the affected outputs, and retraining without the data), and record the reasoning. I never tell a person their data has been deleted when it has not.
+
+
+7. Access and security
+
+Access to personal data is limited to named roles, on a need-to-know basis, and is logged. Staff access is reviewed regularly, and access is removed promptly when someone changes role or leaves. Shared logins are not permitted. Access to training datasets and to model outputs that contain personal data is treated the same way as access to the source data — it is not a lower bar because the data has passed through a model.
+
+Personal data is encrypted in transit and at rest, and pseudonymised or anonymised wherever the purpose allows it. Laptops and removable media are encrypted. Staff are trained — not once, but regularly — on handling personal data, on recognising a breach, and on the specific rule that matters most in practice: do not paste personal data, customer text or confidential material into an unapproved AI tool. That single habit is where most AI data incidents I have seen begin.
+
+Vendors and processors are checked before they receive data, and monitored afterwards. I require a contract that sets out what the vendor may and may not do with our data — in particular, whether it may use our data to train its models — and I check the vendor's security claims rather than taking them on trust. If a vendor changes its terms, its sub-processors or its model, I treat that as a change to be reviewed, not as background noise.
+
+
+8. Special category data
+
+Special category data — health, racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic data, biometric data used to identify a person, sex life or sexual orientation, and criminal convictions data — needs a lawful basis and an extra condition under Article 9 of UK GDPR, plus extra care in practice. AI has a habit of creating special category data that nobody meant to collect: a model that predicts health risk, pregnancy, religion or financial difficulty from ordinary-looking inputs has created special category inferences, with full legal weight.
+
+My rules for special category data: identify it before collection, not after; record the Article 9 condition; minimise it — if the purpose can be achieved without it, do not collect it; limit who can see it; and never infer it as a by-product without a recorded decision that the inference is necessary, lawful and communicated to the people affected. Where a system might infer special category data, I flag that in the DPIA and in the inventory, and I test for it — because an inference nobody listed is an inference nobody governed.
+
+
+9. Data sharing and transfers
+
+Personal data is shared only where there is a lawful basis, a recorded purpose, and — for sharing with a vendor or partner — a contract that limits what the recipient may do with it. Sharing is minimised: share the fields needed, not the whole record. Every regular sharing arrangement is listed in the inventory and in the records of processing, with the recipient, the purpose and the legal mechanism.
+
+Transfers outside the UK are checked before they happen. I record where data is stored and processed, including whether a vendor processes it overseas, and I confirm the transfer mechanism (for example, an adequacy decision, standard contractual clauses, or an international data transfer agreement) before the data moves. If a vendor cannot tell me where data is processed, I do not approve the transfer. A model provider whose processing sits partly outside the UK is a transfer, even if the user never sees it.
+
+
+10. Roles and responsibilities
+
+Role | Responsibilities under this policy
+Accountable director | Owns this policy; signs off high-risk processing; owns residual risk.
+Data Protection Officer (DPO) | Advises on lawful basis, DPIAs and breaches; must be consulted on DPIAs; is the contact for the ICO.
+Data and AI Compliance Manager (me) | Applies this policy day to day; approves training data; maintains the inventory; tests deletion and access.
+Data owner (named per dataset) | Accountable for a dataset's provenance, quality, retention and deletion.
+System owner (named per AI system) | Accountable for the system's data, controls and review dates.
+All staff and contractors | Follow this policy; report breaches immediately; do not paste personal data into unapproved AI tools.
+Vendors / processors | Handle our data only as contracted; tell us of changes, sub-processors and incidents.
+
+Every dataset and every AI system has a named data owner. 'Owned by the team' means owned by nobody. The data owner is accountable for the dataset's provenance, quality, retention and deletion, and for answering when a regulator or an affected person asks about it.
+
+
+11. Breaches
+
+A personal data breach — data lost, stolen, accessed without authority, or sent to the wrong person — is reported immediately to the Data Protection Officer, and never hidden, minimised or 'fixed quietly'. I treat an AI-related breach the same way as any other: a model output that reveals personal data it should not have, a training set shared with the wrong vendor, or personal data pasted into an unapproved tool are all breaches, and all are reported the same day.
+
+The DPO assesses the risk to individuals and decides, within the legal timescales, whether the breach must be reported to the ICO (within 72 hours of becoming aware, where required) and whether the affected people must be told. I keep a breach log: what happened, when, what data was involved, who was affected, what was done, and what changed afterwards. The log is reviewed regularly, because the same breach twice is a governance failure, not bad luck.
+
+
+12. Review
+
+I review this policy at least annually, and whenever the law, ICO guidance, our systems or our vendors change. The next review date is in Document control. A policy that is not reviewed becomes wrong quietly — the law moves, the vendor's terms move, and the organisation's data moves, and the policy must move with them.
+
+Compliance with this policy is checked, not assumed. I check it through DPIAs, inventory reviews, vendor reviews, access reviews and deletion tests — the same evidence I would show an auditor. A breach of this policy is reported to the Data Protection Officer and to the accountable director, and the fix is tracked until it is closed.
+
+
+PART B — WORKED EXAMPLE: REUSING CUSTOMER DATA TO TRAIN A MODEL (FICTIONAL)
+
+The organisation, people and figures in this worked example are fictional. ShopWell Ltd does not exist. I completed this example as a portfolio worked example, using the policy in Part A, to show how I apply data governance in practice — including the parts where I said no.
+
+
+The request
+
+ShopWell is a fictional retailer with a loyalty-card scheme and a support centre that records calls 'for quality and training'. In November 2025 its marketing team asked to use two datasets to build a personalised recommendation engine: (1) five years of loyalty-card purchase history for 120,000 customers, and (2) three years of recorded support calls — around 40,000 calls, with transcripts. The team said the data was 'already held', so no new approval was needed.
+
+
+What I checked, and what I found
+
+- Purpose and lawful basis (Sections 2–3): the loyalty data had been collected for running the scheme and for billing — not for building a recommendation engine. That was a new purpose, needing a new basis and new transparency. The call recordings had been collected 'for quality' — training a model on them was also a new purpose. 'We already hold it' was not a lawful basis for either dataset.
+- Inferences (Sections 2 and 8): assembled together, the purchase history would let the model infer health, pregnancy, religion and household composition — special category inferences, created from ordinary-looking inputs. Nobody had listed 'inference' in any data inventory. The call transcripts included names, addresses, payment problems, complaints about illness and bereavement, and staff side-comments never meant to be used as training data.
+- Provenance and quality (Section 4): the purchase data was accurate and well labelled. The call transcripts were not: they were uncurated, included data about third parties mentioned on calls, and had no consent record for training use.
+- Vendor and transfers (Sections 7 and 9): the model would be built on a vendor platform whose standard terms allowed it to retain prompts for 18 months and use 'de-identified service data' to improve its models, with processing partly outside the UK. No transfer mechanism had been recorded, and nobody had asked the vendor whether our data would train its models.
+- Retention (Section 6): no retention period had been set for either dataset for this purpose, and the call recordings had simply been kept — three years and counting.
+
+My decisions
+
+Request | Decision | Reason and conditions
+Loyalty-card purchase history for recommendations | Approved, with conditions | Lawful basis: legitimate interests, with a written balancing test. Conditions: use only non-sensitive purchase categories; customers can switch personalisation off in one click; no recommendation may reveal an inference; logs kept 6 months, not 12.
+Support-call transcripts to train a chatbot | Refused | No comfortable lawful basis for training on real transcripts; special category data throughout; no consent record; vendor terms would have allowed retention and reuse. Approved instead: a curated set of synthetic and consented example conversations.
+
+I recorded both decisions, with reasons, in the intake record and the AI inventory, and I told the marketing team in writing. The refused request was not a failure — it was the policy working. The team rebuilt the proposal on the approved basis, and the recommendation engine launched on narrowed, lawful data with an easy opt-out. Six months later, personalisation was popular, the opt-out rate was low, and no complaint about an inference being revealed had been upheld. When marketing later proposed adding pharmacy categories back in, I reopened the assessment and said no again, citing the original balancing test — a ten-minute conversation, because the decision had been written down the first time.
+
+
+WHAT I WOULD SAY ABOUT THIS DOCUMENT IN AN INTERVIEW
+
+If an interviewer asks me how I govern data, I start with this policy, because it is where AI governance meets the ground. I would explain that data governance is decided early — what goes into a model, why, and on what basis — long before anyone asks about deletion, because data put into a model is very hard to take back out. I would talk through the ShopWell example: the new-purpose problem, the special category inferences nobody had listed, and the vendor terms that would have let our data train someone else's model. And I would finish with the habit that ties it together: if I cannot explain in one paragraph why we hold a piece of data, on what basis, for what purpose and for how long, we should not hold it.
+
+
+DOCUMENT CONTROL
+
+Field | Detail
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Owner | Data and AI Compliance Manager
+Approved by | Accountable Director — signature and date on file
+Next review | June 2026
+Applies to | All staff, contractors and vendors handling personal data, and all AI systems
+Related documents | AI Policy and Acceptable Use; AI Use Case Intake Form; AI Inventory Record; DPIA template; AI Governance Framework and Operating Model

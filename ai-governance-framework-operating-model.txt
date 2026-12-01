@@ -1,0 +1,147 @@
+AI Governance Framework and Operating Model
+How I govern artificial intelligence in an organisation —
+from first proposal to retirement
+Bunmi Ogundare, Data and AI Compliance Manager
+December 2025
+
+This is portfolio work, not work done for a real employer. All organisations, people, systems and figures in this document are fictional worked examples, created to show how I apply AI governance in practice. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first.
+
+Contents
+1. Purpose of this framework
+2. Principles I govern by
+3. Roles and responsibilities
+4. Governance bodies and decision rights
+5. The AI lifecycle — from proposal to retirement
+6. Risk appetite and risk tiering
+7. Registers, records and evidence
+8. Vendor and third-party governance
+9. Training, AI literacy and culture
+10. Reporting, monitoring and assurance
+11. Review, change and retirement
+12. Worked example — a proposal travels through the framework
+Appendix A — RACI table
+Appendix B — Document control
+1. Purpose of this framework
+I wrote this framework so that any organisation I work in can answer four questions about every AI system it uses: what is it, why are we using it, what could it do to people, and who decided it was acceptable? If an organisation cannot answer those four questions, it is not governing its AI — it is hoping.
+The framework covers every use of AI in the organisation: systems we build, systems we buy, systems embedded in software we already use, and free tools staff bring in themselves. It applies from the first idea to the day a system is switched off. It is written to work alongside the law — the EU AI Act, UK GDPR and the Data Protection Act 2018, the Data (Use and Access) Act 2025, the Equality Act 2010 and sector rules — and alongside the standards I use every day: the NIST AI Risk Management Framework (Govern, Map, Measure, Manage) and ISO/IEC 42001.
+I designed it to be proportionate. A spam filter does not need the same treatment as a CV screener. The framework sorts systems by risk and then applies effort where the harm could be greatest. That is the single most important design choice in it, and it runs through every section that follows.
+2. Principles I govern by
+I apply seven principles to every AI decision. They are not slogans — each one has a test I can run, and a record I can show.
+The question is never only 'does it work?' but 'what happens to the person affected if it is wrong?' Harms are written from the affected person's point of view.People first. 
+Every system must have a lawful basis, respect equality law, and be tested for bias across the groups it affects before it goes live.Lawful and fair. 
+People must know when they are dealing with AI, what it does with their data, and how to challenge a decision it makes.Transparent. 
+A named person owns every system. Automation never owns a decision — a person does, and that person can be asked to explain it.Human accountability. 
+'We tested it' means nothing without the test, the result, the date and the name of the person who ran it. If it is not written down, it did not happen.Evidence, not assertion. 
+High-risk systems get the full control set. Low-risk systems get a light touch. Effort follows risk, not paperwork for its own sake.Proportionate. 
+Models drift, data changes, vendors update their systems. Governance is a loop — measure, review, adjust — not a one-off approval.Always improving. 
+3. Roles and responsibilities
+Governance fails when everyone is responsible and no one is accountable. In my framework every AI system has one named owner, and every governance duty has one named role. The roles below are the minimum I expect in a mid-sized organisation; in a smaller one, one person may hold more than one role — but the duties must still be named, and the person holding two roles must not sign off their own work.
+
+4. Governance bodies and decision rights
+I keep the structure deliberately light: two bodies, with clear decision rights, so that decisions happen in days, not months.
+4.1 AI Governance Group (monthly)
+Chaired by me, with the DPO, HR, IT/security, procurement and a rotating business owner. It reviews new proposals, tiering decisions, assessments, incidents and monitoring results. It can approve limited- and minimal-risk systems, approve conditional go-live for high-risk systems subject to conditions, and refuse any system. Its decisions are minuted, with reasons.
+4.2 Board / executive escalation (quarterly, or on demand)
+The board receives a quarterly report (see Section 10) and decides anything the Governance Group cannot: a high-risk system with high residual risk, a prohibited-use question, a decision to accept a risk above appetite, or a serious incident. No system goes live over the board's objection, and no high-residual-risk system goes live without a board decision recorded in writing.
+4.3 Decision rights at a glance
+
+5. The AI lifecycle — from proposal to retirement
+Every AI system travels the same road. The depth of each step depends on the tier, but no system skips a step.
+
+The gates matter more than the stages. A system that fails a gate does not go live while someone 'looks into it' — it waits, and the wait is recorded. In my experience, the gate that saves organisations most often is the testing gate: the point where the override is actually rehearsed, and someone discovers it does not work.
+6. Risk appetite and risk tiering
+Risk appetite is the board's statement of how much AI risk the organisation will accept, in plain words. I draft it; the board approves it; I enforce it. Mine reads like this:
+Zero tolerance: We will not use AI in a way that is prohibited by law, however useful it would be.
+No high residual risk: We will not deploy a high-risk system with high residual risk to people, even if the business case is strong.
+Low residual risk, evidenced: We accept low residual risk where controls are evidenced and monitored, and we record the acceptance.
+Stop first: We will stop a live system the moment monitoring shows it is harming a group of people, and investigate before restarting it.
+Tiering turns appetite into practice. I tier every system at intake using the EU AI Act categories — prohibited (Article 5), high-risk (Annex III), limited (Article 50 transparency), minimal — and I record the reasoning, the evidence and the reviewer. The tier decides the effort: high-risk systems get the full assessment, testing and monitoring set; limited-risk systems get transparency duties and a light assessment; minimal-risk systems go on the inventory and are reviewed annually. A system is re-tiered whenever its purpose, data, user group or underlying model changes — the chatbot that starts deciding refunds is the example I use in training, because it is the mistake I see most often.
+7. Registers, records and evidence
+I keep three core records, and I keep them as if a regulator will ask for them tomorrow — because one day, one will.
+every system, its owner, vendor and model version, data, people affected, tier, lawful basis, controls, oversight and review date. One line per system, always current.AI Inventory Record: 
+every risk I have identified, its score before and after controls, its owner and its review date. Risks are closed only when the control is evidenced, never when the meeting ends.Risk register: 
+every go, conditional go, no-go and refusal, with reasons, conditions and the name of the person who decided. Refusals are successes, and I record them as such.Decision log: 
+Supporting evidence sits behind these: intake forms, assessments, DPIAs, test results, vendor due diligence files, training records, monitoring logs and incident records. I keep evidence for as long as the system is live, plus the retention period in our records policy. Version control applies to all of it — every document carries a version, an owner and a review date.
+8. Vendor and third-party governance
+Most AI an organisation uses, it buys. So most of its AI risk arrives in a contract. My vendor rules are simple and I do not waive them:
+model and version, training data sources and licences, bias testing by group, security, incident notification, and what happens when the model changes.No high-risk AI is bought without due diligence: 
+who is provider and who is deployer under the EU AI Act, who owns each duty, and what happens if a duty is missed.The contract must name the roles: 
+if the vendor changes the model, the data or the purpose, they must tell us before it happens, and we re-test before we accept it.Change notification is contractual: 
+how we get our data back, how it is deleted, and what happens to people affected if the service ends.Exit is planned at entry: 
+'EU compliant' and 'bias-free' are advertising until I have seen the evidence. I test on our own data, with our own people, before I believe a claim.Vendor claims are verified: 
+Where a vendor will not provide the evidence, I record that as a risk, and the Governance Group decides whether the risk is acceptable. Silence from a vendor is information — it tells me the control is not evidenced.
+9. Training, AI literacy and culture
+The EU AI Act requires AI literacy, and I treat it as a control, not a course. Everyone who touches AI in the organisation gets training matched to their role: all staff learn what AI is, what it must not be used for, and how to report a problem; system owners learn tiering, assessment and monitoring; overseers learn how to review, challenge and override a system — including how to spot automation bias, the quiet habit of agreeing with the machine. I keep training records, and I re-train when a system changes or an incident shows a gap. I also make it safe to raise concerns: a member of staff who stops a system because it looks wrong is thanked, not blamed. That single cultural rule does more for AI safety than any policy paragraph.
+10. Reporting, monitoring and assurance
+I report to the board every quarter, in one page plus an appendix. The one page always contains: systems on the inventory by tier; decisions made (go, conditional go, no-go, refusals); high and medium risks open; monitoring results, including group outcomes and overrides; incidents and near-misses; and training completion. The appendix holds the detail.
+Monitoring is where governance earns its keep. For high-risk systems I monitor monthly: selection or outcome rates by protected group, override rates (a month with zero overrides triggers a review — it usually means rubber-stamping), complaints and challenges, accuracy drift, and vendor changes. I set thresholds in advance, so that a breach is a fact, not an argument. Once a year, or after a serious incident, I commission an independent assurance review — someone who did not build or approve the system checks whether the controls actually work. Its findings go to the board with owners and dates, and I track them to closure.
+11. Review, change and retirement
+I review this framework every year, and immediately after any serious incident, any material change in the law, or any new type of AI the organisation adopts. A change of use, data, user group, vendor or underlying model triggers a re-tiering and, where needed, a new assessment. Retirement is a governed act, not an accident: when a system is switched off, I record the date, tell the people affected, delete or archive data under the retention rules, close the register entry, and keep the evidence. A system that is simply forgotten — still running, still processing data, with no owner — is one of the most common governance failures I look for in an inventory.
+12. Worked example — a proposal travels through the framework
+To show the framework in use, here is a short fictional example — the kind of case I would walk an interviewer through. Northbridge Manufacturing Ltd is a fictional company with 840 staff. In November 2025 its HR team proposed using a CV-screening tool, HireFlow AI version 2.3, to rank applicants for warehouse and office roles — about 3,800 applications a year.
+HR completed the intake form. I recorded the purpose, the data (CVs, application forms), the people affected (applicants), and the vendor and model version. No special category data was to be collected directly — but I noted that the model could infer it, and flagged that for the assessment.Intake (week 1). 
+I tiered the system high-risk: recruitment is on the Annex III employment list. A DPIA was triggered, and as a deployer of a high-risk system the company would need a fundamental rights impact assessment. The Governance Group agreed the tiering and minuted it.Classification (week 1). 
+I ran the initial risk assessment and the DPIA with the DPO, and mapped the harms: qualified applicants filtered out, no route to challenge a rejection, and bias against older applicants. Blind re-scoring of past applications showed applicants aged 50 and over progressed at 24%, against 37% for applicants under 40 — driven largely by a feature rewarding 'recent continuous employment'. I recorded the feature as the cause, not the applicants.Assessment (weeks 2–4). 
+The Governance Group gave a conditional go for a controlled pilot only: the feature was removed, the test was rerun, and monthly group monitoring was set as a launch condition. Full deployment was expressly not approved. The decision, the conditions and the owners went in the decision log.Decision (week 5). 
+The vendor supplied test evidence; I verified it on our own held-back applications. Human oversight was designed properly: recruiters saw the full application, not just the score, and could progress candidates the tool ranked low. Overrides were logged. Applicants were told AI was used, and given a clear route to challenge a decision.Testing and go-live (weeks 6–8). 
+Monthly monitoring showed the age gap narrowing to within the agreed threshold after the feature was removed, and overrides happening in both directions — evidence that reviewers were genuinely reviewing. One month with zero overrides triggered a review, as my monitoring plan required; it turned out to be a quiet month, and the review was recorded.Monitoring (months 1–3). 
+At the six-month review the system was re-tiered — still high-risk, still monitored monthly — and the board received the quarterly report showing the decision, the monitoring results and the open conditions. That is the framework working as intended: a proposal, a tier, an assessment, a decision, evidence, and a record an outsider could follow.Review and next step. 
+The lesson I draw from this example, and the one I give in interviews, is simple: the framework did not slow the business down. It gave the business a decision it could defend, and a system it could keep using with confidence. That is what governance is for.
+Appendix A — RACI table
+R = Responsible (does the work), A = Accountable (owns the outcome), C = Consulted, I = Informed. One A per row — always.
+
+Appendix B — Document control
+
+I review this framework at least once a year, and immediately after a serious incident or a material change in the law. Suggestions for improving it are welcome from anyone in the organisation — governance that only the governance team can change is governance that will not survive contact with the real business.
+Role | Owns | Must never do
+Board / accountable executive | Overall accountability for AI risk; approves the framework, risk appetite and any high-risk deployment | Delegate accountability away, or approve a system without seeing its risk assessment
+Data and AI Compliance Manager (me) | Runs the framework day to day; intake, tiering, assessments, registers, reporting | Approve a system I assessed alone — a second person signs off high-risk decisions
+Data Protection Officer (DPO) | Data protection advice; consulted on every DPIA; independent challenge | Be overruled silently — disagreement is recorded
+HR / people lead | Employment AI: fairness testing, candidate and worker rights, reasonable adjustments | Let a vendor's fairness claim replace testing on our own people
+IT and information security | Security, access control, vendor integration, logging and incident response | Connect an AI tool to live data without a security review
+Business owner (system owner) | The purpose, the data, the outcomes and the day-to-day operation of their system | Change the purpose or the data without re-tiering the system
+Procurement / commercial | Vendor due diligence, contracts, change notification and exit terms | Sign a contract that leaves provider duties unassigned
+All staff | Use approved AI only, as instructed; report problems and near-misses | Paste personal or confidential data into an unapproved AI tool
+
+Decision | Who decides | Record
+Tiering of a new system | Data and AI Compliance Manager | Intake form, tiering record
+Limited / minimal risk go-live | AI Governance Group | Meeting minute
+High-risk conditional go-live | AI Governance Group, second sign-off | Assessment + conditions log
+High residual risk / above appetite | Board / accountable executive | Board minute
+Prohibited use | Refused at intake — no body can approve it | Refusal record
+Vendor contract for high-risk AI | Procurement + me + DPO | Due diligence file
+Incident response / switch-off | Me, with IT/security — board informed within 24 hours | Incident record
+
+Stage | What happens | Gate
+1. Propose | Business owner completes the AI Use Case Intake Form: purpose, people, data, vendor, model | Intake accepted
+2. Classify | I tier the system: prohibited, high, limited or minimal (EU AI Act); DPIA trigger checked | Tiering recorded
+3. Assess | Initial risk assessment; DPIA where triggered; FRIA for high-risk deployers; fairness testing | Assessment signed
+4. Decide | Governance Group: go, conditional go, no-go — with conditions, owner and dates | Decision recorded
+5. Build / buy | Vendor due diligence and contract; security review; human oversight designed; logging built in | Readiness check
+6. Test | Accuracy, robustness, bias and human-oversight testing; the override is rehearsed, not assumed | Test evidence filed
+7. Go live | Transparency notices published; staff trained; monitoring switched on | Go-live record
+8. Monitor | Monthly group monitoring for high-risk systems; drift, complaints and overrides tracked | Monitoring log
+9. Review | Scheduled review (high-risk at least every 6 months); re-tier on any change of use, data or vendor | Review record
+10. Retire | Data deleted or archived per retention rules; users and affected people told; register closed | Retirement record
+
+Activity | Board / executive | Data and AI Compliance Manager | DPO | Business / system owner | IT / security | HR
+Approve framework and risk appetite | A | R | C | I | I | I
+Intake and tiering | I | A / R | C | R | C | C
+DPIA | I | R | A / C | R | C | C
+FRIA | I | A / R | C | R | C | C
+Go / no-go decision (high risk) | A | R | C | C | C | C
+Vendor due diligence | I | A | C | C | R | R
+Testing and go-live | I | A | I | R | R | C
+Monitoring and review | I | A / R | I | R | R | I
+Incident response | A | R | C | I | R | I
+Training and literacy | I | A / R | C | R | I | R
+
+Field | Detail
+Title | AI Governance Framework and Operating Model
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Version | 1.0
+Date | December 2025
+Next review | June 2026
+Applies to | All AI systems used by the organisation — built, bought or embedded
+Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA template; AI policy; Vendor Due Diligence Questionnaire
+Status | Portfolio work — fictional worked examples only; not legal advice

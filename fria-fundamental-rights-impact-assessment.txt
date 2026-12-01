@@ -1,0 +1,355 @@
+Fundamental Rights Impact Assessment (FRIA)
+EU AI Act, Article 27 — a company-ready template, with a completed worked example
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0  |  Next review: June 2026
+
+This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, prepared to show how I carry out a fundamental rights impact assessment. It is not work done for a real employer, and it is not legal advice. Where I refer to a real case or a real law, I say so, and I keep the real reference separate from the fictional worked example.
+
+How I use this document: Part A is the blank template I use for any high-risk AI system I deploy, or for any system where I judge that fundamental rights are at stake. Part B is the completed assessment for a fictional CV screener, HireFlow AI, used by a fictional employer hiring in the EU. I wrote Part B in full because an empty template tells an employer I know the headings, while a completed assessment tells them I know the judgement.
+
+What a FRIA is, in one paragraph: before a high-risk AI system is used for the first time, the deployer must stop and ask, in writing, which fundamental rights the system could affect, how badly, and what will be done about it. Article 27 of the EU AI Act requires that assessment for certain deployers of high-risk systems, and requires the results to be notified to the market surveillance authority. Even where Article 27 does not strictly compel an assessment, I carry one out for any high-risk system that affects people's rights — because a regulator, an auditor or a person who has been harmed will ask the same questions, and this document is my answer, written before the system went live rather than after something went wrong.
+
+Fundamental Rights Impact Assessment (FRIA)
+
+EU AI Act, Article 27 — a company-ready template, with a completed worked example
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+
+December 2025  |  Version 1.0  |  Next review: June 2026
+
+This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, prepared to show how I carry out a fundamental rights impact assessment. It is not work done for a real employer, and it is not legal advice. Where I refer to a real case or a real law, I say so, and I keep the real reference separate from the fictional worked example.
+
+How I use this document: Part A is the blank template I use for any high-risk AI system I deploy, or for any system where I judge that fundamental rights are at stake. Part B is the completed assessment for a fictional CV screener, HireFlow AI, used by a fictional employer hiring in the EU. I wrote Part B in full because an empty template tells an employer I know the headings, while a completed assessment tells them I know the judgement.
+
+What a FRIA is, in one paragraph: before a high-risk AI system is used for the first time, the deployer must stop and ask, in writing, which fundamental rights the system could affect, how badly, and what will be done about it. Article 27 of the EU AI Act requires that assessment for certain deployers of high-risk systems, and requires the results to be notified to the market surveillance authority. Even where Article 27 does not strictly compel an assessment, I carry one out for any high-risk system that affects people's rights — because a regulator, an auditor or a person who has been harmed will ask the same questions, and this document is my answer, written before the system went live rather than after something went wrong.
+
+Contents
+
+Part A — The FRIA template
+
+1. System description and Annex III classification
+
+2. Deployer and provider roles
+
+3. Fundamental rights affected
+
+4. Harms to people
+
+5. Scoring the risks
+
+6. Mitigations
+
+7. Consultation with affected groups
+
+8. How this FRIA builds on the DPIA
+
+9. Notification to the market surveillance authority
+
+10. Residual risk, decision, sign-off and review triggers
+
+Part B — Worked example: HireFlow CV screener (fictional)
+
+What I would say about this document in an interview
+
+Part A — The FRIA template
+
+Complete this assessment before the system is used for the first time — at design or procurement stage, not after go-live. If you cannot complete a section, say so honestly and record what is missing and who will provide it, rather than leaving the section blank. A FRIA that admits a gap is evidence of care; a FRIA that hides one is evidence of the opposite.
+
+When Article 27 requires a FRIA: Article 27 applies to deployers of high-risk AI systems that are bodies governed by public law, or private entities providing public services, and to deployers of the high-risk systems in Annex III points 5(b) and (c) — creditworthiness and pricing of life and health insurance. The assessment must be carried out before first use, and the deployer must notify the market surveillance authority of the results. I record, in Section 2, whether Article 27 compels this assessment or whether I am carrying it out voluntarily as good practice for a high-risk system. Both are legitimate reasons; what matters is that the basis is stated, not assumed.
+
+The rights I am assessing against are the fundamental rights in the EU Charter of Fundamental Rights — above all human dignity, non-discrimination, privacy and data protection, freedom of expression and information, workers' rights, the rights of the child, and the right to an effective remedy. I do not assess every right for every system. I work through the list in Section 3 and record, for each right, whether it is engaged and why — including the rights I considered and set aside, with the reason.
+
+Document control
+
+Field | Entry
+System / project name | 
+Organisation (deployer) | 
+System owner | 
+FRIA author | Bunmi Ogundare, Data and AI Compliance Manager
+Provider (if bought in) | Name, contact, and whether provider documentation has been received
+Version | 1.0
+Date started | 
+Date completed | 
+Next review date | 
+Related documents | AI inventory record; AI use case intake form; initial risk assessment; DPIA (reference number); provider documentation
+Article 27 basis | Compelled by Article 27 (state which limb) OR voluntary — high-risk system, good practice
+
+1. System description and Annex III classification
+
+Describe the system in plain language, as if explaining it to the person it will affect. If you cannot describe it plainly, you do not understand it well enough to assess it.
+
+What the system does: What the system does: what does it do, in one paragraph? What problem does it solve, and for whom?
+
+Who it affects: Who it affects: applicants, customers, staff, children, residents? How many people, and how often? Are any of them in a vulnerable position — for example job applicants, benefit claimants, or children?
+
+What the system decides: What the system decides or influences: does it make a decision, recommend one, rank people, or only inform a human? What happens to a person if the system is wrong?
+
+Where it is used: Where and how it will be used: which country or countries, which sites or teams, and whether it affects people in the EU (which brings the AI Act into scope even for a UK deployer).
+
+Classification: Classification: is the use on the prohibited list (Article 5)? If yes, stop — do not complete this FRIA, record the refusal instead. Is it listed in Annex III? If yes, name the Annex III point (for example, employment — recruitment and selection; or essential services — creditworthiness). If it is not listed, say so and explain why you are still carrying out a FRIA.
+
+Excluded uses: What the system is NOT used for: record the excluded uses. A system assessed for shortlisting must not quietly be used for promotion decisions later without a fresh assessment.
+
+2. Deployer and provider roles
+
+The AI Act splits responsibility between the provider, who builds or supplies the system, and the deployer, who uses it. Most governance roles sit on the deployer side. I record the roles here because the wrong seat means the wrong duties — and because a deployer cannot delegate away its own duties by contract.
+
+Deployer: Deployer (us): the organisation using the system under its own authority. The deployer owns this FRIA, the human oversight, the information given to affected people, and the monitoring of the system in use.
+
+Provider: Provider: the organisation that developed or supplies the system. The provider owes the build duties — risk management, data governance, technical documentation, conformity assessment, CE marking, registration and post-market monitoring (Articles 9–15). I record whether I have received the provider's instructions for use, its accuracy figures by group, and its known limitations.
+
+Role-change check: Role-change check: if we substantially modify the system, rebrand it as our own, or change its intended purpose, the Act can treat us as the provider, with the full build duties. I record the check here, and I revisit it whenever a change is proposed.
+
+Provider evidence: What I asked the provider for: instructions for use, accuracy and fairness figures by group, training-data information, known limitations, change notification, and incident reporting. I record what was received, what was refused, and what is still outstanding — an unanswered request is a risk, and I score it as one.
+
+3. Fundamental rights affected
+
+Work through each right below. For each one, record whether it is engaged, how the system could affect it, and the evidence for that judgement. Rights I considered and set aside are recorded too, with the reason — a reviewer should be able to see that I thought about them, not that I forgot them.
+
+Fundamental right (EU Charter) | Engaged? | How the system could affect it
+Human dignity (Art. 1) |  | 
+Non-discrimination (Art. 21) — age, sex, race or ethnic origin, disability, religion, sexual orientation |  | 
+Privacy and data protection (Arts. 7–8) |  | See DPIA — cross-refer, do not duplicate
+Freedom of expression and information (Art. 11) |  | 
+Freedom to conduct a business / workers' rights (Arts. 15–16, 27–31) |  | 
+Rights of the child (Art. 24) |  | 
+Right to an effective remedy and a fair trial (Art. 47) |  | 
+Access to services / consumer protection (Arts. 36, 38) |  | 
+Other (state which) |  | 
+
+4. Harms to people
+
+Write each harm from the affected person's viewpoint, beginning with the person: 'an applicant could…', 'a customer could…'. A harm written from the organisation's viewpoint ('we could be fined') is not a fundamental-rights harm, and it does not belong in this section. Include indirect harms — a system that never touches a person directly can still harm them by shaping the decision a human then makes.
+
+Direct harms: Direct harms: being wrongly rejected, scored down, charged more, refused a service, or monitored without knowing.
+
+Indirect harms: Indirect harms: a human who rubber-stamps the system's output, so the system's error becomes a human decision nobody can explain; a chilling effect, where people change how they behave because they know they are scored; a group that stops applying because it believes the system is rigged against it.
+
+Cumulative harms: Cumulative harms: the same person affected by several systems at once, or the same harm repeated across many people until it becomes a pattern of exclusion for a whole group.
+
+Ruled out: Harms I considered and ruled out: record them, with the reason, so a reviewer can see the judgement.
+
+5. Scoring the risks
+
+Score each harm on a 1 to 5 scale for likelihood and for severity, and multiply them for the inherent score — before controls. Severity is judged by the effect on the person, not on the organisation: losing a job, being refused credit, or being wrongly flagged are severe harms, whatever they cost us. A score of 15 or above is high and needs a named control and an owner before the system is used.
+
+ID | Harm (the person's words) | Likelihood (1–5) | Severity (1–5) | Inherent score
+F-01 |  |  |  | 
+F-02 |  |  |  | 
+F-03 |  |  |  | 
+F-04 |  |  |  | 
+F-05 |  |  |  | 
+
+Scoring guide — likelihood: 1 rare, 2 unlikely, 3 possible, 4 likely, 5 almost certain on current evidence. Severity: 1 minor inconvenience, 2 short-term disadvantage, 3 significant disadvantage, 4 serious harm to livelihood or access to a service, 5 severe or irreversible harm to a person's rights or livelihood. Where I am unsure, I score up, not down, and I say so.
+
+6. Mitigations
+
+For each harm, name a control, an owner, and a due date — and the evidence that will show it works. A control without evidence is a hope. Map controls to the AI Act's Articles 9–15 where they apply: risk management (Art. 9), data governance (Art. 10), documentation (Art. 11), logging (Art. 12), transparency to deployers (Art. 13), human oversight (Art. 14), and accuracy, robustness and cybersecurity (Art. 15).
+
+Harm ID | Control | Owner | Due date | Evidence it works
+ |  |  |  | 
+ |  |  |  | 
+ |  |  |  | 
+ |  |  |  | 
+
+Controls I expect to see in most high-risk assessments: fairness testing by protected group before launch and at intervals afterwards; a human who reviews the decision and can override it, with overrides logged; an appeal or challenge route that reaches a human with authority to change the outcome; information given to affected people in plain language, including that AI was involved and how to challenge the decision; logs that can reconstruct a past decision; and a rule that the system is paused if monitoring shows a gap returning.
+
+Controls that do not count: a policy paragraph nobody has read; a vendor assurance with no figures behind it; an appeal route that ends in the same automated system; oversight assigned to staff with no training, time or authority to disagree.
+
+7. Consultation with affected groups
+
+Article 27 and good practice both point the same way: talk to the people who will be affected, or to those who represent them, before the system is used. I record who I consulted, what they said, and what changed as a result — including where I disagreed with them, and why. If I did not consult affected people directly, I say so honestly and record what I did instead.
+
+Who: Who I consulted: staff networks, trade unions or worker representatives, applicant or customer representatives, equality or community groups, the Data Protection Officer, legal, and the provider.
+
+What they said: What they said: record the substance, not just the names. A consultation that records only attendance is not a consultation.
+
+What changed: What changed: which control, threshold or wording changed because of what I heard.
+
+Gaps: What I did not do, and why: for example, if individual applicants were not consulted before a pilot, I record that and the alternative I used.
+
+8. How this FRIA builds on the DPIA
+
+A FRIA can build on a DPIA already carried out, and it should — the AI Act says so. I do not repeat the DPIA's privacy analysis here; I cross-refer to it and record the differences. The DPIA asks about personal data and privacy. The FRIA asks about fundamental rights as a whole — discrimination, freedom of expression, workers' rights, access to services, and the right to a remedy. Where the DPIA found a risk, I carry it into this assessment and ask the wider question: what does that privacy risk mean for the person's rights beyond privacy?
+
+DPIA: DPIA reference: number, date, author, and its decision. If no DPIA exists, I record why — and whether one is needed before this FRIA can be signed off.
+
+Carried over: Risks carried over from the DPIA, and what they mean for fundamental rights: 
+
+Added here: What the DPIA did not cover, and what this FRIA adds: 
+
+9. Notification to the market surveillance authority
+
+Where Article 27 applies, the deployer must notify the market surveillance authority of the results of the FRIA. I record here whether notification is required, to which authority, when it was sent, and what was sent. If notification is not required because Article 27 does not compel this assessment, I record that, and I still keep the assessment on file — a regulator may ask for it, and a person who has been harmed certainly will.
+
+Required? Notification required? Yes / No, with the reason.
+
+Notified: Authority notified, date, and reference: 
+
+Sent: What was sent: a summary of the assessment and its decision, not the full file, unless the authority asks for more.
+
+10. Residual risk, decision, sign-off and review triggers
+
+After controls, re-score each harm and record the residual score and whether it is acceptable. The decision is one of three: PROCEED, PROCEED WITH CONDITIONS, or DO NOT PROCEED. A conditional proceed must list the conditions, each with an owner and a date, and the rule for what happens if a condition is missed — usually, the system pauses. If any high residual risk remains, the decision cannot be a clean proceed.
+
+Harm ID | Inherent score | Controls applied | Residual score | Acceptable?
+ |  |  |  | 
+ |  |  |  | 
+ |  |  |  | 
+ |  |  |  | 
+
+Decision: PROCEED / PROCEED WITH CONDITIONS / DO NOT PROCEED (delete as applicable). Conditions, with owners and dates: 
+
+What would change my decision: name the trigger in advance — for example, if re-testing shows a gap has not closed, if an appeal reveals a systematic error, or if the vendor changes the model without notice. Writing this down before launch is what stops a bad decision being defended after the event.
+
+Sign-off: the accountable owner signs, the author signs, and the DPO signs where a DPIA is involved. A FRIA signed only by its author is a draft, not a decision.
+
+Role | Name | Signature | Date
+System owner |  |  | 
+Data and AI Compliance Manager (author) | Bunmi Ogundare |  | 
+Data Protection Officer |  |  | 
+Accountable director |  |  | 
+
+Review triggers: I will reopen this FRIA after the first 100 uses (or the first month, whichever comes first); if the vendor changes the model or adds a feature; if a new data item or a new user group is added; if monitoring shows a new gap; if an appeal or complaint reveals a problem; if the law or regulator guidance changes; or on the next scheduled review date, whichever comes first. The next scheduled review date is: 
+
+Part B — Worked example: HireFlow CV screener (fictional)
+
+This is a completed FRIA for a fictional system, written to show how I apply Part A. The organisation, the people and the figures are fictional. The structure, the reasoning and the controls are the work.
+
+Document control — worked example
+
+Field | Entry
+System / project name | HireFlow AI CV screener — pilot
+Organisation (deployer) | Northbridge Manufacturing Ltd (fictional), 840 staff, hiring in the UK and Germany
+System owner | Head of Recruitment (fictional)
+FRIA author | Bunmi Ogundare, Data and AI Compliance Manager
+Provider | HireFlow Ltd (fictional) — vendor-supplied tool, version 2.3
+Version | 1.0
+Date started | 3 November 2025
+Date completed | 8 December 2025
+Next review date | 8 March 2026, or after the first 100 applications — whichever comes first
+Related documents | AI inventory record AI-001; AI use case intake form IF-2025-014; initial risk assessment RA-2025-007; DPIA DPIA-HF-2025-01 (decision: proceed with conditions, pilot only)
+Article 27 basis | Voluntary — this is a high-risk employment system under Annex III. Article 27 as written compels a FRIA for public bodies, private entities providing public services, and deployers of the Annex III credit and insurance systems. Northbridge is a private employer, so Article 27 does not strictly compel this assessment. I carried it out anyway, and I record that honestly, because a high-risk system that decides who gets a job affects fundamental rights whether or not the Article 27 limb applies — and because our German hiring brings the AI Act into scope for the deployment. If a regulator or a court asks what I did about fundamental rights before launch, this document is my answer.
+
+B1. System description and Annex III classification
+
+HireFlow AI is a vendor-supplied tool that ranks job applications for interview. It reads the text of a CV and a short scored assessment, and produces a ranking and a shortlist recommendation. A human recruiter makes the final decision on who is invited to interview. Around 3,800 applications a year pass through it, for roles across the factory, warehouse and office, including roles at our German sites.
+
+Classification: high risk. Recruitment and selection — application filtering and candidate evaluation — is listed in Annex III of the EU AI Act (employment and worker management). That single classification drives everything that follows: Articles 9–15 duties for the provider, deployer duties for us, a DPIA, and this FRIA. I checked the narrow carve-outs and none of them applies: the system profiles people and replaces human assessment of the full applicant pool, so it is not a narrow procedural task and it is not merely improving a completed human activity.
+
+What the system is not used for: it is not used for promotion, termination, pay or task allocation, and it is not used for apprenticeships or for applicants under 18. Any of those uses would need a fresh assessment.
+
+What the system works out: a suitability score, a ranking, and — this is the point I flagged — an inferred 'likelihood to stay 12 months' prediction, which the vendor added in version 2.3. A prediction about a person's future behaviour is a decision about them, not a fact about them, and I recorded it as such. The prediction is switched off for the pilot.
+
+B2. Deployer and provider roles
+
+We are the deployer: Northbridge uses the system under its own authority, owns this FRIA, owns the human oversight, owns the information given to candidates, and owns the monitoring. HireFlow Ltd is the provider: it owes the build duties under Articles 9–15 — risk management, data governance, technical documentation, logging, transparency, human oversight design, and accuracy and robustness — plus conformity assessment, registration and post-market monitoring.
+
+What I asked the provider for, and what I got: I asked for its instructions for use, its accuracy figures by group, information about its training data, its known limitations, change notification, and incident reporting. What I received was marketing material and one overall accuracy figure — 89% — with no selection rates by sex, age or ethnicity and no statement about training data. I logged that as a gap, not as a pass: an overall accuracy figure tells me nothing about who the system fails. I put the evidence request into contract language and I paused the EU deployment until the figures arrived. When they did arrive, they showed the gaps recorded in Section B5.
+
+Role-change check: I checked whether we would become a provider. We considered retraining the ranking on our own past hiring data, rebranding the candidate portal under our name, and adding the 'likelihood to stay' prediction. Any one of those could make us a provider in substance, with the full build duties. I recorded the check, and the retraining and rebranding plans are paused pending legal advice. We are a deployer for this pilot, and I will revisit the check before any change.
+
+B3. Fundamental rights affected
+
+I worked through the Charter rights one by one. Three are engaged directly, two more are engaged indirectly, and the rest I considered and set aside, with reasons.
+
+Fundamental right (EU Charter) | Engaged? | How the system could affect it
+Human dignity (Art. 1) | Yes — indirectly | Being reduced to a score that decides whether you are seen at all touches dignity, even when the score is only a recommendation. The human review and the appeal route are the controls that keep a person in the process.
+Non-discrimination (Art. 21) | Yes — directly | The central risk. Age, sex and ethnic origin are the protected characteristics at issue in the testing in Section B5. A ranking that systematically filters out qualified applicants from a protected group is indirect discrimination unless it can be justified — and in this case it could not be, because the feature driving the gap did not predict job performance.
+Privacy and data protection (Arts. 7–8) | Yes — directly | CVs are personal data, and the system infers more — including, from CV text, information capable of revealing health or religion. Assessed in full in DPIA DPIA-HF-2025-01; carried into this FRIA in Section B8.
+Freedom of expression and information (Art. 11) | No | The system does not moderate, rank or suppress speech. Considered and set aside.
+Workers' rights (Arts. 27–31) | Yes — indirectly | Applicants are not yet workers, but the system shapes access to work, and the same tool must not be extended to promotion or termination decisions without a fresh assessment. I recorded that boundary in Section B1.
+Rights of the child (Art. 24) | No | Roles are not open to applicants under 18 and the system is not used for apprenticeships. Considered and set aside.
+Effective remedy (Art. 47) | Yes — directly | A rejected applicant who cannot find out why, and cannot get the decision looked at again by a person, has no effective remedy. The appeal route in Section B6 is the control for this right.
+Access to services (Arts. 36, 38) | No | This is employment, not access to a public service. Considered and set aside.
+
+B4. Harms to people
+
+I wrote each harm from the applicant's viewpoint. These are the harms I scored in Section B5.
+
+Direct: An applicant aged 50 or over could be filtered out even though they are qualified, because the model rewards recent continuous employment — a pattern that penalises career breaks, caring and illness.
+
+Direct: A woman applicant could be ranked lower than a man with the same experience, because the training data reflects past hiring patterns rather than job ability.
+
+Direct: A Black African applicant could be selected at a lower rate than a White British applicant with equivalent experience, for reasons nobody at the company can explain.
+
+Direct: An applicant could be rejected for a reason nobody can explain, because the recruiter sees a score and not the reasoning behind it.
+
+Direct: An applicant could have no way to challenge a rejection, because the decision appears final and automated, and the rejection message gives no route to a human.
+
+Indirect: A recruiter could rubber-stamp the ranking, so the system's error becomes a human decision that nobody can explain or defend — the harm then wears a human face.
+
+Cumulative: Applicants from a group that believes the system is rigged against them could stop applying at all, so the harm becomes invisible in the data — the people who never applied never appear in the fairness figures.
+
+Ruled out: Harms I considered and ruled out: that the system would reveal a candidate's health condition to a hiring manager (ruled out — recruiters see the full application, not a health inference, and the 'likelihood to stay' prediction is switched off); that the system would be used to set pay (ruled out — it is not connected to pay systems, and I recorded the boundary).
+
+B5. Scoring the risks
+
+Scores are inherent risk — before controls — on a 1 to 5 scale for likelihood and severity. The evidence behind F-01 to F-03 is the blind re-scoring I ran on a held-back set of past applications, the same evidence used in the DPIA. On the fictional figures in this worked example, qualified applicants aged 50+ were progressed at 24% against 37% for under-40s; women were falsely rejected at 18% against 9% for men; Black African applicants were selected at 22% against 38% for White British applicants. Those are the numbers that made this a conditional proceed, not a clean proceed.
+
+ID | Harm (the person's words) | Likelihood (1–5) | Severity (1–5) | Inherent score
+F-01 | An applicant aged 50 or over could be filtered out even though they are qualified, because the model rewards recent continuous employment. | 4 | 5 | 20
+F-02 | A woman applicant could be ranked lower than a man with the same experience, because the training data reflects past hiring patterns. | 3 | 5 | 15
+F-03 | A Black African applicant could be selected at a lower rate than a White British applicant with equivalent experience. | 3 | 5 | 15
+F-04 | An applicant could be rejected for a reason nobody can explain, because the score is not understood by the recruiter. | 4 | 4 | 16
+F-05 | An applicant could have no way to challenge a rejection, because the decision appears final and automated. | 4 | 4 | 16
+F-06 | A recruiter could rubber-stamp the ranking, so the system's error becomes a human decision nobody can explain. | 4 | 4 | 16
+F-07 | An applicant's CV could be used to train the vendor's model, and their data could resurface for another employer's hiring. | 2 | 4 | 8
+
+Why severity is 5 for F-01 to F-03: losing a fair chance at a job is a serious harm to a person's livelihood, and when it falls on a protected group it is also a breach of the right not to be discriminated against. I did not mark severity down because the harm is 'only' a missed interview — for the applicant, the interview is the door, and the system is the gatekeeper.
+
+B6. Mitigations
+
+Each control has an owner, a due date, and the evidence that will show it works. I mapped the controls to Articles 9–15 where they apply, because a control that cannot be traced to a duty is hard to defend and easy to drop.
+
+Harm ID | Control | Owner | Due date | Evidence it works
+F-01 | Remove the 'recent continuous employment' feature for the pilot; re-run blind re-scoring and require the age gap to close before full deployment. (Arts. 9, 10, 15) | Me (governance) | Before pilot launch | Blind re-scoring report, filed with this FRIA
+F-02, F-03 | Fairness testing before launch and monthly during the pilot, by age, sex and ethnicity; results reported to the hiring committee. (Arts. 9, 10, 15) | Me (governance) | Monthly | Monthly fairness report; first report due one month after launch
+F-04 | Recruiters see the full application, not just the score, and record the reason for each decision. Logs tested so a past decision can be reconstructed. (Arts. 11, 12, 13) | Head of Recruitment | At launch | Decision log; sample checked weekly; reconstruction test, December 2025
+F-05 | Human review of every rejection; a clear appeal route in the privacy notice and the rejection message, answered by a human within 5 working days; the appeal can change the outcome. (Arts. 13, 14; Arts. 22A–22D safeguards) | Head of Recruitment | At launch | Appeal log; response times tracked
+F-06 | Oversight is designed, not assumed: recruiters are trained, have time and authority to override, and overrides are logged. A week with zero overrides triggers a review from me, because zero usually means rubber-stamping. (Art. 14) | Head of Recruitment | At launch | Override log; weekly check
+F-07 | Vendor contract amended: no use of our data for model improvement; deletion on contract end, confirmed in writing. (Arts. 10, 13) | Me (governance) | Before launch | Signed contract amendment
+All | Candidates are told in plain language that software helps rank applications, that a person reviews every decision, and how to ask for a human review. (Art. 13; Art. 50 transparency) | Me (governance) | Before launch | Privacy notice tested with five recent applicants; wording re-tested after two did not understand 'automated decision-making'
+
+Controls that would not have counted, and why I did not rely on them: the vendor's overall accuracy figure of 89% (it says nothing about who the system fails); a policy paragraph stating that recruiters 'consider all applications fairly' (no evidence, no test); an appeal route that ended in the same automated system (not a remedy at all).
+
+B7. Consultation with affected groups
+
+I consulted the staff network and the recruitment team, and I tested the candidate notice with five recent applicants for clarity — the same consultation recorded in the DPIA. Two of them did not understand the phrase 'automated decision-making', so I rewrote the notice in plainer language and re-tested it. It now says, in plain words: 'We use software to help rank applications. A person reviews every decision, and you can ask for your application to be looked at again by a person.' I did not consult individual applicants directly before the pilot, and I say so honestly — the consultation I did is recorded here, and the gap is recorded too, rather than hidden. The trade union representative asked whether the tool would be extended to promotion decisions; I confirmed in writing that it will not be, without a fresh assessment, and that boundary is recorded in Section B1. The Data Protection Officer was consulted on 14 November 2025, and their advice is recorded in the DPIA.
+
+B8. How this FRIA builds on the DPIA
+
+This FRIA builds on DPIA DPIA-HF-2025-01, completed 8 December 2025, decision: proceed with conditions, pilot only. I do not repeat its privacy analysis here. What the DPIA gave me: the field-by-field necessity test (23 of 40 vendor fields survived), the lawful basis (legitimate interests, with a written balancing test), the retention limits, the vendor clause I had removed, and the subject access rehearsal that proved the rights in the document can actually be exercised. What this FRIA adds: the question the DPIA does not ask — what does that privacy risk mean for the person's fundamental rights beyond privacy? The answer, in this case, is discrimination and remedy. The DPIA found that CV text can incidentally reveal special category data; this FRIA asks what happens when a model trained on that data then ranks people, and finds the age, sex and ethnicity gaps that the DPIA's data analysis pointed at but did not score as rights harms. The two documents agree on the decision — conditional proceed for a controlled pilot only — and they agree on the conditions. If they had disagreed, I would have recorded the disagreement and resolved it before signing either.
+
+B9. Notification to the market surveillance authority
+
+Notification required? No — not by Article 27 as written, because Northbridge is a private employer and not a deployer in the Article 27 limbs set out at the start of Part A. I record that honestly rather than claiming a notification I did not make. What I did instead: I kept this assessment on file, I notified our German works council contact of the pilot and its conditions, and I recorded that if the tool is ever used by a public body client, or if Article 27 guidance changes, notification will be made before first use in that context. If a market surveillance authority asks for this assessment, I can produce it — that is the point of writing it before launch.
+
+B10. Residual risk, decision, sign-off and review triggers
+
+Harm ID | Inherent score | Controls applied | Residual score | Acceptable?
+F-01 | 20 | Feature removed; blind re-scoring; monthly monitoring | 9 | Yes, for pilot only
+F-02 | 15 | Fairness testing; human review of rejections | 8 | Yes, for pilot only
+F-03 | 15 | Fairness testing; human review of rejections | 8 | Yes, for pilot only
+F-04 | 16 | Full application visible; reason recorded; logs tested | 6 | Yes
+F-05 | 16 | Human review; appeal route; 5-day target | 6 | Yes
+F-06 | 16 | Trained oversight; override log; zero-override review | 6 | Yes
+F-07 | 8 | Contract amended; deletion confirmed | 4 | Yes
+
+Decision: PROCEED WITH CONDITIONS — for a controlled pilot only, of 100 applications, with a review after the first 100. Full deployment is expressly NOT approved by this FRIA.
+
+Conditions: (1) the 'recent continuous employment' feature stays off, and blind re-scoring is re-run before any full deployment; (2) monthly fairness reports by age, sex and ethnicity, with the pilot paused if the age gap returns; (3) human review of every rejection, with overrides logged; (4) the appeal route live from day one, with response times tracked; (5) the vendor contract amendment signed before launch. Each condition has a named owner in Section B6. If any condition is missed, the pilot pauses — I wrote that into the decision so that nobody has to argue about it later.
+
+What would change my decision: if the re-scoring shows the age gap has not closed, the pilot does not proceed to full deployment. If an appeal reveals a systematic error, the pilot pauses while I investigate. If the vendor re-enables model training on our data, or changes the model without notice, the system is switched off. If the tool is proposed for use in Germany beyond the pilot, I will notify the relevant authority first and record the notification here.
+
+Role | Name | Date
+System owner | Head of Recruitment (fictional) | 8 December 2025
+Data and AI Compliance Manager (author) | Bunmi Ogundare | 8 December 2025
+Data Protection Officer | DPO (fictional) | 8 December 2025
+Accountable director | Director (fictional) | 8 December 2025
+
+Review triggers — worked example: I will reopen this FRIA after the first 100 applications; if the vendor changes the model or adds a feature; if a new data item is added; if fairness testing shows a new gap; if an appeal or complaint reveals a problem; if the law or regulator guidance changes; or on the next scheduled review, 8 March 2026, whichever comes first.
+
+What I would say about this document in an interview
+
+If an interviewer asks me about a fundamental rights impact assessment, I talk through this one. I start with the honest point about Article 27 — that it compels a FRIA for certain deployers, and that I carried this one out voluntarily for a high-risk employment system because the rights at stake do not wait for a compulsion. Then I show the blind re-scoring that found the age gap, the feature I had removed, and the appeal route that gives a rejected applicant a real remedy. I finish with the decision — conditional proceed for a pilot, not a clean proceed — because a FRIA that can say no is a FRIA that means something. The point I make is that a FRIA is not a DPIA with a different cover: the DPIA asks about data, and this document asks about the person's rights as a whole — not to be discriminated against, and to be able to challenge a decision that affects their livelihood.

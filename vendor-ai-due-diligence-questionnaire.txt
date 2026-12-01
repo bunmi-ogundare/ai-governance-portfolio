@@ -1,0 +1,245 @@
+Vendor / Third-Party AI
+Due Diligence Questionnaire
+The questions I send a supplier before my organisation buys, builds on, or deploys their AI
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  •  Version 1.0  •  Next review: June 2026
+This is portfolio work, not work done for a real employer. All companies, people, products, figures and results in this document are fictional worked examples. Real cases named as references are labelled as such. This document is not legal advice. Where a date or a legal detail matters for a real decision, I check the official source first.
+How I use this questionnaire: I send Part A to the vendor before procurement, before a pilot and before any contract is signed. I do not accept a sales brochure as an answer. Every question needs an answer and, where I ask for it, evidence. I score each section red, amber or green, and I record my recommendation in writing. A vendor that will not answer, or cannot evidence its answers, is itself a finding — and it is usually the most important one.
+Document control
+How I score the answers
+I score each section, not just each question, so one strong answer cannot hide a weak section.
+My rule: one red in a section that affects people — fairness, data protection, human oversight, incident notification — is enough to stop a purchase until it is resolved. I never average reds away.
+Part A — The questionnaire (blank template)
+Instructions to the vendor: please answer every question. Where I ask for a document, attach it or give the exact location. If a question does not apply, say so and explain why — do not leave it blank. If you do not know, say so. A clear 'we do not test that' is more useful to me than a vague reassurance.
+Instructions to me (the reviewer): I record the vendor's answer, the evidence I actually saw, and my red/amber/green rating for each section in the summary at the end of Part A. I keep this questionnaire with the intake form, the AI inventory record and the initial risk assessment for the same system.
+Section 1. Vendor and product
+I need to know who I am dealing with, what exactly I am buying, and who else touches the system.
+Section 2. Model and version
+The model underneath the product is where most of the risk lives. I need to be able to name it, version it and re-test it.
+Section 3. Training data and provenance
+I cannot manage rights, bias or quality I cannot trace. Provenance is the control.
+Section 4. Bias and fairness testing
+I ask for results, not reassurances. If the vendor has not tested for bias, that is my finding.
+Section 5. Accuracy and performance
+Accuracy is only meaningful for a stated purpose, on stated data, for stated groups.
+Section 6. Human oversight
+Oversight must be designed, staffed and usable — not a line in a manual.
+Section 7. Transparency and explainability
+People affected by AI must be told, and must be able to understand and challenge what happened.
+Section 8. Data protection and security
+Most AI processes personal data. I treat data protection as a first question, not a last one.
+Section 9. General-purpose AI (GPAI) and the foundation model underneath
+When a product is built on a large general-purpose model, that model has duties of its own.
+Section 10. EU AI Act provider duties and documentation
+If the system is high-risk, the provider owes documentation and evidence. I ask for it before I sign, not after an incident.
+Section 11. Incident notification and model-change notification
+I need to hear about problems from the vendor, quickly, in writing — not discover them from my own customers.
+Section 12. Intellectual property and indemnity
+Training data, outputs and ownership carry legal risk. I read these clauses as controls.
+Section 13. Audit rights, exit and the end of the contract
+I need to be able to check, and to leave, without losing my data or my evidence.
+Part A — Summary and recommendation
+I complete this after I have the vendor's answers and the evidence I asked for. I do not complete it from the sales call.
+My recommendation (tick one):  ☐ Proceed  •  ☐ Proceed with conditions (list them below, with owners and dates)  •  ☐ Do not proceed
+Conditions, if any:
+1. 
+2. 
+3. 
+Reviewed by (name and role): ______________________   Date: __________   Next review: __________
+Approved by (name and role): ______________________   Date: __________
+Part B — Completed worked example: HireFlow CV screener
+Fictional worked example. All companies, people, products, figures and results are invented for learning and portfolio purposes. The vendor in this example is fictional. The system is the HireFlow CV screener from my earlier portfolio pieces, used by a fictional employer, Northbridge Manufacturing Ltd (840 staff), for warehouse and office roles in the UK and Germany.
+Background: in November 2025 I was asked to assess a CV-screening tool before Northbridge bought it. The tool ranks job applicants for interview. That is Annex III employment under the EU AI Act, so it is high-risk, and Northbridge would be the deployer. The vendor is TalentScreen Ltd, a fictional UK supplier, selling HireFlow AI v2.3, built on its own ranking model with a general-purpose language model underneath for parsing CV text. I sent this questionnaire, received the answers below, and asked for evidence at every step. What follows is what the vendor said, what I found when I checked, and what I decided.
+How to read this example: each section shows the vendor's answer, what I found, and my rating. The point of the example is not that the vendor was perfect — it was not. The point is how I worked through the gaps and what I made conditional on.
+Section 1 — Vendor and product (Green)
+Vendor's answer: TalentScreen Ltd, registered in England, company number 08441219 (fictional). Product: HireFlow AI v2.3, a CV-screening and ranking tool. Sub-processors listed: a UK cloud host and the general-purpose model provider. No white-labelling.
+What I found: I checked the company number and the sub-processor list against the contract. Both matched. The cloud host was UK-based, which kept personal data in the UK. Green.
+Section 2 — Model and version (Green)
+Vendor's answer: Ranking model built by TalentScreen, version 2.3, plus a general-purpose language model (fictional 'Lexa-4') for parsing CV text. Intended purpose: ranking applicants for interview for warehouse and office roles. The vendor said it must not be used for promotion, dismissal or pay decisions. Model changes are notified by email, with a version log.
+What I found: The intended purpose was clear and matched our planned use. I noted the 'must not be used for promotion or dismissal' limit in the contract, because using it that way would change the risk. The version log existed and was up to date. I asked for a trial on our own past applications, and the vendor agreed. Green.
+Section 3 — Training data and provenance (Amber)
+Vendor's answer: Trained on ten years of the vendor's aggregated client hiring data, plus publicly available CV text. The vendor said it had a copyright policy and respected opt-outs, and that our data would not be used to train other customers' models. Retention of our prompts: 90 days.
+What I found: This is where I found my first gap. The vendor could not show me the licence basis for the publicly available CV text, and its training-content summary was a two-page marketing note, not the document the AI Act requires. I could not verify that opt-outs had been respected. I also found that 'aggregated client hiring data' meant data from employers in another country's labour market, a decade old in places — relevant to Article 10's requirements on relevance and representativeness. Amber — proceed only with a condition: the vendor to provide a proper training-content summary and the licence basis before signature, and our contract to forbid use of our data for training.
+Section 4 — Bias and fairness testing (Red)
+Vendor's answer: The vendor sent a one-page summary claiming 89% overall accuracy and 'no bias found'. No breakdown by group, no test-set description, no dates.
+What I found: I did not accept the summary. I asked for the group breakdown, and the vendor then sent test results I could actually read. On a held-back set of our own past applications, re-scored blind, the tool progressed men and women at similar rates, but progressed applicants aged 50 and over at a markedly lower rate, driven largely by a feature rewarding 'recent continuous employment'. The vendor had not tested for age at all before I asked. This was my most important finding in the whole assessment: the vendor's fairness testing was thin, and the age gap was real. Red — until the feature was removed or justified with evidence and the test was rerun. This became the central condition of my recommendation.
+Section 5 — Accuracy and performance (Amber)
+Vendor's answer: 89% accuracy on the vendor's own test set, measured as agreement with the hiring manager's shortlist. Known limitations listed: the tool performs worst on CVs with non-standard formats, career breaks, and non-UK qualifications.
+What I found: The accuracy figure was honest about its measure, and the limitations list was genuinely useful — it told me exactly which applicants were most at risk of being missed. But the test set was the vendor's own, not ours, so I treated 89% as a starting point and ran our own blind re-scoring instead. Amber.
+Section 6 — Human oversight (Amber)
+Vendor's answer: Recruiters see the full application, not just the score, and can progress any candidate the tool ranked low. Overturns are logged. Training is a half-day session provided by the vendor.
+What I found: I tested this in the pilot. Recruiters could override, and they did — but in the first week of the pilot there were zero overturns, which usually means rubber-stamping rather than agreement. I set a rule: a week with zero overturns triggers a review, and I checked the override log weekly. The training was adequate but short, so I added a second session on automation bias. Amber.
+Section 7 — Transparency and explainability (Green)
+Vendor's answer: Candidates are told in the application confirmation that AI is used to rank applications, with a link to a plain-English explanation. The system shows the top three factors behind each ranking. There is an appeal route: a candidate can ask for a human review within 14 days.
+What I found: I read the candidate wording myself. It was clear and honest, and the appeal route was real — I tested it with a test application and received a human review within three days. The top-three-factors explanation was genuinely usable by a recruiter. Green.
+Section 8 — Data protection and security (Amber)
+Vendor's answer: Personal data: CV text, contact details, employment history. Lawful basis: legitimate interests for screening, with a balancing assessment provided. Data stored in the UK, encrypted, with per-customer separation. Deletion: data deleted within 30 days of contract end, certified in writing. The vendor agreed to sign a data processing agreement and to help with our DPIA.
+What I found: I read the balancing assessment. It was thin on one point — it did not address the inference the tool makes about a candidate's likely length of service — so I asked for it to be rewritten before signature. The security controls checked out, and the deletion commitment was in the contract. Amber.
+Section 9 — General-purpose AI (Amber)
+Vendor's answer: The CV-parsing model is 'Lexa-4', provided by a large model provider. The vendor provided the provider's documentation and training-content summary, and confirmed the model is versioned and changes are notified.
+What I found: The documentation existed and I read it. The model-change notification was by email, which I accepted, but I added a contract clause requiring 30 days' notice of a model change and a re-test before we accept it. Amber.
+Section 10 — EU AI Act provider duties (Amber)
+Vendor's answer: The vendor classified the system as high-risk, Annex III employment, and provided a risk management file, technical documentation and instructions for use. Conformity assessment: in progress, with a declaration of conformity promised before delivery. Registration: to be completed by the vendor.
+What I found: The documentation was real and I read it — the risk file, the data governance section and the instructions were all present. But the conformity assessment was not yet complete and the declaration was only promised. I would not sign until I had seen the declaration. Amber — a condition, not a refusal, because the file itself was sound.
+Section 11 — Incident and change notification (Green)
+Vendor's answer: Serious incidents notified within 72 hours to a named account manager, by email and phone. Model changes notified 30 days in advance. Sub-processor changes notified in advance.
+What I found: The timescales were acceptable and the named contact was a real person I had spoken to. I asked for a deputy contact in writing, in case the account manager left, and the vendor agreed. Green.
+Section 12 — IP and indemnity (Amber)
+Vendor's answer: The vendor warrants that its training data was lawfully collected and licensed. Indemnity for IP infringement capped at the annual licence fee. Outputs belong to Northbridge.
+What I found: The warranty was in the contract, which was good. But the indemnity cap — one year's licence fee — would not cover a serious copyright claim, and the vendor was a small company. I recorded the indemnity as a paper control of limited value, and I noted it in my risk assessment rather than pretending it covered us. Amber.
+Section 13 — Audit rights and exit (Green)
+Vendor's answer: Audit rights agreed: Northbridge or its appointed auditor may audit documentation and testing once a year, on 30 days' notice. Logs retained for 12 months and available to us. On exit, our data is returned or deleted within 30 days, certified in writing.
+What I found: I tested the log access in the pilot by reconstructing a past decision from the logs — it worked, and that test mattered more than the clause. The exit terms were clear. Green.
+Part B — Summary and my recommendation
+My recommendation: Proceed with conditions — for a controlled pilot only, not for full deployment.
+My conditions, each with an owner and a date, were:
+Remove or justify with evidence the 'recent continuous employment' feature, then rerun the blind re-scoring on our data. No full deployment until the age gap is within the agreed threshold. Owner: vendor, with me verifying. Date: before pilot end, 23 January 2026.
+Vendor to provide a proper training-content summary and the licence basis for its training data, and the contract to forbid use of our data for training. Owner: vendor. Date: before signature.
+Vendor to provide the declaration of conformity and complete registration before delivery. Owner: vendor. Date: before delivery.
+Balancing assessment to be rewritten to address the length-of-service inference. Owner: me, with the vendor's input. Date: before signature.
+Model-change clause: 30 days' notice and a re-test before acceptance. Owner: me, in the contract. Date: before signature.
+Monthly group monitoring during the pilot, and a review after 100 applications, with a week of zero overturns triggering a review. Owner: me. Date: ongoing from pilot start.
+What happened next (fictional): two months later the age gap had narrowed to within the agreed threshold, the re-test was filed, the declaration of conformity arrived, and the pilot launched with monitoring, a review date and a named owner. The questionnaire had done its job — it found the one problem that mattered before we bought the system, and it gave us the conditions that fixed it.
+What this example shows about how I work: I ask for evidence, not reassurance. I test on my own data. I treat a vendor's silence as a finding. And I write the recommendation down, with conditions and dates, so the decision can be checked later.
+What I would say about this in an interview
+If an interviewer asks how I assess a vendor, I walk them through this questionnaire: I start with the model and the training data, because that is where bias and legal risk live; I ask for group fairness results, not claims; I test human oversight by using the override myself; and I make the contract carry the controls — incident notification, model-change notice, audit rights and exit. I finish with the HireFlow example: the vendor's one-page 'no bias found' summary, the age gap I found on blind re-scoring, and the conditional go that fixed it before we spent the money.
+Document control
+Field | Detail
+Document | Vendor / Third-Party AI Due Diligence Questionnaire
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Version | 1.0 — December 2025
+Next review | June 2026, or sooner if the EU AI Act, UK GDPR or my organisation's AI policy changes
+Applies to | Any AI system, tool or service bought, licensed, white-labelled or integrated from a third party, including tools with AI features added by an existing supplier
+Status | Template (Part A) plus completed fictional worked example (Part B)
+
+Rating | Meaning | What I do
+Green | Answered in full, with evidence I have seen | Proceed; record the evidence and the review date
+Amber | Answered in part, evidence promised, or a gap with a credible fix and a date | Proceed with conditions; put the fix and the date in the contract
+Red | Not answered, contradicted by the evidence, or a gap with no credible fix | Do not proceed until it is fixed, or do not proceed at all
+
+Question — please answer in full and attach the evidence named | Why I ask this
+1.1  Who is the legal entity supplying the product, and where is it based? Give the registered name, address and company number. | I need the contracting party, and which law and regulator applies.
+1.2  What is the product name, version, and what does it do in one paragraph, in plain English? | I need the scope before I can classify or assess anything.
+1.3  Which parts of the product use AI, and which parts do not? List each AI feature separately. | Vendors often sell one AI feature inside a larger product. I assess each AI feature, not the brochure.
+1.4  Who else is involved in delivering the product — sub-processors, cloud providers, model providers, data suppliers? List them all. | My risk does not stop at the vendor. Sub-processors and model providers carry their own duties.
+1.5  Is the product white-labelled, rebranded or resold by anyone else? If so, by whom? | Rebranding can change who the EU AI Act treats as the provider. I need to know before I sign.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+2.1  Which model or models power the product? Give the model name, version and provider for each. | If I cannot name the model, I cannot test it or track changes to it.
+2.2  Is the model built by you, bought in, or based on a general-purpose AI (foundation) model? If based on one, which one, and what did you add? | A general-purpose model carries its own duties under the AI Act, and my application duties sit on top of them.
+2.3  What is the model trained or fine-tuned to do, and what is it NOT intended to do? Give the intended purpose in the vendor's own words. | Intended purpose decides the risk tier and the provider's duties. I compare it with how we actually plan to use it.
+2.4  How do you version the model, and how will I know when it changes? | A silent model change is a system change. I need a version log and a notification route.
+2.5  Can I test the model on my own data before I buy, in a trial or pilot, with the same version I would buy? | I never accept a vendor's benchmark as a substitute for testing on my own data.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+3.1  What data was the model trained and fine-tuned on? List the sources, and the licence or legal basis for each. | Training on copyrighted or unlawfully collected data is a legal risk I inherit when I deploy the product.
+3.2  Did you respect opt-outs and licence terms for training data? How do you check? | The AI Act requires general-purpose model providers to have a copyright policy and a public training-content summary. I ask for it.
+3.3  Does the training data include personal data? If so, what types, and on what lawful basis was it collected? | Personal data in training data brings UK GDPR with it, including rights of access and erasure that are hard to honour once data is in a model.
+3.4  How did you check the training data for quality, representativeness and bias? What did you find, and what did you change? | A vendor that has never looked for bias in its training data has not done data governance under Article 10 of the AI Act.
+3.5  Will my organisation's data be used to train your models, or any other customer's models? If so, on what basis, and how do I opt out? | This is the question most vendors hope I will not ask. My data must not become their training data by default.
+3.6  How long do you keep my prompts, inputs and outputs, and where are they stored? | Retention and location decide my transfer, security and deletion duties.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+4.1  Have you tested the system for bias across protected groups (age, sex, race, disability and others)? Give the results, with the groups, the measures and the dates. | For a high-risk system such as recruitment, this is the test that matters most. A claim of 'bias-free' without data is a red flag.
+4.2  What data did you test on — your own test set, or real customer data? How large was the test set, and how was it chosen? | A small or unrepresentative test set proves very little. I need to know what the results actually rest on.
+4.3  What accuracy and selection rates did you find for each group? Show the numbers, not just an overall average. | An overall accuracy figure can hide a large gap for one group. I always ask for the breakdown.
+4.4  What did you do about any gaps you found? Show what changed and what the re-test showed. | Finding a gap is not a failure. Finding one and doing nothing is.
+4.5  Do you monitor fairness after deployment, and will you share the results with me? | Bias can appear after launch as data drifts. I need ongoing monitoring, not a one-off test.
+4.6  How should I test fairness on my own data, and will you help me do it? | I test with my own candidates or customers. A vendor that helps me test is a vendor I can work with.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+5.1  What accuracy do you claim, for what task, measured how, on what data? Give the measure and the test set. | Accuracy without a task, a measure and a test set is a marketing number, not evidence.
+5.2  How does accuracy vary by group, by input type, and in edge cases? Give examples of where the system performs worst. | I need to know where it fails, not just where it succeeds. Edge cases are where harm happens.
+5.3  How do you test robustness — against errors, unusual inputs, and adversarial attempts to fool the system? | Article 15 of the AI Act requires accuracy, robustness and cybersecurity appropriate to the purpose.
+5.4  What are the known limitations of the system? List them honestly. | Every system has limits. A vendor that lists none has not looked, or will not tell me.
+5.5  How do you measure and report performance after deployment, and how often? | Performance at launch is not performance in six months. I need a reporting rhythm I can rely on.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+6.1  How is a human supposed to oversee this system? Describe the role, the information they see, and the decisions they can make. | Article 14 of the AI Act requires human oversight that can actually intervene. I need the design, not the slogan.
+6.2  Can the human override, correct or switch off the system? Show me how, and what is logged when they do. | An override nobody can use, or nobody uses, is a rubber stamp. I test it myself in the pilot.
+6.3  What training do overseers need, and do you provide it? How long does it take, and how do you check competence? | Oversight by untrained staff is not oversight. Training is part of the product I am buying.
+6.4  How do you guard against automation bias — people trusting the machine and stopping thinking? | Automation bias is the most common oversight failure I see. I ask what the vendor does about it, not whether they have heard of it.
+6.5  What happens when the human and the system disagree? Whose decision stands, and how is it recorded? | The answer tells me who is accountable in practice, whatever the contract says.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+7.1  How will people know they are dealing with AI, and what will they be told? Show me the exact wording. | Article 50 of the AI Act requires people to be told they are interacting with AI, and synthetic content to be labelled.
+7.2  Can the system explain an individual decision in plain language? Show me an example explanation. | A candidate refused a job, or a customer refused credit, needs a reason they can understand and challenge.
+7.3  What factors drive the system's decisions, and how much does each one matter? | I need the main factors, not the whole model. If the vendor cannot name them, I cannot explain a decision to the person affected.
+7.4  What happens when someone challenges a decision? Describe the appeal route and the time it takes. | UK GDPR Articles 22A–22D require safeguards for solely automated significant decisions, including human review and the right to contest.
+7.5  Do you label AI-generated content (text, images, audio, video) as artificially generated? How does the label survive export and publication? | A label applied at creation but stripped on export is a control failure.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+8.1  What personal data does the product process, for what purposes, and on what lawful basis for each purpose? | Each purpose needs its own lawful basis. Training, operation, monitoring and improvement are different purposes.
+8.2  Does the product process special category data (health, race, beliefs and similar), or infer it? If so, what is the extra condition? | AI infers special category data from ordinary inputs. I ask what the system works out, not just what goes in.
+8.3  Where is personal data stored and processed, and does it leave the UK? If so, what transfer safeguards apply? | Transfers to a US model provider, for example, need a lawful transfer mechanism and must be recorded.
+8.4  How is personal data protected — encryption, access controls, separation between customers? Give the controls, not the certificate names. | I ask for controls I can verify, and I check the security certifications behind them.
+8.5  How do you handle access, correction and deletion requests that touch the model or its training data? | Data in model weights cannot be deleted like a database row. I need the vendor's honest answer before I buy.
+8.6  Have you had a data breach or a security incident affecting this product in the last two years? What happened, and what changed? | A vendor that will not discuss past incidents will not tell me about the next one either.
+8.7  Will you complete and sign a data processing agreement, and will you help me with my DPIA? | A DPIA needs the vendor's information. If they will not help, my DPIA cannot be done properly.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+9.1  Is a general-purpose AI model used in this product? If so, which one, which version, and who provides it? | I record the model and version for every AI product I govern, because changing the engine changes the system.
+9.2  Has the model provider published the documentation, training-content summary and copyright policy the AI Act requires? Provide them. | These are the AI Act's general-purpose AI duties. I ask for the documents, not a summary of them.
+9.3  Does the model present systemic risk, and if so, what extra evaluation, testing and incident tracking does the provider do? | One model underpins thousands of products. A flaw in the base model propagates everywhere at once.
+9.4  How will I be told when the underlying model changes, and what re-testing do you recommend when it does? | A model change is a system change. I treat it as one, with regression evidence, or I do not accept it.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+10.1  What is the system's risk tier under the EU AI Act, and why? Show me your classification reasoning. | I check the vendor's classification against my own. If we disagree, I record why and I do not proceed until it is resolved.
+10.2  Are you the provider, or am I? Who is the deployer, and who carries which duties? | Roles decide duties. If I substantially modify the system, rebrand it or change its purpose, I may become the provider myself.
+10.3  Provide the technical documentation required by Article 11, the risk management file (Article 9), and the instructions for use (Article 13). | These are not nice-to-haves for a high-risk system. They are legal duties, and I need them to govern.
+10.4  Has the system been through a conformity assessment? Provide the declaration of conformity and the CE marking details. | A high-risk system must be assessed before it is placed on the market. I ask for the certificate, not the claim.
+10.5  Is the system registered as the AI Act requires, and will you give me the registration details? | Registration is part of the high-risk regime. I record it in my inventory.
+10.6  What post-market monitoring do you do (Article 72), and will you share the results with me? | Monitoring after sale is a provider duty. I need the results to run my own monitoring plan.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+11.1  How and how quickly will you tell me about a serious incident, a safety problem, or a fundamental rights concern affecting this product? | The AI Act requires serious incidents to be reported. I need the route, the contact and the timescale in the contract.
+11.2  How and how quickly will you tell me about a model change, a feature change, or a change to your sub-processors? | Change notification is the control that stops a quiet model swap breaking my testing and my fairness results.
+11.3  What happens if you discover the system has discriminated against a group, or has been misused? Give an example of how you handled one. | The answer tells me more about the vendor than any policy document does.
+11.4  Who is my named contact for incidents and changes, and what happens if they leave? | A named person, not a generic inbox, and a handover plan — otherwise the notification route dies quietly.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+12.1  What do you warrant about the training data — that it was lawfully collected, licensed, and does not infringe copyright? | If the vendor's training data infringes, the problem becomes mine when I deploy the product.
+12.2  Who owns the outputs the system produces for me, and what may I do with them? | Ownership of AI-generated work differs by country and by how much human creativity shaped it. I need it in writing.
+12.3  Will you indemnify me if the system infringes someone's intellectual property, or if your training data is found to be unlawful? Up to what amount? | An indemnity from a vendor too small to honour it is a paper control. I check the vendor's size and insurance, and I record what the indemnity is actually worth.
+12.4  Does the system reproduce copyrighted material in its outputs? How do you check, and what do you do when it does? | A marketing paragraph that reproduces a competitor's copy, or code carrying copyleft obligations, is a routine output risk.
+
+Question — please answer in full and attach the evidence named | Why I ask this
+13.1  Will you allow me, or an independent auditor I appoint, to audit the system, its documentation and its testing? On what terms? | Audit rights I cannot exercise are not audit rights. I agree the terms before I sign.
+13.2  What records and logs will I have access to, and for how long, so I can reconstruct a past decision? | Logs that cannot reconstruct a decision are not evidence. I test this in the pilot by reconstructing a real decision.
+13.3  What happens to my data when the contract ends? How is it returned or deleted, and how will you prove it? | Exit is where data is most often lost or kept. I agree the exit terms while I still have leverage — before I sign.
+13.4  What happens if you are bought, go out of business, or stop supporting this product? | I need a continuity plan, not a hope. If the vendor disappears, my system and my evidence must not disappear with it.
+
+Section | Rating (R / A / G) | Key finding — one line each
+1. Vendor and product |  | 
+2. Model and version |  | 
+3. Training data and provenance |  | 
+4. Bias and fairness testing |  | 
+5. Accuracy and performance |  | 
+6. Human oversight |  | 
+7. Transparency and explainability |  | 
+8. Data protection and security |  | 
+9. General-purpose AI |  | 
+10. EU AI Act provider duties |  | 
+11. Incident and change notification |  | 
+12. IP and indemnity |  | 
+13. Audit rights and exit |  | 
+
+Section | Rating | Key finding
+1. Vendor and product | Green | Vendor and sub-processors identified; data stays in the UK
+2. Model and version | Green | Model and intended purpose clear; trial on our data agreed
+3. Training data | Amber | Licence basis and training-content summary not evidenced
+4. Bias and fairness | Red | Age gap found on blind re-scoring; vendor had not tested for age
+5. Accuracy | Amber | Honest limitations list; vendor's 89% not yet verified on our data
+6. Human oversight | Amber | Override works, but zero overturns in week one — rubber-stamping risk
+7. Transparency | Green | Clear candidate wording; appeal route tested and worked
+8. Data protection | Amber | Balancing assessment thin on the length-of-service inference
+9. General-purpose AI | Amber | Documentation exists; model-change notice needs a contract clause
+10. EU AI Act duties | Amber | Documentation sound; conformity declaration not yet seen
+11. Incidents and changes | Green | 72-hour incident route; named contact, deputy added
+12. IP and indemnity | Amber | Indemnity capped at one year's fee — limited value
+13. Audit and exit | Green | Audit rights agreed; logs tested by reconstructing a decision
+
+Field | Detail
+Version | 1.0 — December 2025
+Next review | June 2026
+Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA (all in my portfolio)

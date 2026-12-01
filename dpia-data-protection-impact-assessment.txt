@@ -1,0 +1,202 @@
+Data Protection Impact Assessment (DPIA)
+A company-ready template, with a completed worked example
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0  |  Next review: June 2026
+This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, presented to show how I carry out a data protection impact assessment. It is not work done for a real employer, and it is not legal advice. Where a decision matters for a real system, check the law and the Information Commissioner's guidance, and take advice from your Data Protection Officer.
+How I use this document: Part A is the blank template I use for any new AI system or high-risk processing. Part B is the same template completed for a fictional CV-screening system, so a reader can see what good looks like — including the parts where I said no, or not yet.
+Contents
+Part A — The DPIA template
+1. System description and data flow
+2. Necessity and proportionality
+3. Lawful basis
+4. Data minimisation, retention and security
+5. Risks to individuals
+6. Controls
+7. Consultation
+8. Residual risk and decision
+9. Sign-off
+10. Review triggers
+Part B — Worked example: HireFlow CV screener (fictional)
+What I would say about this document in an interview
+Part A — The DPIA template
+Complete this assessment before the processing starts — at design or procurement stage, not after go-live. If you cannot answer a question, write that down and say what you will do to find the answer. A DPIA that admits a gap is honest; a DPIA that invents an answer is dangerous.
+When a DPIA is required: UK GDPR Article 35 requires one where processing is likely to result in a high risk to the rights and freedoms of individuals. That includes systematic and extensive evaluation of personal aspects, large-scale processing of special category data, systematic monitoring of a publicly accessible area, and new technologies used in a new way. AI systems very often meet one of those triggers. Even where a DPIA is not strictly mandatory, I complete one for any high-risk AI system — it is the evidence that I thought before I deployed.
+Document control
+
+1. System description and data flow
+Describe the processing in plain language, as if explaining it to the person whose data is being used. If you cannot describe it simply, you do not yet understand it well enough to assess it.
+What the system does: What does it do, in one paragraph? What problem does it solve?
+Who it affects: Whose personal data is processed — applicants, customers, staff, children? How many people, and how often?
+What data goes in: List every data item. Mark personal data, and mark special category data (health, racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic or biometric data, sex life or sexual orientation, criminal convictions data).
+What the system works out: What does the system infer, predict or conclude about a person? Inferences are personal data too — even if the person never typed them in.
+What comes out: What decisions, scores, rankings or recommendations does it produce? Who sees them?
+Who else is involved: Vendors, processors, sub-processors. Where is the data stored and processed — including whether it leaves the UK?
+Data flow diagram: Draw it: sources → system → outputs → recipients. Attach the diagram here. If data crosses a border, note the transfer mechanism.
+Retention: How long is each type of data kept — inputs, outputs, logs, training data? When and how is it deleted?
+2. Necessity and proportionality
+For every data item and every purpose, I ask: is this needed, or merely useful? Is there a less intrusive way of achieving the same aim? A system that collects more than it needs fails this test, however accurate it is.
+Purpose: What is the specific purpose of this processing?
+Necessity: Why is each data item necessary for that purpose? Which items could be removed without breaking the system?
+Less intrusive alternatives: What alternatives did I consider, and why were they rejected?
+Proportionality: Is the intrusion proportionate to the benefit? What would a reasonable person expect to happen to their data here?
+3. Lawful basis
+Every purpose needs its own lawful basis. Training is processing; operating is processing; monitoring is processing. 'We already hold this data' is not a lawful basis for a new purpose.
+
+Legitimate interests balancing test: If relying on legitimate interests: what is the legitimate interest, is the processing necessary for it, and do the individual's interests override it? Attach the written test.
+Consent, if used: Is consent freely given, specific, informed and unambiguous? Can the person withdraw it easily — and what happens then?
+Children: Does the processing involve children? If so, what extra safeguards apply?
+4. Data minimisation, retention and security
+Minimisation: Only the data items listed in Section 1 are collected; no 'just in case' fields.
+Retention: Retention limits are applied to inputs, outputs, logs and training sets, and deletion is tested — not assumed.
+Access: Access is limited to named roles; access is logged; staff are trained.
+Security: Data is encrypted in transit and at rest; the vendor's security is checked, not taken on trust.
+Rights: A subject access request can be answered completely and honestly — including what is in logs and what the model has inferred.
+Security measures in place: List them, with the evidence that they work (e.g. test date, audit, vendor certification).
+What happens if data is put into a model: Can it be removed? If data baked into model weights cannot be deleted like a database row, say so, and say what you do instead (minimise what enters training, document what cannot be extracted).
+5. Risks to individuals
+Write every risk from the affected person's viewpoint, beginning 'An applicant could…' or 'A customer could…'. Risks to the organisation — fines, headlines — go in a separate column, if at all. Score likelihood and impact from 1 to 5, before controls (inherent risk) and after controls (residual risk).
+
+Risks I always consider for AI systems: wrongful rejection or exclusion; being profiled without knowing; an inference revealing health, pregnancy, religion or finances; data shared with a vendor and used for training; a decision the person cannot understand or challenge; a group (by age, sex, ethnicity, disability) systematically disadvantaged; a data breach exposing sensitive information; data kept longer than expected and used for a new purpose.
+6. Controls
+Every risk needs at least one control, a named owner, and a date. A control with no owner and no date is a wish.
+
+7. Consultation
+Data Protection Officer: What advice did the DPO give? Was any advice not followed — and why? Record the disagreement, do not hide it.
+People affected: Were the people whose data is used consulted — directly, or through representatives? What did they say, and what changed as a result?
+Other consultees: HR, legal, security, the vendor, staff representatives. Note who was asked and when.
+ICO prior consultation: If high risk to individuals cannot be mitigated, prior consultation with the ICO is a legal duty (Article 36). Is it needed here? If not, say why the residual risk is acceptable.
+8. Residual risk and decision
+Residual risk after controls: For each risk, state the residual score and whether it is acceptable. Be honest — a DPIA that claims zero residual risk is not credible.
+
+Decision: Proceed / Proceed with conditions / Do not proceed. State the conditions, with owners and dates, and what would change the decision.
+Conditions: List each condition, its owner, and its due date. No go-live while a condition that protects people is still open.
+9. Sign-off
+
+10. Review triggers
+I review this DPIA, and reopen it, when any of these happen: a new data source or data item is added; the purpose changes; the vendor or model changes; a new group of people is affected; performance drifts, or fairness testing shows a new gap; a complaint, incident or subject access request reveals a problem; the law or ICO guidance changes. The next scheduled review date is recorded in Document control.
+Part B — Worked example: HireFlow CV screener (fictional)
+The organisation, people and figures in this worked example are fictional. Northbridge Manufacturing Ltd does not exist; HireFlow AI is a fictional product. I completed this DPIA as a portfolio worked example, using the template in Part A, to show how I assess a high-risk AI system in practice.
+Document control — worked example
+
+B1. System description and data flow
+HireFlow AI is a vendor-supplied tool that ranks job applications for interview. It reads the text of a CV and a short scored assessment, and produces a ranking and a shortlist recommendation. A human recruiter makes the final decision on who is invited to interview. Around 3,800 applications a year pass through it, for roles across the factory, warehouse and office.
+What data goes in: the applicant's name, contact details, employment history, education, and the text of their CV; the scored assessment answers; and the recruiter's notes on past hiring decisions, used to train the ranking. What the system works out: a suitability score, a ranking, and — this is the point I flagged — an inferred 'likelihood to stay 12 months' prediction, which the vendor added in version 2.3. I recorded that inference as personal data, and I asked the vendor to justify it, because a prediction about a person's future behaviour is a decision about them, not a fact about them.
+Special category risk: applicants do not enter health, ethnicity or religion data. But CV text can reveal them — a gap for illness, a role at a faith organisation, a university society name. I therefore treat the training and input data as capable of containing special category data, and I require the vendor to show how it is handled, rather than assuming it is absent.
+What comes out: a ranked list, a shortlist recommendation, and a score. Recruiters see the full application, not just the score. Outputs are logged, with the version of the model that produced them, so a past decision can be reconstructed.
+Who else is involved: the vendor, HireFlow Ltd (fictional), processes the data on our behalf under a data processing agreement. Data is stored in the UK. The vendor's standard terms originally allowed it to retain prompts for 18 months and use de-identified service data to improve its models; I had that clause removed for our data before I would sign the DPIA off — our applicants' CVs are not training material for the vendor's next customer.
+Data flow: applicant submits CV via the careers site → data held in the applicant tracking system → HireFlow AI ranks and scores → recruiter reviews the full application and the score → decision logged → unsuccessful applicants' data deleted after 6 months (see Section B4). No data leaves the UK. No data is shared with other customers of the vendor.
+B2. Necessity and proportionality
+The purpose is specific: to shortlist fairly and efficiently among a large volume of applications for the same roles. I tested necessity field by field. The vendor's input form asked for 40 fields; I challenged each one, and 23 survived. Date of birth, full address history and a free-text 'hobbies' field were removed — none of them predicted job performance, and each of them carried a risk of revealing protected characteristics. The model performed almost identically on the reduced fields, and the privacy risk dropped sharply. That is proportionality working as it should: the DPIA changed the design.
+Less intrusive alternatives I considered: ranking by keyword matching alone (rejected — it rewarded CVs written to match the advert, and penalised career changers); human-only shortlisting for all 3,800 applications (rejected — the volume meant long delays and inconsistent decisions, which is itself unfair to applicants). The chosen design — AI ranking with a human reviewing every rejection — was the least intrusive option that still met the purpose, provided the controls in Section B6 were in place.
+Would a reasonable applicant expect this? An applicant expects their CV to be read by the employer they applied to. They do not expect their CV to train a vendor's model, or to be scored on how long they might stay. That is why the privacy notice (Section B6) explains the ranking, the human review and the appeal route in plain language, and why the 'likelihood to stay' prediction is switched off for the pilot.
+B3. Lawful basis
+
+Legitimate interests balancing test: the employer's interest is a fair, timely shortlist. The intrusion is moderate — CVs are supplied for this purpose — but the risk is real, because a wrong ranking costs a person a job opportunity. The balance only holds because of the controls: human review of every rejection, fairness testing before launch, a short 6-month retention period, and a clear appeal route. Without those controls, I would not have signed this DPIA off.
+Consent is not used. An applicant cannot freely refuse consent to screening and still be considered for the job, so consent would not be freely given. That is a common mistake I see in draft DPIAs, and I did not make it here.
+Children: no. The roles are not open to applicants under 18, and the system is not used for apprenticeships.
+B4. Data minimisation, retention and security
+Minimisation: 23 input fields only, each justified in Section B2; the other 17 vendor fields are switched off and cannot be re-enabled without a DPIA review.
+Retention: Unsuccessful applicants: 6 months, then deleted. Successful applicants: data moves to the HR file under the employment retention schedule. Logs: 12 months. Training data: reviewed annually, and any record older than the retention period is removed.
+Access: Recruiters and the hiring manager for the role only; access logged; all staff who use the tool completed the training in November 2025.
+Security: Encryption in transit and at rest; vendor security reviewed against its SOC 2 report, November 2025; the vendor's right to use our data for model improvement was removed by contract.
+Rights: I rehearsed a subject access request before launch: a test applicant asked for everything held about them. The first attempt took nine days and missed the log entries; after I fixed the process and automated the vendor export, the second attempt took two days and was complete. That rehearsal is the evidence that the right can be exercised in practice.
+What happens if data is put into a model: the vendor confirmed that data used to fine-tune the ranking cannot be extracted from the model afterwards like a database row. My answer was to minimise what enters training in the first place, to document that limitation honestly in this DPIA, and to require the vendor to delete our fine-tuning data on contract end and confirm it in writing.
+B5. Risks to individuals
+I wrote each risk from the applicant's viewpoint. The scores are inherent risk — before controls — on a 1 to 5 scale for likelihood and impact.
+
+The evidence behind R-01 to R-03: I ran the tool on a held-back set of past applications, re-scored blind. It progressed men and women at similar rates, but applicants over 50 were progressed at a markedly lower rate, driven largely by the 'recent continuous employment' feature. On the fictional figures in this worked example, qualified applicants aged 50+ were progressed at 24% against 37% for under-40s; women were falsely rejected at 18% against 9% for men; Black African applicants were selected at 22% against 38% for White British applicants. Those are the numbers that made this DPIA a conditional proceed, not a clean proceed — and they are the reason the feature is removed for the pilot.
+B6. Controls
+
+Automated-decision safeguards (Articles 22A–22D): the decision is not solely automated in substance, because a human reviews every rejection and can progress a candidate the tool ranked low — and that override is used, and logged. A week with zero overrides would trigger a review from me, because zero usually means rubber-stamping. Applicants are told the decision involves automated ranking, how to make representations, and how to obtain human review and contest the outcome. The appeal route is a real process with a named owner and a 5-working-day target, not a form that ends in the same automated system.
+B7. Consultation
+Data Protection Officer: consulted 14 November 2025. The DPO advised that the legitimate interests balancing test needed to be written, not asserted, and that the vendor's model-improvement clause had to be removed. I followed both points. The DPO also advised keeping recommendation logs for 12 months; I disagreed, and we settled on 6 months for unsuccessful applicants' data with logs at 12 months — the disagreement and the resolution are recorded here, as they should be.
+People affected: I did not consult individual applicants directly before the pilot, and I say so honestly. Instead I consulted the staff network and the recruitment team, and I tested the privacy notice with five recent applicants (fictional) for clarity. Two of them did not understand the phrase 'automated decision-making'; I rewrote the notice in plainer language and re-tested it. The notice now says, in plain words: 'We use software to help rank applications. A person reviews every decision, and you can ask for your application to be looked at again by a person.'
+Other consultees: HR, legal, and the vendor (on the model-improvement clause and the 'likelihood to stay' prediction). The vendor confirmed the prediction could be switched off for the pilot.
+ICO prior consultation: not needed. The residual risk after controls (Section B8) is medium and acceptable for a controlled pilot, and the high risks are mitigated by the controls above. If the age gap does not close on re-testing, I will revisit this — and a full deployment DPIA would be a new assessment, not an extension of this one.
+B8. Residual risk and decision
+
+Decision: PROCEED WITH CONDITIONS — for a controlled pilot only, of 100 applications, with a review after the first 100. Full deployment is expressly NOT approved by this DPIA.
+Conditions: (1) the 'recent continuous employment' feature stays off, and blind re-scoring is re-run before any full deployment; (2) monthly fairness reports by age, sex and ethnicity, with the pilot paused if the age gap returns; (3) human review of every rejection, with overrides logged; (4) the appeal route live from day one, with response times tracked; (5) the vendor contract amendment signed before launch. Each condition has a named owner in Section B6. If any condition is missed, the pilot pauses — I wrote that into the decision so that nobody has to argue about it later.
+What would change my decision: if the re-scoring shows the age gap has not closed, the pilot does not proceed to full deployment. If an appeal reveals a systematic error, the pilot pauses while I investigate. If the vendor re-enables model training on our data, the system is switched off.
+B9. Sign-off — worked example
+
+B10. Review triggers — worked example
+I will reopen this DPIA after the first 100 applications; if the vendor changes the model or adds a feature; if a new data item is added; if fairness testing shows a new gap; if an appeal or complaint reveals a problem; or if the law or ICO guidance changes. The next scheduled review is 8 March 2026.
+What I would say about this document in an interview
+If an interviewer asks me about a DPIA, I talk through this one. I start with the decision — conditional proceed for a pilot, not a clean proceed — because that shows the DPIA had teeth. Then I show the field-by-field necessity test, the fairness testing that found the age gap, and the vendor clause I had removed. I finish with the subject access rehearsal, because it proves the rights in the document can actually be exercised. The point I make is that a DPIA is not a form I fill in after launch; it is the document that changed what we built, what we collected, and what we were allowed to launch.
+Field | Entry
+System / project name | 
+System owner | 
+DPIA author | Bunmi Ogundare, Data and AI Compliance Manager
+Data Protection Officer consulted | Name and date
+Version | 1.0
+Date started | 
+Date completed | 
+Next review date | 
+Related documents | AI inventory record; AI use case intake form; initial risk assessment; records of processing
+Purpose | Lawful basis (UK GDPR Art. 6) | Special category condition (Art. 9, if any) | Notes
+e.g. Screening applications | Legitimate interests | Not applicable — no special category data collected directly | Balancing test attached
+e.g. Training the model |  |  | 
+e.g. Monitoring performance |  |  | 
+ID | Risk to the individual (their words) | Likelihood (1–5) | Impact (1–5) | Inherent score
+R-01 |  |  |  | 
+R-02 |  |  |  | 
+R-03 |  |  |  | 
+R-04 |  |  |  | 
+R-05 |  |  |  | 
+Risk ID | Control | Owner | Due date | Evidence it works
+ |  |  |  | 
+ |  |  |  | 
+ |  |  |  | 
+Risk ID | Inherent score | Controls applied | Residual score | Acceptable?
+ |  |  |  | 
+ |  |  |  | 
+Role | Name | Signature | Date
+System owner |  |  | 
+Data and AI Compliance Manager (author) | Bunmi Ogundare |  | 
+Data Protection Officer |  |  | 
+Accountable director |  |  | 
+Field | Entry
+System / project name | HireFlow AI CV screener — pilot
+Organisation | Northbridge Manufacturing Ltd (fictional), 840 staff
+System owner | Head of Recruitment (fictional)
+DPIA author | Bunmi Ogundare, Data and AI Compliance Manager
+Data Protection Officer consulted | DPO (fictional), consulted 14 November 2025; advice recorded in Section 7
+Version | 1.0
+Date started | 3 November 2025
+Date completed | 8 December 2025
+Next review date | 8 March 2026, or after the first 100 applications — whichever comes first
+Related documents | AI inventory record AI-001; AI use case intake form IF-2025-014; initial risk assessment RA-2025-007
+Purpose | Lawful basis (Art. 6) | Special category condition (Art. 9) | Notes
+Screening applications | Legitimate interests — recruiting fairly and efficiently | Not applicable directly; CV text may incidentally reveal special category data, so Art. 9(2)(b) employment condition and extra safeguards apply | Balancing test attached; applicants informed in privacy notice
+Training the ranking on past hiring decisions | Legitimate interests | Same as above | Historical data checked for bias before use; see B5
+Monitoring fairness and performance | Legitimate interests | Not applicable | Group-level statistics only; no individual profiling for monitoring
+ID | Risk to the individual | Likelihood | Impact | Inherent
+R-01 | An applicant aged 50 or over could be filtered out even though they are qualified, because the model rewards recent continuous employment. | 4 | 5 | 20
+R-02 | A woman applicant could be ranked lower than a man with the same experience, because the training data reflects past hiring patterns. | 3 | 5 | 15
+R-03 | A Black African applicant could be selected at a lower rate than a White British applicant with equivalent experience. | 3 | 5 | 15
+R-04 | An applicant could be rejected for a reason nobody can explain, because the score is not understood by the recruiter. | 4 | 4 | 16
+R-05 | An applicant could have no way to challenge a rejection, because the decision appears final and automated. | 4 | 4 | 16
+R-06 | An applicant's CV could be used to train the vendor's model, and their data could resurface for another employer's hiring. | 2 | 4 | 8
+R-07 | An applicant could have health or religious information inferred from their CV, without ever having provided it. | 3 | 4 | 12
+Risk ID | Control | Owner | Due date | Evidence it works
+R-01 | Remove the 'recent continuous employment' feature for the pilot; re-run blind re-scoring and require the age gap to close before full deployment. | Me (governance) | Before pilot launch | Blind re-scoring report, filed with this DPIA
+R-02, R-03 | Fairness testing before launch and monthly during the pilot, by age, sex and ethnicity; results reported to the hiring committee. | Me (governance) | Monthly | Monthly fairness report; first report due one month after launch
+R-04 | Recruiters see the full application, not just the score, and record the reason for each decision. | Head of Recruitment | At launch | Decision log; sample checked weekly
+R-05 | Human review of every rejection; a clear appeal route in the privacy notice and the rejection message; appeals answered by a human within 5 working days. | Head of Recruitment | At launch | Appeal log; response times tracked
+R-06 | Vendor contract amended: no use of our data for model improvement; deletion on contract end, confirmed in writing. | Me (governance) | Before launch | Signed contract amendment
+R-07 | Input fields reduced to 23 (Section B2); vendor to confirm handling of incidental special category data; no 'likelihood to stay' prediction in the pilot. | Me (governance) | Before launch | Field list signed off; vendor confirmation on file
+All | Logs retained 12 months and tested: a past decision can be reconstructed from the log. | Me (governance) | Before launch | Reconstruction test, December 2025
+Risk ID | Inherent | Controls applied | Residual | Acceptable?
+R-01 | 20 | Feature removed; blind re-scoring; monthly monitoring | 9 | Yes, for pilot only
+R-02 | 15 | Fairness testing; human review of rejections | 8 | Yes, for pilot only
+R-03 | 15 | Fairness testing; human review of rejections | 8 | Yes, for pilot only
+R-04 | 16 | Full application visible; reason recorded; logs tested | 6 | Yes
+R-05 | 16 | Human review; appeal route; 5-day target | 6 | Yes
+R-06 | 8 | Contract amended; deletion confirmed | 4 | Yes
+R-07 | 12 | Fields reduced; prediction switched off | 6 | Yes
+Role | Name | Date
+System owner | Head of Recruitment (fictional) | 8 December 2025
+Data and AI Compliance Manager (author) | Bunmi Ogundare | 8 December 2025
+Data Protection Officer | DPO (fictional) | 8 December 2025
+Accountable director | Operations Director (fictional) | 8 December 2025

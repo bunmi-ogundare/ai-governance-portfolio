@@ -1,0 +1,314 @@
+AI Policy and Acceptable Use Policy
+What staff may and may not do with artificial intelligence — and how new AI use is approved
+By Bunmi Ogundare
+Data and AI Compliance Manager
+December 2025
+
+
+This is portfolio work, not work done for a real employer. All companies, people, scenarios and figures in this document are fictional worked examples, created to show how I write and apply an AI policy. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first.
+
+How I use this document: Part A is the policy itself — written so any organisation can adopt it with only the names, dates and tool lists changed. Part B is a short worked example showing the policy in action, so a hiring manager can see not just what I wrote, but how I would handle a real breach of it.
+
+
+DOCUMENT CONTROL
+================
+
+Field | Detail
+
+Document title | AI Policy and Acceptable Use Policy
+
+Version | 1.0
+
+Date | December 2025
+
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+
+Owner | Data and AI Compliance Manager
+
+Approved by | [Accountable Director — name and date on adoption]
+
+Applies to | All staff, contractors, agency workers and volunteers
+
+Review date | June 2026 (and sooner if the law, our tools or our risks change)
+
+Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; Data Protection Policy; Information Security Policy; Disciplinary Policy
+
+
+
+
+PART A — THE POLICY
+===================
+
+
+1. Purpose
+----------
+
+I wrote this policy so that everyone in the organisation can use AI confidently, without putting our customers, our staff or the organisation at risk. AI can draft, summarise, translate, analyse and answer questions far faster than any of us. It can also leak confidential information, invent facts, discriminate, and make decisions nobody can explain. This policy draws the line between the two.
+
+It does three things. First, it tells staff what they may and may not do with AI tools. Second, it sets out how a new AI use is proposed, checked and approved before it is used. Third, it makes clear who is responsible when something goes wrong — because with AI, 'the system did it' is never an answer.
+
+
+2. Scope — what counts as AI here
+---------------------------------
+
+This policy covers every use of artificial intelligence in the course of our work, including:
+
+  - Generative AI tools — chatbots and writing assistants such as ChatGPT, Copilot, Claude and Gemini, whether on a work device or a personal device used for work.
+
+  - AI features inside software we already use — for example, AI summarising in our email, documents, CRM or support platform, including features a supplier switches on by default.
+
+  - AI systems we buy or build — recruitment screening, credit or affordability checks, customer chatbots, triage tools, fraud detection, and any system that makes or supports a decision about a person.
+
+  - AI used by a supplier or contractor on our behalf — if they use AI on our data or our customers, this policy applies to that work through our contract with them.
+
+If you are unsure whether something counts as AI, treat it as if it does and ask me. It is always better to check first than to explain afterwards.
+
+
+3. Who it applies to
+--------------------
+
+This policy applies to everyone who works for us or on our behalf: all employees, contractors, agency workers, volunteers and secondees, at every level, including senior managers and directors. No one is exempt because of seniority — in fact, the more senior the person, the more important it is that they follow it, because their use sets the example.
+
+My role as Data and AI Compliance Manager is to own this policy, keep the approved-tools list up to date, run the intake process for new AI uses, and advise staff. But responsibility for following it sits with each individual. Your line manager is responsible for making sure your team knows the policy and has had the training.
+
+
+4. Approved and unapproved AI tools
+-----------------------------------
+
+I keep a single list of approved AI tools. Only tools on that list may be used for work. The list records, for each tool: what it is, what it may be used for, what data may be put into it, and any conditions (for example, 'internal drafts only, no customer data').
+
+Category | What it means | Examples
+
+Approved | Checked by me: we know where data goes, what the supplier does with it, and what the contract says. Use within the stated conditions. | Organisation-approved chatbot; approved drafting assistant on a business account
+
+Approved with conditions | Usable only within stated limits — for example, internal, non-personal data only, or drafts that must be human-checked before sending. | AI summariser in our document system (internal documents only)
+
+Not approved | Not checked, or checked and found unsuitable. Do not use for work, even on a personal device or a free personal account. | Public chatbots on personal accounts; new AI tools found online; browser extensions that send page content to an AI service
+
+
+
+How a tool gets approved: anyone may suggest a tool, using the AI Use Case Intake Form. I check the supplier's terms (does it train on our inputs? where is data stored? can we delete it?), data protection, security and cost, and I record the decision. Until a tool is approved, it is not approved — 'everyone is using it' is not approval.
+
+Suppliers change their terms. I review the approved list at least every six months and immediately if a supplier announces a change. If a tool is removed from the list, staff must stop using it for work straight away, and I will say so clearly when it happens.
+
+
+5. What you may and may not put into an AI tool
+-----------------------------------------------
+
+This is the most important section in the policy. The rule is simple: never put into an AI tool anything you would not be happy to see published, or sent to the supplier's staff, or kept by the supplier.
+
+
+5.1 Never put in
+
+  - Personal data about customers, staff or anyone else — names, addresses, dates of birth, contact details, account numbers, health information, or anything that identifies a person — unless the tool is approved for that exact purpose and the data is needed for it.
+
+  - Special category data — health, race or ethnicity, religion, trade union membership, sexual orientation, criminal records — unless the tool is approved for it, a DPIA is in place, and you have been told it is permitted.
+
+  - Confidential business information — pricing, contracts, tender bids, board papers, unannounced plans, security details, passwords or access codes.
+
+  - Children's data, or data about vulnerable people, unless the tool is approved for that purpose and the safeguards are in place.
+
+  - Anything covered by legal privilege, or marked confidential or restricted, unless the tool is approved for it.
+
+
+5.2 What you may put in
+
+  - Public information, and your own general knowledge and drafting.
+
+  - Internal, non-personal material where the tool is approved for it — for example, asking an approved assistant to summarise a public policy document, or to draft a template letter with no personal data in it.
+
+  - Anonymised or aggregated data, where it is genuinely anonymised — not just names removed — and the tool is approved for it.
+
+A practical test I give staff: before you paste anything in, ask yourself, 'If this text appeared in a newspaper tomorrow, or in the supplier's training data, would that be a problem?' If the answer is yes or maybe, do not paste it. Draft around it instead — use '[Customer A]' and fill the real details in yourself afterwards.
+
+Copying and pasting is the risk. Most AI incidents I have seen start with a well-meaning member of staff pasting a real email, a real call transcript or a real spreadsheet into a public chatbot to 'tidy it up'. The policy exists to stop that one action.
+
+
+6. Human review of AI outputs
+-----------------------------
+
+AI output is a draft, never a finished product, and never a decision. Before any AI output is sent to a customer, a colleague, a regulator or the public, or used to make a decision about a person, a competent human must:
+
+  - Read it in full — not skim it, and not just check the first paragraph.
+
+  - Check the facts against a reliable source. AI invents references, dates, figures and quotations that look real. If a fact matters, verify it.
+
+  - Check it for bias and fairness — does it treat groups of people differently, use loaded language, or rely on a stereotype?
+
+  - Check it is appropriate, accurate and in the right tone — and that it does not reveal anything confidential.
+
+  - Take responsibility for it. Once you send it, it is your work. 'The AI wrote it' is not a defence.
+
+The higher the stakes, the stronger the check. A draft social media post needs a quick read. A letter refusing someone a service, a credit decision or a recruitment outcome needs a full, recorded human review — and for significant automated decisions, the safeguards in our automated-decision procedure apply (see section 8).
+
+
+7. Prohibited uses — what we will never do
+------------------------------------------
+
+Some uses of AI are banned by law, and we will not do them under any circumstances. Under Article 5 of the EU AI Act, the following are prohibited, and I screen every new proposal against this list first:
+
+  - Social scoring — scoring people on their behaviour or personal characteristics to decide how they are treated across different areas of life (for example, a single 'trust score' for tenants used for housing, repairs and complaints).
+
+  - Manipulative or deceptive techniques that distort a person's behaviour and cause them harm, including exploiting age, disability or vulnerability.
+
+  - Untargeted scraping of facial images from the internet or CCTV to build a facial-recognition database.
+
+  - Inferring emotions in the workplace or in education (except where medically or safety justified).
+
+  - Predicting crime from profiling alone.
+
+  - Real-time remote biometric identification in public spaces for law enforcement (outside the Act's very narrow exceptions).
+
+If a proposal matches a prohibited use, I stop it, record the refusal, and tell the requester why. I do not redesign around the wording — calling a social score a 'wellbeing score' does not make it lawful. Where a lawful alternative exists, I will suggest it. A refused prohibited use, properly recorded, is this policy working.
+
+
+8. High-risk uses — approval required
+-------------------------------------
+
+Some uses are lawful but carry serious risk, and they need formal approval before they are used. These include the high-risk uses listed in Annex III of the EU AI Act, including:
+
+  - Recruitment and employment — CV screening, candidate ranking, promotion or dismissal decisions, task allocation and worker monitoring.
+
+  - Education — admissions and exam marking.
+
+  - Access to essential services — credit scoring, benefits eligibility, housing decisions, insurance pricing.
+
+  - Biometric identification, law enforcement, migration and the administration of justice.
+
+  - Safety components of regulated products, such as medical devices.
+
+For any high-risk use, before it goes live I require: a completed AI Use Case Intake Form, an Initial Risk Assessment, a DPIA (and, where it applies, a Fundamental Rights Impact Assessment), documented data governance, human oversight designed in, and a signed go or conditional-go decision. The duties in Articles 9–15 of the EU AI Act — risk management, data governance, documentation, logging, transparency, human oversight, accuracy and robustness — are the checklist I work from. If any of those are missing, the system does not go live.
+
+Limited-risk uses — such as chatbots and AI-generated content — do not need the full high-risk process, but they do need transparency: people must be told they are dealing with AI, and synthetic content must be labelled (Article 50). I check that at intake too.
+
+
+9. How a new AI use is proposed — the intake route
+--------------------------------------------------
+
+No new AI use starts without going through intake. The route is:
+
+Step | What happens | Who
+
+1. Propose | Requester completes the AI Use Case Intake Form: purpose, people affected, data, vendor/model, expected benefit. | Requester
+
+2. Classify | I classify the use (prohibited / high / limited / minimal), check the DPIA trigger, and record the reasoning. | Data and AI Compliance Manager
+
+3. Assess | Initial Risk Assessment, and a DPIA/FRIA where required. Vendor due diligence where a supplier is involved. | Compliance Manager with requester and DPO
+
+4. Decide | Signed decision: go, conditional go, no-go, or refer. Conditions are recorded with owners and dates. | Accountable Director
+
+5. Record | The system is entered on the AI Inventory Record, with its tier, controls and review date. | Compliance Manager
+
+6. Review | Monitoring and review on the schedule set at approval; re-assessment if the use, data or vendor changes. | Owner + Compliance Manager
+
+
+
+A pilot is not a way around this route. A pilot that affects real people, real data or real decisions goes through intake like anything else — the only difference is that the approval may be narrower and time-limited. 'It's only a trial' is not a reason to skip the checks.
+
+
+10. Training and AI literacy
+----------------------------
+
+Everyone who uses AI for work must have the training to do so safely. I provide:
+
+  - A short induction for all staff: what this policy says, what you may and may not paste into AI tools, and how to spot AI output that needs checking.
+
+  - Deeper training for managers and for staff who oversee high-risk systems: how to review AI decisions, how to spot bias, and how to override a system.
+
+  - Refresher training when the policy changes, when a new tool is approved, or after an incident — because that is when the lesson is freshest.
+
+Under the EU AI Act, organisations must ensure staff have sufficient AI literacy for their role. I keep a training record, and I treat a team that has not been trained as a risk in its own right — not as an excuse for a mistake, but as a gap to close.
+
+
+11. Monitoring
+--------------
+
+I monitor compliance with this policy in ways that are proportionate and transparent:
+
+  - The AI Inventory Record is reviewed regularly, and any system not on it is investigated — an unlisted system is a finding, not a detail.
+
+  - Approved tools are spot-checked: are they being used within their conditions, and are staff following the rules on personal data?
+
+  - High-risk systems are monitored for performance and fairness, including group outcomes, and the results are reported to the accountable director.
+
+  - Staff can raise concerns or report a possible breach to me without fear of blame for raising it. Reporting early is always the right thing to do.
+
+Monitoring is not surveillance of individual staff for its own sake. It is checking that the controls work, and finding the gaps before a regulator or a customer does.
+
+
+12. Breaches and consequences
+-----------------------------
+
+If you think you have broken this policy — for example, you pasted personal data into an unapproved tool — tell me straight away. The sooner I know, the more I can do: I can ask the supplier to delete the data, contain the incident, and record it properly. A prompt, honest report will always be treated better than a breach discovered later.
+
+Deliberate or repeated breaches, or a breach that causes serious harm, will be handled under the Disciplinary Policy, and may be gross misconduct. That sounds severe, and it is meant to: putting a customer's health information or a child's details into a public chatbot is a serious matter. But the purpose of this section is prevention, not punishment — I would far rather prevent a breach with training and clear rules than deal with one afterwards.
+
+Where a breach involves personal data, I will assess it under our data breach procedure, including whether the ICO must be notified within 72 hours. Where it involves a high-risk AI system, I will also consider whether the provider and the market surveillance authority must be informed.
+
+
+13. Review
+----------
+
+I review this policy at least every year, and sooner if: the law changes; a new tool or a new risk appears; an incident shows a gap; or a regulator issues new guidance. Each review is recorded in the version control table below, with what changed and why. A policy that never changes is a policy nobody is reading.
+
+Version | Date | Author | What changed
+
+1.0 | December 2025 | Bunmi Ogundare | First version.
+
+
+
+
+PART B — WORKED EXAMPLE: THE POLICY IN ACTION
+=============================================
+
+A fictional example, to show how I would apply this policy. Northbridge Manufacturing Ltd is a fictional company; the people and figures are invented.
+
+
+What happened
+-------------
+
+In March 2026, a customer service adviser at Northbridge, whom I will call Sam, was dealing with a difficult complaint. The customer had written a long email about a faulty product, including their name, address, order number, bank details for a refund, and a note about a medical condition that explained why the product mattered to them. Sam wanted to draft a sensitive, well-worded reply, so Sam pasted the whole email into a free public chatbot on a personal account and asked it to 'write a polite reply offering a refund'.
+
+Sam meant well. The reply the chatbot produced was good, and Sam sent a version of it to the customer. But Sam had broken this policy in two ways: personal data — including special category health information — had been put into an unapproved tool, on a personal account, where Northbridge had no contract, no control over retention, and no way to delete it.
+
+
+What the policy said
+--------------------
+
+Section 5.1 is clear: never put personal data, and never put special category data, into an AI tool unless the tool is approved for that exact purpose. The chatbot Sam used was not on the approved list at all. Section 4 is equally clear: until a tool is approved, it is not approved — and a free personal account is never an approved route for work. Section 6 also applied: Sam did read the reply before sending it, which was good, but reading the output does not undo putting the data in.
+
+
+What I did
+----------
+
+Step | Action
+
+1. Sam told me | Sam realised the next day, after a team briefing on this policy, and reported it to me straight away. I thanked Sam for reporting it — that is exactly what section 12 asks for.
+
+2. Containment | I asked the supplier, through its data-deletion route, to delete the conversation, and I recorded the request and the date. I noted honestly that deletion from a free consumer tool cannot be guaranteed, and I recorded that limitation.
+
+3. Assessment | I treated it as a personal data breach and assessed it under our breach procedure: what data, how many people (one customer), how sensitive (health information), and what harm could follow. I concluded it should be recorded as a breach, and I discussed with the DPO whether the ICO needed to be notified — in this fictional case, the risk was assessed as low enough not to require notification, but the reasoning was written down.
+
+4. The customer | I agreed with the DPO and Sam's manager that the customer should be told what had happened, in plain language, with an apology and an explanation of what we had done. Hiding it would have been worse.
+
+5. No punishment | Because Sam reported it promptly and honestly, had not been trained on the new policy yet, and had acted in good faith, I recorded it as a learning incident, not a disciplinary matter. That decision was written down with reasons.
+
+6. What changed | Three changes followed. First, I ran the induction training for the whole customer service team within a week, using Sam's case (anonymised, with Sam's agreement) as the example. Second, I had the approved drafting assistant switched on for the team, so there was an approved way to do what Sam had been trying to do. Third, I added a one-line reminder to the team's email template: 'Do not paste customer emails into AI tools.'
+
+
+
+
+What this example shows
+-----------------------
+
+Three things I would want a hiring manager to take from this example. First, I apply a policy as a governance process, not as a punishment — report early, contain, assess, record, learn. Second, I fix the cause, not just the incident: Sam needed an approved tool, not just a telling-off. Third, I write the reasoning down, including the judgement calls (why no ICO notification, why no disciplinary action), because a decision without reasons is not evidence.
+
+If I had discovered the same incident months later, through an audit rather than a prompt report, my response would have been different — and I would have said so in the record. How an incident is found changes how it is handled, and that is a governance judgement, not a formality.
+
+
+INTERVIEW-READY SUMMARY
+=======================
+
+If an interviewer asks me about this policy, I say: 'I wrote an AI policy that staff can actually follow — approved tools, clear rules on what goes into AI, human review of outputs, prohibited uses screened first, and a proper intake route for anything new. And I can show how I applied it when a member of staff pasted customer data into a public chatbot: containment, breach assessment, telling the customer, training the team, and giving them an approved tool so it did not happen again.'
+
+Then I add the line that matters most: 'The policy worked because someone reported the breach. That is the culture I build — report early, fix the cause, write it down.'

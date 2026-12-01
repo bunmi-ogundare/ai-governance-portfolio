@@ -1,0 +1,233 @@
+# Records of Processing (ROPA) Extract for AI
+
+UK GDPR Article 30 — every AI system that processes personal data, in one register
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this extract because a regulator's first question about any AI system is always the same: what personal data does it process, why, and where does it go? If I cannot answer that in one place, I cannot prove the rest — the DPIA, the lawful basis, the retention, the transfers. This document is the answer to that question, for AI systems only.
+
+Important note on this document. Part A is the blank, company-ready extract — a template any organisation can adopt. Part B is a completed worked example. Every organisation, person, system, vendor and figure in this document is fictional. This is portfolio work showing how I keep a records of processing register for AI; it is not work done for a real employer, and it is not legal advice. The law referred to is the UK GDPR (in particular Article 30) and the Data Protection Act 2018, with the EU AI Act noted where a system is also in scope of it.
+
+
+# Part A — The Extract
+
+
+## 1. What a ROPA is, and why I keep an AI extract
+
+Article 30 of the UK GDPR requires controllers to maintain a record of processing activities. The record must cover the purposes of the processing, the categories of data subjects and of personal data, the recipients, any transfers outside the UK, the retention periods, and a general description of the technical and organisational security measures. A processor has its own, narrower record. The Information Commissioner's Office can ask to see the record at any time — it is not a document I write when asked, it is a document I keep.
+
+Most organisations keep one ROPA for everything. That works, but AI processing gets lost inside it: one line that says "recruitment" can hide a CV screening system, a chatbot and a vendor model underneath. So I keep this extract alongside the main ROPA — every AI system that processes personal data, pulled out into one place, using the same system IDs as my AI inventory record so a system can be traced from the inventory to the ROPA to the DPIA to the risk register. One ID, one thread of evidence.
+
+The extract is not a replacement for the main ROPA. It is a view of it. If the two disagree, the main ROPA is the record of truth and the extract is wrong — I fix the extract, and I record the correction.
+
+
+## 2. Controller, processor and joint controller
+
+Before I write an entry, I settle who is who. Getting this wrong is the commonest error I see, and it matters because it decides who must do what.
+
+- Controller: we decide the purpose and the means. When we buy an AI system and decide what it is used for, which people it affects and what happens to its outputs, we are the controller for that processing — even though a vendor runs the software.
+- Processor: the vendor processes personal data on our instructions and under a contract. A vendor is a processor when it only does what we tell it to do with our data. The contract must contain the Article 28 terms: only process on our instructions, confidentiality, security, sub-processors only with our approval, help with data subject rights, and delete or return the data at the end.
+- Joint controllers: both parties decide the purpose and means together — for example, where a vendor also uses our data to improve its own models. If that is happening, I say so explicitly, I record the arrangement, and I check the transparency notice tells people. A vendor clause that quietly allows model improvement on our data is a finding, not a detail.
+- Sub-processors: any organisation the vendor brings in. I record them, I check the contract requires our approval before a new one is added, and I check where they are based — a sub-processor in another country is a transfer, and it must be recorded as one.
+
+## 3. How to use this extract
+
+1. Give every AI processing activity an activity ID and link it to the system ID in the AI inventory record. One row per processing activity, not one row per model: the same model used for two purposes gets two rows, because the purpose, the data and the lawful basis can all differ.
+1. Fill every column. A blank column is a gap, not a shortcut. If a column does not apply — for example, no transfer outside the UK — write "None" and say so, rather than leaving it empty.
+1. Name the lawful basis and the reason for it, in one sentence. "Legitimate interests" on its own is not a reason; "legitimate interests — we need to shortlist efficiently and we balanced that against applicants' interests" is.
+1. Record special category data explicitly, with the Article 9 condition relied on. If the system creates special category data — for example, an inference about health — that counts, even if nobody typed it in.
+1. Record retention as a period and a trigger, not a vague promise. "12 months from the decision" can be tested; "as long as needed" cannot.
+1. Keep the security measures general but real. This extract is shown to auditors and regulators, so I describe the measures without writing a manual for an attacker: "encryption in transit and at rest, role-based access, audit logs" — and I make sure each claim is true.
+1. Review on schedule and on change. Section 6 lists the triggers. A ROPA that is a year out of date is worse than no ROPA, because it gives false confidence.
+
+## 4. The blank register
+
+Copy this table for your organisation. Add rows as systems are discovered; never delete a retired or refused system — change its status instead, so the history stays visible. The refused entry is the proof the control worked.
+
+
+Activity ID | Processing activity | System (inventory ID) | Purpose | Data subjects | Categories of personal data | Lawful basis (Art. 6; Art. 9 if any) | Recipients | Transfers outside the UK | Retention | Security measures | DPIA / FRIA reference | Status
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+
+
+## 5. Guidance notes — how to fill each column
+
+
+Column | What I write, and what I check
+Activity ID | A unique ID (ROPA-AI-01, ROPA-AI-02…) used in every other governance document, so the activity can be traced.
+Processing activity | What happens to the data, in plain language: "screening job applications", not "AI processing".
+System (inventory ID) | The system name and the inventory ID (AI-001…). If the system is not in the inventory, add it there first.
+Purpose | The specific purpose, in one sentence. If I cannot state the purpose, the processing should not be happening.
+Data subjects | Who the data is about — applicants, customers, employees — and roughly how many. Vulnerable groups get a specific mention.
+Categories of personal data | Exactly what data: names, contact details, CV content, scores. Say explicitly whether it includes special category data or inferences.
+Lawful basis | The Article 6 basis and the reason for it, plus the Article 9 condition if special category data is involved, and the Article 22 safeguards where a decision is solely automated with legal or similarly significant effect.
+Recipients | Who receives the data: the vendor, sub-processors, internal teams. No recipient, no transfer — I check the data flow map to be sure.
+Transfers outside the UK | "None", or the country, the mechanism (for example the International Data Transfer Agreement or an adequacy decision) and what is transferred. A transfer through a sub-processor counts.
+Retention | The period and the trigger, for example "12 months from the decision date, then deleted". Backups and logs get their own line.
+Security measures | A general description: encryption, access controls, audit logs, staff training. Each claim must be true and checkable.
+DPIA / FRIA reference | The DPIA or FRIA document and date, or "Not required — screening recorded" with the reason. A high-risk system with no DPIA is a finding.
+Status | Live, Live — conditional go, Refused, Retired. Refused and retired entries stay in the register.
+
+
+## 6. Keeping the extract current
+
+I review this extract every six months, and immediately when any of these triggers happens:
+
+- A new AI system is bought, built or switched on — including a feature switched on by default inside a product we already use.
+- A system changes purpose, data, vendor, model version or sub-processor.
+- A transfer changes — a new country, a new mechanism, or a vendor moving hosting.
+- A retention period changes, or a deletion test fails.
+- A DPIA or FRIA is completed, or a system is refused or retired.
+- The law changes, or the ICO issues new guidance on records of processing.
+The review is a check against reality, not a read-through. I pick two systems and trace them: inventory to ROPA to data flow map to vendor contract to the actual system. If the map says the data goes to one place and the contract says another, I have found a gap, and I fix it before the next review. I record the review date and what I checked, so the next reviewer can see it was done.
+
+
+# Part B — Worked example: Northbridge Manufacturing Ltd
+
+This worked example is fictional. Northbridge Manufacturing Ltd is a fictional company, and every system, vendor, person and figure in this example is invented. I use it because it shows the extract working across a realistic set of systems — including one that processes no personal data at all, and one that was refused before it ever ran. The system IDs match my AI inventory record, so the same systems can be followed through the DPIA, the FRIA, the risk register and the audit report.
+
+Northbridge Manufacturing employs about 840 people, hires roughly 200 people a year, and runs an online shop. It is the controller for all the processing below. Its data protection officer is named in the main ROPA; this extract covers AI systems only.
+
+
+## ROPA-AI-01 — HireFlow CV screener (AI-001)
+
+
+Field | Entry
+Processing activity | Screening job applications and ranking candidates for interview shortlisting.
+System | HireFlow CV screener — AI-001. Vendor: HireFlow Ltd, HireFlow Rank v4.2.
+Purpose | To shortlist applications for warehouse and production roles efficiently and consistently.
+Data subjects | Job applicants — approximately 8,000 per year (fictional figure).
+Categories of personal data | Name, contact details, employment history, education and qualifications, CV content, covering letter. Suitability score and ranking (inference). No special category data is collected; the system is not given, and must not infer, health, ethnicity or religion.
+Lawful basis | Article 6(1)(f) legitimate interests — we need to shortlist a high volume of applications fairly and efficiently; the balancing test is recorded in the DPIA. UK GDPR Articles 22A–22D safeguards apply: no candidate is rejected on the system's recommendation alone; a named human reviewer decides every rejection.
+Recipients | HireFlow Ltd (processor); recruitment team; hiring managers for shortlisted candidates only.
+Transfers outside the UK | Yes — HireFlow Ltd uses a US analytics sub-processor. Mechanism: International Data Transfer Agreement. What is transferred: aggregated usage data only; the transfer risk assessment is recorded in the DPIA.
+Retention | Application data: 12 months from the decision date, then deleted. System logs: 12 months. Backups: deleted on the next backup cycle after the retention date. Deletion is tested, not assumed — I run a deletion test each quarter.
+Security measures | Encryption in transit and at rest; role-based access (recruiters only); full audit logs of every recommendation and override; quarterly access review.
+DPIA / FRIA reference | DPIA completed November 2025; FRIA completed December 2025. Both record a conditional proceed for a controlled pilot of 100 applications only — full deployment not approved.
+Status | Live — conditional go (pilot only).
+
+
+## ROPA-AI-02 — ShopAssist retail chatbot (AI-002)
+
+
+Field | Entry
+Processing activity | Answering customer questions online and helping customers track orders and returns.
+System | ShopAssist retail chatbot — AI-002. In-house, ShopAssist v2.1 (fine-tuned language model).
+Purpose | To answer routine customer questions quickly and to help customers track orders and returns.
+Data subjects | Online shoppers — approximately 25,000 chats per month (fictional figure).
+Categories of personal data | Customer queries, order numbers, delivery addresses where the customer provides them. No special category data. No inferences about the customer.
+Lawful basis | Article 6(1)(b) contract — answering questions about an order the customer has placed; Article 6(1)(f) legitimate interests for general queries.
+Recipients | Customer experience team; no external recipient. Chat transcripts are stored in-house.
+Transfers outside the UK | None.
+Retention | Chat transcripts: 90 days, then deleted. Transcripts sampled for quality review are kept for 12 months in anonymised form.
+Security measures | Encryption in transit and at rest; access limited to the customer experience team; weekly transcript sampling; the chatbot cannot make refund or account decisions without human approval.
+DPIA / FRIA reference | Not required — screening recorded November 2025. The chatbot does not make decisions about people, so no DPIA was needed; the screening decision is recorded.
+Status | Live.
+
+
+## ROPA-AI-03 — Spam and phishing filter (AI-003)
+
+
+Field | Entry
+Processing activity | Filtering spam and phishing emails before they reach staff inboxes.
+System | Spam and phishing filter — AI-003. Email provider built-in filter, current version.
+Purpose | To protect staff and the organisation from phishing and malicious email.
+Data subjects | All staff — approximately 400 mailboxes (fictional figure); also senders of email to staff.
+Categories of personal data | Email headers and content, sender addresses. Spam probability score (inference). No special category data is sought; an email may contain it incidentally, and quarantined items are handled accordingly.
+Lawful basis | Article 6(1)(f) legitimate interests — protecting staff and systems from phishing and malware; the balancing test is recorded in the main ROPA.
+Recipients | Email provider (processor); IT security team for quarantined items.
+Transfers outside the UK | Yes — the email provider processes mail in the EU and the US. Mechanism: adequacy decision for the EU; International Data Transfer Agreement for the US.
+Retention | Quarantined email: 30 days, then deleted. Filter logs: 90 days.
+Security measures | Encryption in transit and at rest; quarantine review by IT only; allowlist and blocklist controls; false-positive monitoring.
+DPIA / FRIA reference | Not required — screening recorded November 2025.
+Status | Live.
+
+
+## ROPA-AI-04 — Stock optimiser (AI-004)
+
+
+Field | Entry
+Processing activity | Forecasting demand and recommending stock levels for each store.
+System | Stock optimiser — AI-004. Vendor: StockSense Ltd, StockSense v3.0.
+Purpose | To forecast demand and recommend stock levels so stores hold the right products.
+Data subjects | None — no personal data is processed.
+Categories of personal data | None. Sales and stock levels only. No personal data, no special category data, no inferences about people.
+Lawful basis | Not applicable — no personal data is processed, so no Article 6 basis is needed.
+Recipients | StockSense Ltd; inventory manager and warehouse staff.
+Transfers outside the UK | None.
+Retention | Sales data: 24 months, then aggregated. Forecasts: 12 months.
+Security measures | Role-based access; manual override on every order; forecast accuracy checked monthly against actual sales.
+DPIA / FRIA reference | Not required — no personal data is processed.
+Status | Live. Recorded here for completeness, so the inventory and the ROPA agree on what exists — but it is not an Article 30 entry, because Article 30 only covers personal data.
+
+
+## ROPA-AI-05 — Credit and affordability tool (AI-005)
+
+
+Field | Entry
+Processing activity | Assessing loan applications and recommending approve, refer or decline.
+System | Credit and affordability tool — AI-005. Vendor: CreditCheck AI Ltd, CreditCheck v5.0.
+Purpose | To assess whether an applicant can afford a loan, consistently and with reasons the applicant can understand.
+Data subjects | Loan applicants — approximately 2,500 per year (fictional figure).
+Categories of personal data | Income, bank transaction summaries, credit history, affordability score (inference). No special category data is collected. Postcode is used only as a geographic input, never as a proxy for a protected characteristic — the assessment records why.
+Lawful basis | Article 6(1)(b) contract — assessing an application for a loan the applicant has requested. UK GDPR Articles 22A–22D safeguards apply: an underwriter reviews all declines and borderline cases, and an applicant can request human reconsideration.
+Recipients | CreditCheck AI Ltd (processor); underwriting team; credit reference agency (as a separate controller for the credit file).
+Transfers outside the UK | None.
+Retention | Application data: 6 years from the decision, in line with the financial-services retention requirement recorded in the main ROPA. Model inputs and outputs: 6 years.
+Security measures | Encryption in transit and at rest; role-based access; explainable reasons recorded for every decline; annual model validation; drift monitoring.
+DPIA / FRIA reference | DPIA completed October 2025. FRIA: not required — the deployer is a private lender, not a public body or a provider of a public service, so Article 27 does not compel one; I recorded that reasoning rather than leaving the question blank.
+Status | Live — conditional go.
+
+
+## ROPA-AI-06 — Workplace emotion-inference proposal (AI-006)
+
+
+Field | Entry
+Processing activity | Proposed: inferring employees' emotional state from webcam footage to measure engagement. Never deployed.
+System | Workplace emotion-inference proposal — AI-006. Proposed vendor: EmoTrack (proposal only).
+Purpose | Proposed purpose: measuring employee engagement. The proposal was refused before any processing began.
+Data subjects | Employees — all staff in scope of the proposal. No data was ever processed.
+Categories of personal data | Would have been webcam video and facial data — biometric data, which is special category data. No Article 9 condition was established.
+Lawful basis | None — no lawful basis was established, and no Article 9 condition existed.
+Recipients | None — no data was shared.
+Transfers outside the UK | None — no data was transferred.
+Retention | Not applicable — no data was collected.
+Security measures | Not applicable — system never deployed.
+DPIA / FRIA reference | Refused at screening, November 2025 — DPIA not pursued. Emotion inference in the workplace is prohibited under Article 5 of the EU AI Act, so the proposal was stopped by governance review.
+Status | Refused. The entry stays in the register as evidence that the control worked.
+
+
+## What the six entries show together
+
+The two high-risk systems (ROPA-AI-01 and ROPA-AI-05) carry completed DPIAs, named human reviewers and six-monthly reviews. The limited-risk chatbot (ROPA-AI-02) carries the Article 50 transparency duty — customers are told they are talking to AI — and cannot make refund decisions on its own. The two minimal-risk systems (ROPA-AI-03 and ROPA-AI-04) need only an entry and basic checks, and the stock optimiser processes no personal data at all, so no GDPR basis applies — but I record it anyway, so the inventory and the ROPA agree. And the refused proposal (ROPA-AI-06) is the most important row in the register: it was stopped before deployment, and the refusal is recorded, not deleted, because the record proves the control worked.
+
+Three checks I run from this extract, every review: first, does every system in the inventory appear here, and does every entry here appear in the inventory? Second, does every transfer in the data flow map appear in the transfers column? Third, does every high-risk entry have a DPIA reference with a date? If any of those three checks fails, the extract is out of date, and I fix it before I sign the review off.
+
+
+# Appendix A — Document control
+
+
+Field | Detail
+Document | Records of Processing (ROPA) Extract for AI
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | June 2026
+Related documents | AI Inventory Record; DPIA; FRIA; AI Impact Assessment; Data Governance Policy; Data Flow Map; AI Governance Framework and Operating Model
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- Article 30 is the regulator's first question: what personal data, why, and where does it go? If I cannot answer that in one place, I cannot prove the rest.
+- I keep an AI extract alongside the main ROPA, using the same system IDs as the inventory, so a system can be traced from inventory to ROPA to DPIA to risk register.
+- One row per processing activity, not one row per model — the same model used for two purposes gets two rows, because the purpose, data and lawful basis can differ.
+- I record refused and retired systems, not delete them — the refused emotion-inference proposal is the proof the control worked.
+- I review by tracing, not by reading: I pick two systems and follow them from inventory to ROPA to data flow map to vendor contract to the actual system.

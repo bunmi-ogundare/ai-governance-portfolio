@@ -1,0 +1,290 @@
+# AI Impact Assessment
+
+Assessing the impact of an AI system on people, on the organisation, and on society — ISO/IEC 42005 style
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this assessment because a DPIA asks whether we may use personal data, and a FRIA asks whether fundamental rights are affected. Neither of those, on its own, asks the wider question: what does this system do to the people it touches, to the organisation that runs it, and to the society around it? That is what an AI impact assessment is for. It is the broadest of the three assessments, and the one I use when a system is new, high risk, or likely to change how people are treated at scale.
+
+This document applies to every AI system that could have a significant impact on people, whether or not it processes personal data in a way that triggers a DPIA, and whether or not it falls inside the EU AI Act. It is written so any organisation can adopt it: replace the role titles and system names with your own and it will work as it stands.
+
+Important note on this document. Part A is the assessment template itself, written as a blank, company-ready document. Part B is a completed worked example. Every organisation, person and figure in this document is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice. The law referred to is the EU AI Act, Regulation (EU) 2024/1689, and the UK GDPR and Data Protection Act 2018 where noted.
+
+
+# How this assessment fits with the DPIA and the FRIA
+
+I am often asked why I need three assessments. The honest answer is that they answer different questions, and a system can pass one and fail another. I use this table when I explain it to a board or a hiring manager.
+
+
+Assessment | Question it answers | When I use it | Legal anchor
+DPIA — Data Protection Impact Assessment | May we use this personal data, and is the processing necessary and proportionate? | When processing is likely to result in a high risk to individuals, especially new technology or large-scale processing of personal data. | UK GDPR Article 35; Data Protection Act 2018
+FRIA — Fundamental Rights Impact Assessment | Will this system harm people's fundamental rights — dignity, non-discrimination, privacy, workers' rights? | When deploying a high-risk system (Annex III), and whenever a system could affect rights even if the FRIA is not strictly compelled. | EU AI Act Article 27
+AI Impact Assessment (this document) | What is the full impact of this system — on people, on the organisation, on society and on the environment — and is that impact acceptable? | For any new or high-risk system, before go-live, and at every major change or review. | ISO/IEC 42005; EU AI Act Articles 9 and 27; good governance
+
+My rule of thumb: if a system needs a DPIA, it almost always needs an AI impact assessment as well, because the data questions are only part of the story. If it needs a FRIA, it definitely needs one. And if a system does not need a DPIA — because it uses no personal data, for example — it may still need an AI impact assessment, because a system can harm people without touching their personal data. A scheduling tool that silently cuts everyone's hours is not a data protection problem. It is an impact problem.
+
+
+# Part A — The Assessment Template
+
+
+## 1. System and context
+
+Describe the system in plain language, as you would explain it to someone affected by it. Record the following:
+
+- System: What the system is and what it does, in one paragraph.
+- Provider / deployer: Who provides it and who deploys it, and which of you is the provider and which the deployer under the EU AI Act.
+- Purpose: What problem it is meant to solve, and what the alternative is if we do not use it.
+- Affected people: Who it affects, directly and indirectly, and how many people.
+- Data and outputs: What data it uses, where the data comes from, and what the system outputs.
+- Classification: Whether it is high risk under the EU AI Act (Annex III), limited risk, or minimal risk, and why.
+- Stage: The stage it is at — proposal, pilot, live, or change to a live system — and the date of the decision this assessment supports.
+I also record the context that changes the impact: the size of the organisation, the vulnerability of the people affected, whether the decision is hard to challenge, and whether the system will be used at scale. A system that screens 20 applications a year is a different risk from the same system screening 20,000.
+
+
+## 2. Stakeholders affected
+
+List every group that could be affected, whether or not they are the intended users. I work through this list deliberately, because the people who are harmed are rarely the people who bought the system.
+
+
+Stakeholder group | How they are affected | Vulnerability / power | Consulted?
+Directly affected people (e.g. applicants, customers, patients) |  |  | 
+Staff who use or oversee the system |  |  | 
+Staff whose work is changed by the system |  |  | 
+People indirectly affected (families, communities) |  |  | 
+The organisation itself (reputation, legal exposure, cost) |  |  | 
+Wider society (trust, labour market, public services) |  |  | 
+
+For each group I ask: do they have a way to challenge the decision? Do they know the system exists? Do they have a choice about being affected by it? A person who cannot opt out, cannot see the decision, and cannot challenge it is the person I worry about most.
+
+
+## 3. Impacts on people — individual level
+
+For each impact, I record what could happen, who it happens to, how likely it is, and how serious it would be if it happened. I score likelihood and severity from 1 to 5, and I score from the affected person's point of view, not from the organisation's. A wrong rejection is a minor inconvenience to a company and a lost livelihood to the person rejected.
+
+- Discrimination: Unfair treatment: could the system treat some people worse because of their age, sex, ethnicity, disability, or another protected characteristic — directly, or through a proxy such as a postcode, a name, or an employment gap?
+- Accuracy and error: Wrong decisions: how often could the system be wrong, and what happens to the person when it is? Is the error visible, or does it look like a fair decision?
+- Autonomy: Loss of autonomy: does the system reduce a person's ability to make their own choices, or to be judged as an individual rather than as a pattern?
+- Privacy: Privacy: what does the system learn about a person, including things the person did not tell it — inferences about health, beliefs, or circumstances?
+- Dignity: Dignity and distress: could the way the system treats people cause humiliation, anxiety, or a feeling of being reduced to a score?
+- Access: Access: could the system make it harder for some people to get a job, a service, credit, or support — especially people who are already disadvantaged?
+- Remedy: Remedy: if the system gets it wrong, can the person find out, challenge it, and get it fixed — quickly, and without cost or penalty?
+
+## 4. Impacts on people — societal level
+
+Individual harms add up. I ask what happens if this system is used not once but a thousand times, and if every organisation like ours does the same thing.
+
+- Scale: Scale: what happens if the same decision is made about thousands of people? A 5% error rate is 5 people in a hundred and 500 in ten thousand.
+- Concentration: Concentration: does the system concentrate power — in one vendor, one dataset, one way of judging people — and make it harder for anyone to do things differently?
+- Norms and trust: Norms: does the system normalise treating people as scores, or judging them on data they cannot see or change? What does that do to trust?
+- Labour market: Labour market: does the system change who gets hired, who gets work, or how workers are managed — and who benefits from that change?
+- Equality: Equality: does the system widen an existing gap between groups, even if no individual decision looks obviously unfair?
+- Participation: Democracy and participation: does the system affect people's ability to take part in public life, to speak, to organise, or to be heard?
+I do not expect every system to have a societal impact worth recording. But I do expect the assessor to have asked the question and written down the answer, even if the answer is "no material societal impact, because…". An unasked question is not a clean bill of health.
+
+
+## 5. Impacts on the organisation
+
+- Operational: Operational: what happens if the system is wrong, unavailable, or changed without notice? Can the organisation still do its job?
+- Legal: Legal and regulatory: what laws apply, what could go wrong, and what would the cost be — fines, claims, enforcement, or a regulator's attention?
+- Reputation: Reputation: what would the organisation's response look like on the front page of a newspaper, or in a tribunal hearing?
+- Financial: Financial: what does the system cost to run, to fix, and to defend — and what does it cost if it has to be switched off?
+- People: People: what does the system do to the staff who use it — their skills, their judgement, their morale, their workload?
+- Dependency: Dependency: how dependent are we on the vendor? What happens if the vendor raises its price, changes the model, or goes out of business?
+
+## 6. Environmental and wider impacts
+
+I include this section even when the answer is small, because "we did not think about it" is not an answer a board should accept.
+
+- Energy: Energy and compute: how much energy does training and running the system use, and is that proportionate to the benefit?
+- Data and hardware: Data and hardware: what data is stored, for how long, and what hardware does the system depend on?
+- Wider effects: Wider effects: does the system create waste, encourage over-consumption, or shift costs onto others?
+
+## 7. Likelihood and severity
+
+I score each impact on two scales of 1 to 5, and I multiply them to get a score out of 25. I record the reasoning for each score, not just the number — a score without a reason is a guess.
+
+
+Score | Likelihood — how likely is this impact? | Severity — how serious if it happens?
+1 | Rare — could happen, but we have no reason to expect it | Negligible — minor inconvenience, easily fixed
+2 | Unlikely — possible, but only in unusual circumstances | Minor — noticeable harm, but limited and reversible
+3 | Possible — could happen in normal use | Moderate — real harm to the person, recoverable with effort
+4 | Likely — expected to happen at some point | Major — serious harm, difficult to reverse
+5 | Almost certain — will happen unless we act | Severe — life-changing harm, or harm to many people
+
+
+Score (likelihood × severity) | Band | What I do
+1–4 | Low | Record it and monitor it.
+5–9 | Medium | Mitigate it, and review at the next scheduled review.
+10–14 | High | Mitigate it before go-live, with a named owner and a due date.
+15–25 | Very high | Stop. Do not go live until the impact is reduced, or do not proceed at all.
+
+My decision rule: a single very high residual impact is a stop. I do not average it away, and I do not balance it against the benefits. A system can be very useful and still not be acceptable if it does very serious harm to the people it touches.
+
+
+## 8. Mitigations
+
+For each impact, I record what will be done about it, who owns it, and by when. A mitigation without an owner and a date is a wish, not a control. I also record what evidence will show the mitigation worked — a test result, a log, a re-run of the group outcomes — because I will not close a mitigation on a promise.
+
+
+Impact | Mitigation | Owner | Due date | Evidence it worked
+ |  |  |  | 
+
+I prefer mitigations that remove the cause over mitigations that soften the consequence. Removing a biased feature is better than adding a human check on a biased output. And I record the mitigations I rejected, with the reason — because an interviewer, a regulator, or a future version of me will want to know why the obvious fix was not used.
+
+
+## 9. Consultation
+
+I consult the people who will be affected, not just the people who will use the system. Consultation means telling people what is proposed, in language they can understand, and listening to what they say — including the answer "do not do this". I record who was consulted, when, what they said, and what changed because of it. If nobody affected was consulted, I say so, and I say why. "We did not have time" is a reason, but it is not a good one, and I record it as a gap, not as a justification.
+
+
+## 10. Residual impact and decision
+
+After mitigations, I re-score each impact and record the residual score. Then I make a decision, in one of three forms, and I sign it:
+
+- Proceed: Proceed — the residual impacts are acceptable, and the system may go live as planned.
+- Proceed with conditions: Proceed with conditions — the system may go live only if the conditions are met, and only for the scope stated (for example, a controlled pilot of a fixed number of cases). I list the conditions, the owners, and the dates.
+- Do not proceed: Do not proceed — the residual impacts are not acceptable, and the system must not go live in this form. I record what would have to change for the decision to change.
+I also record the review triggers: what would make me re-open this assessment — a model change, a new group of people affected, a complaint, an incident, a change in the law, or the scheduled review date, whichever comes first.
+
+
+# Part B — Worked example: the HireFlow CV screener
+
+This worked example is fictional. Northbridge Manufacturing Ltd is a fictional company, HireFlow is a fictional AI CV screening system supplied by the fictional vendor TalentScreen Ltd, and every person and figure in this example is invented. I use the same example across my DPIA, FRIA, vendor questionnaire, monitoring plan, incident response plan and audit report, so the figures are consistent throughout. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice.
+
+
+## 1. System and context
+
+Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year for warehouse, production and office roles. In November 2025 it proposed a controlled pilot of HireFlow, a CV screening system that ranks applications and recommends which applicants to shortlist. The pilot covered 100 applications for warehouse operative roles only. Every HireFlow recommendation was reviewed by a named human overseer before any decision was sent to an applicant, and no decision was made solely by the system.
+
+The problem HireFlow was meant to solve was real: the recruitment team was spending most of its time reading applications that did not meet the basic requirements, and shortlisting was taking three weeks. The alternative was to recruit two more advisers, which the company could not afford that year. HireFlow is high risk under the EU AI Act, Annex III — recruitment and selection — so Articles 9 to 15 apply, and a DPIA and a FRIA were completed alongside this assessment. The context that mattered most was that the people affected were job applicants: people who needed work, who had no choice about being screened, and who in most cases would never know a system had judged them.
+
+
+## 2. Stakeholders affected
+
+
+Stakeholder group | How they are affected | Vulnerability / power | Consulted?
+Job applicants (~3,800 a year) | Ranked and shortlisted, or rejected, by the system | High — need work, cannot opt out, cannot see the decision | Yes — 12 recent applicants interviewed, and the wording of the notice tested on 5 of them
+Recruitment advisers (4 staff) | Their shortlisting work changes; they become overseers | Medium — new skills needed, workload changes | Yes — all 4, in two workshops
+Hiring managers | Receive a shortlist they did not build | Low | Yes — 3 managers
+The company | Faster hiring, but legal and reputational exposure if the system is unfair | Low | Board paper, November 2025
+Wider society | If every employer screens the same way, some groups are shut out of work altogether | N/A | No — recorded as a gap; no wider consultation done
+
+
+## 3. Impacts on people — individual level
+
+
+Impact | What could happen | Likelihood | Severity | Score
+Discrimination — age | Applicants aged 50+ progress at 24%, compared with 37% for under-40s, driven by the "recent continuous employment" feature. A qualified 54-year-old was wrongly rejected before a reviewer caught it. | 4 | 4 | 16
+Discrimination — sex | Women are falsely rejected at 18%, compared with 9% for men, because career breaks are scored as a negative. | 4 | 4 | 16
+Discrimination — ethnicity | Black African applicants are selected at 22%, compared with 38% for White British applicants. The vendor's testing did not break this down. | 3 | 4 | 12
+Wrong decisions | The system is wrong about 1 in 8 shortlist decisions. A wrong rejection costs a person a job they were qualified for, and they will never know why. | 4 | 4 | 16
+Loss of autonomy | Applicants are judged as a pattern, not as a person. A covering letter explaining a career break was never passed to the system at all. | 4 | 3 | 12
+Privacy | The system infers things applicants did not state — for example, a health condition from a gap in employment. Applicants did not consent to that inference. | 3 | 3 | 9
+Dignity and distress | Being rejected by a machine, with no explanation and no one to talk to, leaves applicants feeling judged and powerless. | 3 | 3 | 9
+Access | People with non-standard careers — carers, returners, people who retrained — are systematically disadvantaged, and they are often the people who most need the work. | 4 | 4 | 16
+Remedy | Before this assessment, there was no appeal route in the first rejection letter. An applicant who was wrongly rejected had no practical way to challenge it. | 4 | 3 | 12
+
+Four impacts scored 16 — very high. That is the finding that matters most in this assessment. It is also the finding that the vendor's own testing missed, because the vendor reported a single overall accuracy figure and did not break its results down by group. I found the gaps by re-scoring a blind sample myself, which is why I do not accept a vendor's summary as evidence.
+
+
+## 4. Impacts on people — societal level
+
+
+Impact | What could happen | Likelihood | Severity | Score
+Scale | At 3,800 applications a year, a 13-point age gap means roughly 100 older applicants a year are wrongly held back. Over five years, that is 500 people. | 4 | 4 | 16
+Concentration | If the same vendor's system is used by many employers, the same biases are applied to the same people everywhere they apply. There is no second chance with a different system. | 3 | 4 | 12
+Norms and trust | Applicants who suspect they were judged by a machine, and cannot find out why, lose trust not just in this employer but in applying for work at all. | 3 | 3 | 9
+Labour market | The system rewards continuous, unbroken employment — which rewards people whose lives have been uninterrupted, and penalises carers, returners and people who were ill. | 4 | 3 | 12
+Equality | The gaps compound: an older Black woman with a career break is disadvantaged on three counts at once, and no single check catches that. | 3 | 4 | 12
+
+The societal picture is the same as the individual picture, scaled up. That is usually the case with hiring systems: a small bias, applied to thousands of people, becomes a structural barrier. I recorded the wider consultation as a gap — I spoke to applicants and staff, but I did not consult any wider group, and I say so rather than pretending otherwise.
+
+
+## 5. Impacts on the organisation
+
+
+Impact | What could happen | Likelihood | Severity | Score
+Operational | A silent vendor model change (v2.3 to v2.4, 10 November 2025) changed decisions without notice. 41 decisions had to be re-checked, and the pilot was suspended for a day. | 3 | 3 | 9
+Legal and regulatory | Discrimination claims under the Equality Act 2010, and a breach of the UK GDPR rules on solely automated decisions if human review is not real. The EU AI Act duties for high-risk systems also apply. | 3 | 4 | 12
+Reputation | A headline that the company rejects older workers by algorithm would do lasting damage to a manufacturer that hires locally and depends on its community. | 3 | 4 | 12
+Financial | Defending one discrimination claim would cost more than the system saves in a year. Switching the system off mid-recruitment would leave roles unfilled. | 3 | 3 | 9
+People | Recruitment advisers told me they felt they were being asked to rubber-stamp a machine. One said she stopped reading applications properly because the score was always there first. | 4 | 3 | 12
+Dependency | The vendor holds the model, the training data and the logs. If the vendor changes the model or raises its price, the company has no practical alternative in the short term. | 3 | 3 | 9
+
+The staff impact surprised me, and it is the one I would have missed if I had only consulted managers. The advisers' judgement was being eroded by the system, not helped by it — which is why my oversight procedure now presents the case before the score, and why I measure the override rate.
+
+
+## 6. Environmental and wider impacts
+
+The system runs on the vendor's cloud infrastructure. The vendor could not give me an energy figure for training or for running the model, which I recorded as a gap rather than as a clean answer. At the scale of a single employer's shortlisting, the energy use is small, and I scored it low (likelihood 3, severity 1, score 3). I also recorded that the system stores roughly 3,800 applications a year, with logs kept for 12 months, and that deletion is tested rather than assumed — the data flow map sets this out in full.
+
+
+## 7. Mitigations
+
+
+Impact | Mitigation | Owner | Due date | Evidence it worked
+Age, sex and ethnicity gaps | Remove the "recent continuous employment" feature; re-run blind re-scoring by group before any further use | Data and AI Compliance Manager (me) | 12 Dec 2025 | Re-scored group outcomes; gaps closed or pilot stops
+Wrong decisions | Human review of every recommendation; covering letters passed to the system and seen by the overseer | Recruitment Manager | 28 Nov 2025 | Override log; re-checked decisions
+No appeal route | Appeal route in every rejection letter; human re-review within 5 working days | Recruitment Manager | 28 Nov 2025 | Letters checked; appeal log
+Silent model change | Contract clause requiring 30 days' notice of model changes; monitoring plan with weekly group checks during a pilot | Data and AI Compliance Manager (me) | 12 Dec 2025 | Signed contract amendment; monitoring reports
+Vendor testing gaps | Vendor to provide group-level results, not a single accuracy figure, before any renewal | Data and AI Compliance Manager (me) | 12 Dec 2025 | Vendor evidence pack received and checked
+Staff judgement eroding | Oversight procedure: case before score; blind samples; override rate measured monthly | Data and AI Compliance Manager (me) | 28 Nov 2025 | Blind-sample agreement rate; override rate 5–20%
+Dependency on vendor | Exit plan: export of all data and logs; no auto-renewal without a governance review | System Owner | 16 Jan 2026 | Exit plan tested on a sample export
+
+I rejected two mitigations and recorded why. First, I rejected lowering the shortlist threshold for older applicants — it would have hidden the gap rather than fixing it, and it would have been positive discrimination without a lawful basis. Second, I rejected asking the vendor to "tune" the model without showing me the evidence — tuning without evidence is how the gap was created in the first place.
+
+
+## 8. Consultation
+
+I interviewed 12 recent applicants, including 3 who had been rejected, and tested the wording of the transparency notice on 5 of them. Two things they said changed the assessment. First, none of them knew a system had been involved in their application — which is why the notice now goes out before the decision, not after it. Second, what they wanted most was not an explanation of the algorithm; it was a person to talk to, and a way to say "you got this wrong". That is why the appeal route is a person, not a form.
+
+I also ran two workshops with the four recruitment advisers. They told me the score was presented before the application, which meant they formed their view from the number rather than from the person. That changed the oversight procedure. I did not consult any wider societal group, and I record that as a gap: for a system that affects who gets work, a wider consultation — with a local employment charity, for example — would have been better, and I will do it before any full deployment.
+
+
+## 9. Residual impact and decision
+
+
+Impact | Score before | Score after mitigation
+Discrimination — age | 16 | 9
+Discrimination — sex | 16 | 9
+Discrimination — ethnicity | 12 | 6
+Wrong decisions | 16 | 9
+Loss of autonomy | 12 | 6
+Access | 16 | 9
+Remedy | 12 | 4
+Scale (societal) | 16 | 9
+Legal and regulatory | 12 | 6
+Reputation | 12 | 6
+Staff judgement eroding | 12 | 6
+
+Decision: PROCEED WITH CONDITIONS — controlled pilot of 100 applications only. Full deployment is not approved. The conditions are: the "recent continuous employment" feature is removed; blind re-scoring by group is completed and the gaps are closed; the appeal route is in every rejection letter; the vendor gives 30 days' notice of model changes in writing; and group outcomes are checked weekly during the pilot, not monthly. If any condition is not met, or if a weekly check shows a gap re-opening, the pilot stops the same day.
+
+Review triggers: any model change; any complaint or appeal that suggests a pattern; any weekly check showing a group gap above the threshold; a change in the law; or the scheduled review on 12 December 2025, whichever comes first. On that date I re-checked the pilot and extended it rather than approving full deployment, because the fairness gaps had narrowed but not closed. That decision is recorded in the DPIA and the FRIA for this system, and in the audit report.
+
+Signed: Bunmi Ogundare, Data and AI Compliance Manager — 28 November 2025.
+
+
+# Appendix A — Document control
+
+
+Field | Detail
+Document | AI Impact Assessment
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | June 2026
+Related documents | DPIA; FRIA; AI Intake Form; AI Inventory Record; Initial Risk Assessment; Vendor AI Due Diligence Questionnaire; AI Contract Checklist; Post-Market Monitoring Plan; AI Incident Response Plan; Human Oversight Procedure; EU AI Act Articles 9–15 Compliance Checklist; AI Risk Register; AI Audit / Assurance Report; AI Transparency Notice; Data Flow Map
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- A DPIA asks about data, a FRIA asks about rights, and an AI impact assessment asks the wider question: what does this system do to people, to the organisation, and to society?
+- I score from the affected person's point of view, not the organisation's. A wrong rejection is a minor inconvenience to a company and a lost livelihood to the person.
+- My decision rule: one very high residual impact is a stop. I do not average it away.
+- The HireFlow example shows the method working: four impacts scored 16, the vendor's single accuracy figure hiding all of them, and a pilot-only decision with conditions.
+- Consultation changed the assessment: applicants wanted a person to talk to, not an explanation of the algorithm — so the appeal route is a person, not a form.
+- I record the gaps honestly, including the wider consultation I did not do, because an unasked question is not a clean bill of health.

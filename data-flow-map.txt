@@ -1,0 +1,148 @@
+# Data Flow Map
+
+Following personal data through an AI system, end to end
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this document because you cannot govern data you cannot see. Every AI system I am responsible for gets a data flow map before it goes live: one page-by-page account of where personal data comes from, where it goes, who touches it, how long it is kept, and where it is deleted. If I cannot draw the map, the system is not ready — something in the chain is unknown, and unknown data flows are where breaches, unlawful sharing and silent model training hide.
+
+Important note on this document. Part A is the map template itself, written as a blank, company-ready document any organisation can use. Part B is a completed worked example. Every organisation, person and figure in this document is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice. The law referred to is the UK GDPR and Data Protection Act 2018, and the EU AI Act, Regulation (EU) 2024/1689, where noted.
+
+
+# Part A — The Data Flow Map Template
+
+
+## 1. How to read this map
+
+A data flow map follows the data, not the org chart. Each row is one stage in the life of the data, from the moment a person gives it to us to the moment it is deleted. Read it left to right: what data, from whom, to whom, on what lawful basis, kept for how long, and protected how. If any cell is blank, that is a finding — I do not sign a map off with blanks in it.
+
+I keep the map honest with five rules:
+
+1. Name the actual system, not the category. "The vendor's cloud" is not a recipient; "TalentScreen Ltd, HireFlow v2.3, hosted in the EU" is.
+1. Follow the copies, not just the original. A backup, a log, a training set and a support ticket are all places the data lives, and each one needs its own row.
+1. Record what did not happen. If a covering letter was never passed to the system, that belongs on the map too — a missing flow is as important as a present one.
+1. Check it against reality. I sit with the system owner and the vendor and walk through the map stage by stage. A map drawn from a sales brochure is fiction.
+1. Date it and review it. Data flows change when vendors update models, add sub-processors or move hosting. I review the map every six months and after any change.
+
+## 2. The map — blank template
+
+Copy this table for each AI system. One row per stage. Add or remove stages to fit the system, but do not remove a column — each column answers a question someone will ask you.
+
+
+Stage | Data | Source | Recipient | Lawful basis | Retention | Security
+1. Collection | List every field collected, including anything the person types freehand. | Who or what provides it (the person, a form, a third party). | The first system or team that receives it. | UK GDPR Article 6 basis, plus Article 9 condition if special category data is involved. | How long at this stage. | How it is protected in transit and at rest.
+2. Transfer into the AI system | What is sent to the AI system — and what is deliberately not sent. | The sending system. | The AI system, with version number. | Same basis, or a new one if the purpose changes. | How long the AI system holds it. | Encryption, access control, logging.
+3. Processing by the AI system | Inputs, and what the system creates (scores, rankings, flags, summaries). | The AI system itself. | The system output, and who sees it. | The basis for the automated processing; note Articles 22A-22D if a decision is made. | How long outputs are kept. | Model version, change control, access.
+4. Human review | What the reviewer sees, including anything the system did not see. | The AI system and the case file. | The named reviewer. | Same basis; the review is part of the processing. | How long review notes are kept. | Access limited to named reviewers.
+5. Decision and notification | The decision, the reasons given, and the notice sent to the person. | The reviewer and the system. | The person affected. | The basis for the decision, and the right to challenge it. | How long the decision record is kept. | Secure delivery of the notice.
+6. Storage and backups | Every copy: live data, backups, logs, archives. | Each system that stores it. | Each storage location. | The basis for storage. | Retention period for each copy, and the deletion method. | Encryption, access, backup testing.
+7. Sharing and sub-processors | What is shared, with whom, and for what purpose. | Us, or the vendor. | Each recipient, including sub-processors. | The basis for sharing, and the contract or transfer mechanism. | How long the recipient keeps it. | Contract terms, transfer mechanism.
+8. Deletion | What is deleted, and what proof of deletion exists. | The deletion request or schedule. | Everywhere the data lived. | No basis needed — deletion is the end of processing. | Deletion date, and the deadline for each copy. | Deletion tested, not assumed.
+
+For each stage, I also record the system owner, the date the row was last checked, and the evidence I relied on — a contract clause, a vendor statement, a test I ran myself. A map without evidence is a guess.
+
+
+## 3. Transfers outside the UK
+
+Any stage that sends personal data outside the UK gets its own entry here. I record the destination country, the transfer mechanism (adequacy regulations, the International Data Transfer Agreement, or another approved mechanism), the contract that contains it, and the date I last checked that the mechanism was still valid. I also record what happens if the mechanism fails — for example, if a sub-processor moves hosting without telling us, that is an incident, not a detail. A transfer I only discover after the event is a finding in my assurance report, and I say so plainly.
+
+
+## 4. Retention and deletion points
+
+I list every retention period in one place, so that nobody has to hunt through the map to find when something should be deleted:
+
+- Inputs — how long the data the person gave us is kept, and where.
+- Outputs — how long scores, rankings and decisions are kept.
+- Logs — how long system logs are kept, and who can read them.
+- Training data — whether any of this data is used to train a model, and if so, under what approval and for how long.
+- Backups — how long backups live, and how deletion reaches them.
+- Unsuccessful applicants — a shorter period, and a clear deletion date.
+My rule is simple: deletion is tested, not assumed. Once a year I ask for proof that a deleted record is actually gone from the live system, the logs and the backups. If the vendor cannot prove it, I record that as a gap and I do not renew the contract on the same terms.
+
+
+## 5. What the map is for
+
+I use the map in four places. First, in the DPIA: the map is the evidence for the necessity and proportionality assessment. Second, in vendor due diligence: I send the blank map to the vendor and ask them to complete it — what they cannot answer tells me more than what they can. Third, in incident response: when something goes wrong, the map tells me whose data was affected and where it went. Fourth, in assurance: I re-perform the map once a year by tracing a real case through the system and checking that the data went where the map says it went, and nowhere else.
+
+
+# Part B — Worked example: HireFlow CV screener, end to end
+
+This worked example is fictional. Northbridge Manufacturing Ltd is a fictional company, HireFlow is a fictional AI CV screening system supplied by the fictional vendor TalentScreen Ltd, and every person and figure in this example is invented. I use it because it is the same system I assessed in my DPIA, my FRIA, my vendor due diligence questionnaire and my audit report, so the figures and findings are consistent across my portfolio.
+
+
+## The system
+
+Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year. In November 2025 it began a controlled pilot of HireFlow, a CV screening system, to shortlist applications for warehouse and production roles. The pilot covered 100 applications only, and every HireFlow recommendation was reviewed by a named human overseer before any decision was sent to an applicant. I drew this map on 14 November 2025, before the pilot started, and I updated it on 28 November 2025 after the findings in section 5 came to light.
+
+
+## The map — HireFlow
+
+
+Stage | Data | Source | Recipient | Lawful basis | Retention | Security
+1. Collection | Name, contact details, CV (employment history, qualifications, skills), covering letter, right-to-work information. | The applicant, via the careers portal. | Northbridge recruitment team, careers portal database. | Article 6(1)(b) — steps to enter a contract; Article 6(1)(f) legitimate interests for shortlisting. No special category data requested. | Unsuccessful applicants: 6 months from decision. Successful applicants: transferred to the HR file. | TLS in transit; AES-256 at rest; access limited to the recruitment team.
+2. Transfer into HireFlow | CV fields only (name, employment history, qualifications, skills). Covering letter NOT sent — see Gap 1. | Careers portal database. | TalentScreen Ltd, HireFlow v2.3, hosted in the EU. | Article 6(1)(b) — the screening is part of the recruitment process. | Held by the vendor for the duration of the pilot plus 30 days. | TLS in transit; vendor SOC 2 report on file; access by named vendor staff only.
+3. Processing by HireFlow | Inputs as above. Outputs: score (0-1), rank, shortlist/reject recommendation, and the main factors behind the score. | HireFlow v2.3. | HireFlow output screen, seen by the named overseer. | Article 6(1)(b). Not a solely automated decision — human review is required before any decision (UK GDPR Articles 22A-22D). | Scores and recommendations kept for 12 months for audit and monitoring. | Model version locked for the pilot; changes require 14 days' notice under the contract.
+4. Human review | The overseer sees the CV, the score, the reasons, and the covering letter (which the system never saw). | HireFlow output and the case file. | Named overseer (recruitment adviser). | Article 6(1)(b) — review is part of the recruitment process. | Review notes kept for 12 months with the decision record. | Access limited to the named overseer and the recruitment manager.
+5. Decision and notification | Decision (shortlist or reject), reasons in plain language, and the notice telling the applicant how to ask for a human review. | Overseer, with the HireFlow recommendation. | The applicant, by email. | Article 6(1)(b); Articles 22A-22D safeguards applied. | Decision record kept for 12 months; the notice itself kept with the record. | Sent from the recruitment mailbox; no decision sent by the system directly.
+6. Storage and backups | Live data in the careers portal and in HireFlow; nightly backups of the portal; HireFlow logs. | Careers portal; HireFlow. | Portal database (UK); vendor backup (EU); HireFlow logs (EU). | Article 6(1)(b) for the recruitment period; Article 6(1)(f) for the 12-month audit retention. | Portal data 6 months (unsuccessful) or transferred to HR file; backups 30 days; logs 12 months. | Backups encrypted; restore tested quarterly; log access restricted to the system owner and me.
+7. Sharing and sub-processors | CV fields shared with TalentScreen Ltd (processor). TalentScreen uses two sub-processors: a hosting provider in the EU, and an analytics provider in the United States — see Gap 3. | Northbridge recruitment team. | TalentScreen Ltd; hosting sub-processor (EU); analytics sub-processor (US). | Article 28 processor contract; International Data Transfer Agreement for the US transfer. | Vendor holds data for pilot plus 30 days; analytics sub-processor holds aggregated data for 18 months — see Gap 2. | Article 28 terms in the contract; sub-processor list in the contract, changes require 30 days' notice.
+8. Deletion | All applicant data for unsuccessful applicants, including scores, logs and backups, deleted at the end of the retention period; deletion confirmed in writing by the vendor. | Retention schedule; deletion request from me. | Careers portal, HireFlow, backups, logs, sub-processors. | Deletion is the end of processing; no basis needed. | Unsuccessful applicants deleted at 6 months; scores and logs at 12 months; backups on the next cycle (within 30 days). | Deletion tested once a year: I ask for proof that a deleted record is gone from live data, logs and backups.
+
+
+## Transfers outside the UK
+
+
+Data | Destination | Mechanism | Checked | Notes
+Aggregated usage analytics (no names, but includes application counts by role) | United States — analytics sub-processor | International Data Transfer Agreement, signed October 2025 | 14 November 2025 | The vendor's contract described this as "aggregated and anonymised". My testing showed the data could be re-identified for small roles with few applicants — see Gap 3.
+Vendor support access (vendor staff viewing a case to fix a fault) | United States — vendor support team | International Data Transfer Agreement, signed October 2025 | 14 November 2025 | Support access is logged and limited to named staff; no bulk access.
+
+There are no other transfers outside the UK in this map. The hosting, the model and the logs are all in the EU, and the careers portal is in the UK.
+
+
+## Retention and deletion points
+
+
+Data | Kept for | Deleted by | Proof
+Application (unsuccessful applicant) | 6 months from decision | Recruitment team, automated deletion from the portal | Deletion report from the portal, checked by me
+Application (successful applicant) | Transferred to the HR file | HR team, under the HR retention schedule | HR file record
+Score and recommendation | 12 months | Vendor, on my written instruction | Written confirmation from the vendor
+System logs | 12 months | Vendor, automated | Vendor log-retention statement
+Backups | 30 days | Automated, on the next cycle after deletion | Backup deletion log
+Aggregated analytics | 18 months (vendor) — see Gap 2 | Analytics sub-processor | No proof received — see Gap 2
+
+
+## What the map revealed — five gaps
+
+Drawing the map found five gaps. I list them here because the map is only useful if it changes something:
+
+1. Gap 1 — the covering letter never reached the system. Stage 2 of the map showed that the covering letter was not sent to HireFlow. That meant the system scored a two-year caring gap as a negative without the explanation the applicant had given. A human reviewer caught it in the pilot, and the applicant was hired. Fix: covering letters are now passed to the system as part of the input, and the overseer always sees them.
+1. Gap 2 — the vendor kept analytics data for 18 months. Stage 7 showed that the analytics sub-processor held data for 18 months, and the vendor could not provide proof of deletion. Fix: the retention period was renegotiated to 6 months, and proof of deletion is now a contract condition for renewal.
+1. Gap 3 — the "aggregated" transfer could be re-identified. The transfer table showed an analytics transfer to the United States described as anonymised. For roles with only a handful of applicants, the counts identified individuals. Fix: the transfer was paused until the vendor aggregated the data to a level where no individual could be identified, and I recorded the transfer as a finding in the DPIA.
+1. Gap 4 — a silent model change. The map recorded HireFlow v2.3, locked for the pilot. On 10 November 2025 the vendor moved the system to v2.4 without notice, and the pattern of decisions changed. The map is what let me prove the change had happened: the version on the map did not match the version in the logs. Fix: the system was paused the same day, reverted to v2.3, and the contract now requires 14 days' notice of any model change.
+1. Gap 5 — the age gap the map helped me see. The map showed me exactly which fields the system used, including "recent continuous employment". That feature was driving the difference between applicants aged 50 and over, who progressed at 24%, and applicants under 40, who progressed at 37%. Fix: the feature was removed for the pilot, and the age-group progression rate is now checked weekly during a pilot, not monthly.
+All five gaps were recorded in the DPIA and the FRIA for this system, and in my audit report. The pilot was extended rather than approved for full deployment, because the fairness gap had not yet been closed. That is the map doing its job: it did not just describe the data flow, it found the problems in it.
+
+
+# Appendix A — Document control
+
+
+Field | Detail
+Document | Data Flow Map
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | June 2026
+Related documents | DPIA; FRIA; AI Inventory Record; Vendor AI Due Diligence Questionnaire; AI Contract Checklist; Post-Market Monitoring Plan; AI Incident Response Plan
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- If I cannot draw the map, the system is not ready — unknown data flows are where breaches and silent model training hide.
+- I follow the copies, not just the original: backups, logs, training sets and support tickets are all places the data lives.
+- A map without evidence is a guess — I record the contract clause, the vendor statement or the test I ran for every row.
+- Deletion is tested, not assumed: once a year I ask for proof that a deleted record is actually gone from live data, logs and backups.
+- The HireFlow map found five real gaps, including the covering letter the system never saw and the silent move from v2.3 to v2.4 — and the map is what let me prove the change happened.

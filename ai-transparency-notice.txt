@@ -1,0 +1,164 @@
+# AI Transparency Notice
+
+What to tell people when AI is used on them — EU AI Act Articles 13 and 50; UK GDPR Articles 22A–22D
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this notice template because transparency is where AI governance meets a real person. A candidate, a customer or a tenant does not care about our risk register. They care about one thing: was a machine involved in a decision about me, what did it do, and can I challenge it? If we cannot answer those three questions in plain language, we are not ready to use the system.
+
+The law gives me three anchors. Article 13 of the EU AI Act requires high-risk systems to be transparent enough that the deployer can understand how they work, what their limits are, and how to interpret their output. Article 50 requires people to be told when they are interacting with an AI system, and when AI-generated content — including a deepfake — is presented to them. And under the UK GDPR, a person must not be subject to a decision based solely on automated processing that has a legal or similarly significant effect on them, unless an exception applies and safeguards are in place — including the right to human intervention, to express their point of view, and to contest the decision (UK GDPR Articles 22A–22D).
+
+Important note on this document. Part A is a blank, company-ready notice template: replace the square-bracketed fields with your own system, organisation and contact details and it will work as it stands. Part B contains completed worked examples. Every organisation, person and figure in this document is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice.
+
+
+# Part A — The Notice Template
+
+
+## How I write a transparency notice
+
+Before the template itself, here are the rules I hold myself to. A notice that breaks these rules is not transparent, however long it is.
+
+1. Plain language first. I aim for a reading age of about 13. I test every notice on someone outside the team before it goes live, and I ask them: did you understand what the AI did, and what you can do about it? If they cannot answer, I rewrite it.
+1. Tell people before the decision, not after it. A notice sent with a rejection letter is too late. People must know AI is involved while they can still do something about it — for example, by adding information the system needs, or by asking for a human review.
+1. Say what the AI actually did. "We use AI to support our decisions" tells a person nothing. I name the system, say what it was asked to do, and say what weight its output carried — did it decide, recommend, rank, or simply sort?
+1. Say what data it used — and what it did not use. People worry most about the data they did not know we had. I list the inputs plainly, and I say explicitly when sensitive data was not used.
+1. Give a real route to a human. A named role, a working email address, and a time limit. "Contact us" with no address and no deadline is not a route.
+1. Keep it short enough to read. The full notice should fit on one to two pages. The detail lives in the DPIA, the FRIA and the technical documentation — the notice points to them, it does not repeat them.
+
+## The template
+
+Title: How we use AI in [decision or service — for example, "recruitment", "credit decisions", "customer support"]
+
+[Organisation name] uses an AI system called [system name] to [what it does — for example, "help us shortlist job applications"]. This notice explains what the system does, what information it uses, how decisions are made, and what you can do if you disagree.
+
+
+### 1. What AI was used, and what it does
+
+[System name] is [a short description in plain language — for example, "a computer program that reads job applications and ranks them against the requirements of the role"]. It was supplied by [vendor name, if relevant]. It does not [say plainly what it does not do — for example, "decide who gets the job", "look at your social media", "use your photograph"].
+
+
+### 2. What data it uses
+
+The system uses the following information about you:
+
+- [Data item 1 — for example, "the information in your CV and covering letter"]
+- [Data item 2 — for example, "your answers to the application questions"]
+- [Data item 3]
+It does not use [list anything people might reasonably worry about — for example, "your age, your health, your social media accounts, or any information from a credit reference agency"]. If the system infers anything about you — for example, a skill level from your work history — I say so here, and I say what it is used for.
+
+
+### 3. How the decision is made
+
+The system [explains the logic in plain language — for example, "compares the words and experience in your application with the requirements of the role, and gives each application a score out of 100"]. The most important factors are [list two to four, in plain language]. The system is [accurate / limited — be honest: for example, "right about 8 times in 10 on our tests, and it is less reliable where an applicant's experience does not follow a standard pattern, such as a career break"].
+
+
+### 4. Human review
+
+A human being reviews [every decision / every decision to reject / a sample of decisions — say which]. The reviewer is [role — for example, "a member of our recruitment team"]. They see [what they see — the application, the score, the reasons, and anything you have told us]. They can agree with the system, disagree with it, or ask for more information. No decision is made by the system alone.
+
+
+### 5. How to ask for a human review or challenge a decision
+
+If you think a decision about you is wrong, you can ask for it to be looked at again by a person. Email [email address] or write to [postal address], and tell us [what to include — your name, the role or reference number, and what you think is wrong]. A person who was not involved in the original decision will review your case from the beginning, and we will tell you the outcome and the reason, in writing, within [number] working days.
+
+
+### 6. How to complain
+
+If you are not happy with how we handled your request, you can complain to [internal route — for example, our complaints team at email address]. You can also complain to the Information Commissioner's Office (ICO) at ico.org.uk, or call 0303 123 1113. If the system is a high-risk system under the EU AI Act, you can also raise a concern with the market surveillance authority in the country where the system was deployed.
+
+
+### 7. Where to get more information
+
+Our privacy notice explains how we handle your personal data: [link or location]. If you want more detail about how this system works, email [email address] and ask for [the data protection officer / the Data and AI Compliance Manager]. We will answer within [number] working days.
+
+
+## Drafter's checklist — before this notice goes live
+
+
+# | Check | Passes if...
+1 | Plain language | Someone outside the team can explain back what the AI did and what they can do about it.
+2 | Named system and purpose | The system is named, and its job is described in one sentence.
+3 | Inputs listed | Every data item the system uses is listed; anything sensitive that is not used is named.
+4 | Logic explained | The main factors are listed in plain language; accuracy and limits are stated honestly.
+5 | Human review real | The reviewer, what they see, and their power to override are all stated.
+6 | Challenge route works | A working email and address, a time limit, and a promise of a written reason.
+7 | Complaint route included | Internal route and the ICO are both given.
+8 | Sent at the right time | People receive it before the decision, not with the outcome.
+9 | Matches the DPIA and FRIA | The notice says nothing the DPIA, FRIA or risk assessment contradicts.
+10 | Version controlled | Version number, date and owner recorded; review date set.
+
+
+# Part B — Worked examples
+
+These worked examples are fictional. Northbridge Manufacturing Ltd, ShopWell Ltd, TalentScreen Ltd and every person named in them are invented. I use them because they show the template filled in honestly — including the limits of the system, which is the part most organisations are tempted to leave out.
+
+
+## Example 1 — Job applicant notice: HireFlow CV screener
+
+Northbridge Manufacturing Ltd uses an AI system called HireFlow to help us shortlist job applications. This notice explains what the system does, what information it uses, how decisions are made, and what you can do if you disagree.
+
+1. What AI was used, and what it does. HireFlow is a computer program that reads job applications and ranks them against the requirements of the role. It was supplied by TalentScreen Ltd. It does not decide who gets the job, and it does not look at your social media, your photograph, or any information you did not give us.
+
+2. What data it uses. HireFlow uses the information in your CV and covering letter, and your answers to the application questions. It does not use your age, your sex, your ethnicity, your health, or your address. Your covering letter is included: if you explain a gap in your employment, the system is given that explanation.
+
+3. How the decision is made. HireFlow compares the words and experience in your application with the requirements of the role and gives each application a score out of 100. The most important factors are relevant experience, the qualifications the role needs, and the skills listed in the job description. HireFlow is right about 8 times in 10 on our tests. It is less reliable where an applicant's experience does not follow a standard pattern — for example, a career break, a change of industry, or a qualification gained overseas. That is why a human being always reviews the result.
+
+4. Human review. Every HireFlow recommendation is reviewed by a member of our recruitment team before any decision is sent to you. The reviewer sees your full application, the score, and the reasons the system gave. They can agree with the system, disagree with it, or ask for more information. No application is rejected by the system alone.
+
+5. How to ask for a human review or challenge a decision. If you think a decision about you is wrong, email recruitment-review@northbridge-manufacturing.example or write to Recruitment Review, Northbridge Manufacturing Ltd, [address]. Tell us your name, the role you applied for, and what you think is wrong. A person who was not involved in the original decision will review your case from the beginning, and we will tell you the outcome and the reason, in writing, within five working days.
+
+6. How to complain. If you are not happy with how we handled your request, you can complain to our complaints team at complaints@northbridge-manufacturing.example. You can also complain to the Information Commissioner's Office (ICO) at ico.org.uk, or call 0303 123 1113.
+
+7. Where to get more information. Our privacy notice explains how we handle your personal data: northbridge-manufacturing.example/privacy. If you want more detail about how HireFlow works, email dpo@northbridge-manufacturing.example. We will answer within five working days.
+
+Why I wrote it this way. I included the accuracy figure and the warning about non-standard career patterns because that is the honest limit of the system, and it is exactly the limit that mattered in our pilot — a reviewer caught a wrong rejection of a 54-year-old applicant whose covering letter had not been passed to the system. The notice now states explicitly that covering letters are included, because that is a promise the applicant can hold us to. I also name what the system does not use, because that is what applicants ask about first.
+
+
+## Example 2 — Chatbot disclosure: ShopAssist
+
+Short disclosure shown at the start of a chat with ShopAssist, the customer service chatbot used by fictional retailer ShopWell Ltd:
+
+"You are chatting with ShopAssist, an AI assistant. It can answer questions about orders, deliveries and returns, and it can offer a refund of up to £25. For anything else — including larger refunds, complaints, or anything about your health or finances — it will pass you to a real person. ShopAssist only uses what you type in this chat and your order history. It does not record your voice and it does not look at your social media. If you would rather speak to a person at any point, type "human" and you will be connected."
+
+Why I wrote it this way. Article 50 requires people to be told they are interacting with an AI system. I keep the disclosure to four sentences and put it at the start of the chat, not buried in terms and conditions. It states the limit — refunds up to £25 — because that is the decision that affects the customer, and it gives a one-word route to a human. I tested this wording on five customers; all five understood they were talking to a machine and how to reach a person.
+
+
+## Example 3 — Credit decision notice: CreditCheck affordability tool
+
+Short notice given to an applicant before an affordability check, for the fictional CreditCheck tool used by a lender:
+
+"We use an AI system called CreditCheck to help us decide whether you can afford this loan. It looks at your income, your regular outgoings, and your existing borrowing, and it gives a recommendation: approve, refer, or decline. A member of our lending team reviews every recommendation before a decision is made, and they can disagree with the system. We do not use your postcode on its own to judge you, and we do not use your social media. If you disagree with the decision, email lending-review@example or write to us, and a different person will look at your case again within five working days and tell you the reason in writing. You can also complain to the Information Commissioner's Office at ico.org.uk."
+
+Why I wrote it this way. Credit is a high-risk use under the EU AI Act, and the consequence of a wrong decision is severe, so I say plainly that a person reviews every recommendation and that a postcode alone is not used — that was a real finding in our assessment, where postcode was acting as a proxy for ethnicity. The notice is short because the applicant reads it before the check, when they still have time to correct the information we hold about them.
+
+
+## What I check after a notice goes live
+
+- Do people actually read it? I check the open and click rates where the notice is sent digitally, and I ask the team what questions people still ask — a question asked often is a sentence the notice failed to write.
+- Do challenges come in? A notice with no challenges at all is suspicious: either nobody read it, or the route does not work. I test the challenge email address myself every quarter.
+- Does it still match the system? I re-check the notice at every review of the system, and immediately after any change to the inputs, the logic, or the human review arrangement. A notice that describes last year's system is worse than no notice, because it misleads.
+- Is it still plain language? I re-test the wording once a year on someone outside the team.
+
+# Appendix — Document control
+
+
+Field | Detail
+Document | AI Transparency Notice
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | June 2026
+Related documents | AI Policy and Acceptable Use Policy; DPIA; FRIA; Human Oversight Procedure; Post-Market Monitoring Plan; EU AI Act Articles 9–15 Compliance Checklist
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- Transparency is a test, not a document: can the affected person explain back what the AI did and what they can do about it?
+- Tell people before the decision, not with the rejection letter — a notice that arrives too late is not transparency.
+- Name what the system does not use. That is what people worry about first, and it is a promise they can hold us to.
+- The HireFlow notice states the system's limits honestly — including that it is less reliable for non-standard career patterns — because that limit caused a real wrong rejection in the pilot.
+- A challenge route is only real if it works: I test the email address myself every quarter, and a notice with no challenges at all is a warning sign.

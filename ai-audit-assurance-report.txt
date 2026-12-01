@@ -1,0 +1,253 @@
+# AI Audit / Assurance Report
+
+An independent-style review of an AI system and its governance — EU AI Act Articles 9–15, UK GDPR and the organisation's own framework
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this report template because a governance framework is only as good as the evidence that it is actually working. An assurance review is how I test that: I pick a system, I look at the documents, I re-run the checks myself, I talk to the people doing the work, and I write down plainly what I found — including what is not working. A review that finds nothing is a review that did not look hard enough.
+
+This document has two parts. Part A is the report template itself, written as a blank, company-ready document any organisation can adopt. Part B is a completed worked example: my assurance review of the HireFlow CV screener pilot.
+
+Important note on this document. Every organisation, person and figure in this document is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice. The law referred to is the EU AI Act, Regulation (EU) 2024/1689, and the UK GDPR and Data Protection Act 2018 where noted.
+
+
+# Part A — The Report Template
+
+
+## 1. Purpose and scope
+
+State in one paragraph why this review was done and what question it answers. A good scope statement names the system, the period covered, the standard I measured it against, and what is out of scope. I always write the scope before I start fieldwork, and I agree it with the system owner, so nobody can say afterwards that I looked at the wrong thing.
+
+A scope statement should cover:
+
+- The system and version reviewed, and the use it was put to.
+- The period covered by the review.
+- The standard: which articles of the EU AI Act, which parts of the UK GDPR, and which internal policies and procedures I measured against.
+- What is out of scope — for example, the vendor's own development practices, or systems other than the one named.
+- Who asked for the review and who will receive the report.
+
+## 2. Independence
+
+I write down my independence in every report. I state whether I designed the controls I am reviewing, and if I did, what I did to keep the review honest — for example, re-running tests from the raw data rather than relying on my own earlier work, and having the findings reviewed by a second person. A reviewer who will not name their own conflict is not independent. Where I designed a control and also tested it, I say so, and I mark the finding as one I have tested twice from different angles.
+
+
+## 3. Method and evidence
+
+I set out the method so that anyone could repeat the review and reach the same findings. My method always includes:
+
+1. Document review: the DPIA, FRIA, risk assessment, inventory record, vendor questionnaire and contract, monitoring plan, incident log, override log, training records and meeting minutes.
+1. Re-performance: I re-run a sample of checks myself from the raw data — I do not rely on someone else's summary. For a screening system, I re-score a sample of applications blind and compare my results with the system's.
+1. Interviews: I talk to the system owner, the human overseers, the DPO and at least one person who was affected by a decision, where that is possible.
+1. Observation: I watch an overseer work through a live case, and I check that the tools and information they need are actually available to them.
+1. Testing: I test the controls — for example, I check that logs can actually be used to reconstruct a decision, and that a model change is actually notified before it goes live.
+I list every piece of evidence I relied on, and I keep the working papers. If I could not get evidence I asked for, I record that as a finding, not as a footnote.
+
+
+## 4. How I rate findings
+
+I rate every finding by severity, and I use the same definitions every time so that findings can be compared across reviews:
+
+
+Severity | Meaning | Action expected
+Critical | A control is missing or failing and people are being harmed, or could be harmed, now. The system should be paused. | Pause the system or the affected use; fix before restart; report to the accountable executive the same day.
+High | A control is weak or missing and there is a real risk of harm, a breach of law, or a wrong decision that cannot be undone. | Fix within 30 days; interim controls in place within 5 working days.
+Medium | A control exists but is not working as designed, or evidence is incomplete. Harm is possible but not happening now. | Fix within 60 days.
+Low | A minor gap, a documentation weakness, or an improvement that would make the control stronger. | Fix within 90 days, or at the next review.
+
+I also rate the overall opinion, using four levels: Substantial assurance, Reasonable assurance, Limited assurance, or No assurance. I never give Substantial assurance where a High or Critical finding is open, and I never soften an opinion to make the report easier to read.
+
+
+## 5. Findings
+
+Each finding follows the same structure, so the reader can see the whole story at a glance:
+
+- Finding: what is wrong, in one sentence.
+- Evidence: what I saw, tested or was told — with dates, figures and document references, not opinions.
+- Risk: what could happen if it is not fixed, written from the affected person's point of view.
+- Recommendation: what should change, specific enough that someone can do it.
+- Owner and due date: a named role, and a date I will follow up on.
+- Management response: what the system owner says they will do, in their own words.
+I write findings about controls, not about people. If a person made a mistake, I ask what in the process allowed it — the training, the workload, the tool, the instruction — and I write about that.
+
+
+## 6. Overall opinion
+
+The overall opinion is my honest answer to the question the review was asked: can the organisation rely on this system's governance? I give the opinion, I explain it in three or four sentences, and I say what would have to change for the opinion to improve. I do not bury a Limited assurance opinion in the middle of a cheerful summary.
+
+
+## 7. Management response and follow-up
+
+I record the system owner's response to each recommendation, and I agree a follow-up date. I re-test every High and Critical recommendation on its due date — I do not close it because someone says it is done; I close it when I have seen the evidence. The follow-up review is a short note, not a second full review, but it is a real check.
+
+
+# Part B — Worked example: assurance review of the HireFlow CV screener pilot
+
+This worked example is fictional. Northbridge Manufacturing Ltd is a fictional company, HireFlow is a fictional AI CV screening system supplied by the fictional vendor TalentScreen Ltd, and every person and figure in this example is invented. I use it because it shows a review that found real problems, said so plainly, and still let the pilot continue — with conditions.
+
+
+## Review details
+
+
+Field | Detail
+System reviewed | HireFlow CV screener, version 2.3 (later 2.4), supplied by TalentScreen Ltd
+Organisation | Northbridge Manufacturing Ltd (fictional)
+Use | Shortlisting applications for warehouse and production roles; controlled pilot of 100 applications only
+Period covered | 3 November – 12 December 2025
+Standard | EU AI Act Articles 9–15; UK GDPR Articles 22A–22D; Northbridge AI Policy and Acceptable Use Policy; AI Governance Framework and Operating Model
+Requested by | Accountable Director, Northbridge Manufacturing
+Reviewer | Bunmi Ogundare, Data and AI Compliance Manager
+Report date | 15 December 2025
+Independence note | I designed the pilot's governance arrangements (DPIA, FRIA, monitoring plan). To keep this review honest I re-ran all tests from the raw application data, blind re-scored a sample of 20 applications myself, and had my findings reviewed by the DPO before issue.
+
+
+## Method and evidence
+
+I reviewed the DPIA, FRIA, initial risk assessment, vendor due diligence questionnaire, contract, post-market monitoring plan, incident log, override log (14 overrides), training records for three overseers, and the minutes of the AI Governance Group meeting of 28 November 2025. I blind re-scored 20 applications and compared my shortlist with HireFlow's. I interviewed the system owner, two overseers and the DPO. I watched an overseer work through three live cases. I tested whether a decision could be reconstructed from the logs, and whether a model change was notified before it went live. The vendor declined to share its training-data licence evidence, which I record as Finding 6.
+
+
+## Findings summary
+
+
+No. | Finding | Severity | Owner | Due
+1 | Age gap in outcomes not detected by the vendor's testing | High | Data and AI Compliance Manager | 16 January 2026
+2 | Silent vendor model change (v2.3 to v2.4) with no notification | Critical | System Owner | 19 December 2025
+3 | Covering letters not passed to the system | High | System Owner | 16 January 2026
+4 | No evidence for the 'recent continuous employment' feature | High | Vendor (via System Owner) | 16 January 2026
+5 | Override log reviewed, but no action taken on the pattern | Medium | Data and AI Compliance Manager | 30 January 2026
+6 | Training-data licence evidence not provided by the vendor | Medium | System Owner | 30 January 2026
+7 | Applicant notice tested and understood, but appeal route not in the first letter | Low | System Owner | 13 February 2026
+
+
+## Finding 1 — High: age gap in outcomes not detected by the vendor's testing
+
+Evidence: Evidence: In the pilot, applicants aged 50 and over progressed to interview at 24%, compared with 37% for applicants under 40. Women were falsely rejected at 18%, compared with 9% for men, and Black African applicants were selected at 22%, compared with 38% for White British applicants. The vendor's fairness summary stated 'no bias found'. When I asked for the group results behind that summary, the vendor had tested by sex only, on a sample of 200 applications, and had not tested by age or ethnicity at all.
+
+Risk: Risk: Qualified older applicants are being rejected for reasons that have nothing to do with their ability to do the job. If this continued at full deployment — about 3,800 applications a year — the same gap would affect hundreds of people, and the organisation would be unable to show it had tested for it.
+
+Recommendation: Recommendation: I will re-run blind re-scoring on the full pilot sample by age, sex and ethnicity before any decision on full deployment, and I will require the vendor to provide group results for every protected characteristic it holds, or to confirm in writing that it does not hold the data and why.
+
+Owner and due date: Owner: Data and AI Compliance Manager. Due: 16 January 2026.
+
+Management response: The system owner accepted the recommendation and agreed that no full-deployment decision will be taken until the re-scoring is complete.
+
+
+## Finding 2 — Critical: silent vendor model change with no notification
+
+Evidence: Evidence: On 10 November 2025 the vendor moved HireFlow from version 2.3 to version 2.4 without telling Northbridge. The change was found only because monthly monitoring showed the age gap widening in the second month of the pilot. The contract requires 14 days' notice of a model change and a re-test before go-live. Neither happened. Forty-one decisions were made on version 2.4 before the change was detected.
+
+Risk: Risk: A system can change its behaviour without anyone who is accountable for it knowing. Every decision made on the new version is unreliable, and the organisation cannot show it controlled the system it deployed.
+
+Recommendation: Recommendation: I suspended the system the same day the change was found, reverted to version 2.3, and required a human review of all 41 decisions made on version 2.4. Five applicants who had been wrongly rejected were invited to interview. I also required the vendor to confirm in writing that no model change will be applied without the 14 days' notice in the contract, and to name a contact for change notifications.
+
+Owner and due date: Owner: System Owner. Due: 19 December 2025.
+
+Management response: The system owner accepted the recommendation, and the vendor has confirmed the notice arrangement in writing. This finding is closed, subject to my re-test at the follow-up review.
+
+
+## Finding 3 — High: covering letters not passed to the system
+
+Evidence: Evidence: HireFlow was given applicants' CVs but not their covering letters. In one case, a 54-year-old applicant's two-year career gap — spent caring for her mother full-time — was explained in her covering letter, but the system scored the gap as a negative and recommended rejection. The overseer caught it and overrode the recommendation; the applicant was interviewed and offered the role.
+
+Risk: Risk: The system judges people on incomplete information, and the people most affected are those with caring responsibilities or non-standard career paths. The overseer caught this one; the next one may not be caught.
+
+Recommendation: Recommendation: I will require covering letters to be passed to the system as part of the input, and I will check that the overseer always sees them. I will re-check every recommendation in the pilot where the gap feature contributed to the score.
+
+Owner and due date: Owner: System Owner. Due: 16 January 2026.
+
+Management response: The system owner accepted the recommendation. Covering letters are now included in the input, and four applicants were re-checked; two were invited to interview.
+
+
+## Finding 4 — High: no evidence for the 'recent continuous employment' feature
+
+Evidence: Evidence: The feature that drove three of the age-gap rejections — 'recent continuous employment' — has no documented justification. The vendor could not explain why it predicts job performance, and its testing had not been broken down by age. The feature penalises anyone with a career break, including carers and people returning from ill health.
+
+Risk: Risk: A single unexplained feature can quietly exclude a whole group of people, and because it looks like a neutral measure of experience, nobody questions it.
+
+Recommendation: Recommendation: I will require the vendor to justify the feature with evidence, or remove it. Until then it is suspended for the pilot.
+
+Owner and due date: Owner: Vendor, via the System Owner. Due: 16 January 2026.
+
+Management response: The vendor could not justify the feature, and it has been removed from the model for the pilot.
+
+
+## Finding 5 — Medium: override log reviewed, but no action taken on the pattern
+
+Evidence: Evidence: The override log was kept properly — 14 overrides, each with a reason — but when the same reason appeared three times (the 'recent continuous employment' feature), nobody escalated it. The pattern was only picked up when I reviewed the log during this review.
+
+Risk: Risk: An override log that nobody acts on is a record of problems, not a control. The same error keeps happening while the evidence sits in a file.
+
+Recommendation: Recommendation: I will add a monthly pattern check to the monitoring plan: any reason appearing three times, or any group appearing in more than a quarter of overrides, is escalated to the AI Governance Group the same month.
+
+Owner and due date: Owner: Data and AI Compliance Manager. Due: 30 January 2026.
+
+Management response: The system owner accepted the recommendation.
+
+
+## Finding 6 — Medium: training-data licence evidence not provided by the vendor
+
+Evidence: Evidence: I asked the vendor for evidence of the licences for its training data, as required by the due diligence questionnaire. The vendor provided a general statement that its data is 'lawfully obtained' but no licences, no source list and no date range. The contract requires the vendor to hold the evidence and to share it on request.
+
+Risk: Risk: If the training data was used without a proper licence, the organisation is deploying a system built on data it has no right to use, and it cannot show it checked.
+
+Recommendation: Recommendation: I will require the vendor to provide the source list and licence evidence within 30 days, and I will record the gap in the risk register until it is provided.
+
+Owner and due date: Owner: System Owner. Due: 30 January 2026.
+
+Management response: The system owner accepted the recommendation and has written to the vendor.
+
+
+## Finding 7 — Low: appeal route not in the first letter
+
+Evidence: Evidence: Applicants were told that AI was used and that a human reviewed the decision, and the wording tested well. But the first letter did not tell them how to appeal or ask for a human review; that information was only on the website. Two applicants asked by email instead, and both were answered within five working days.
+
+Risk: Risk: A right that is not explained in the letter is a right most people will not use.
+
+Recommendation: Recommendation: I will add the appeal route and the five-working-day response time to the first letter, and I will test the revised wording before it goes live.
+
+Owner and due date: Owner: System Owner. Due: 13 February 2026.
+
+Management response: The system owner accepted the recommendation.
+
+
+## What worked well
+
+- Human oversight worked. The overseers caught wrong recommendations, overrode them, and recorded their reasons. One override led directly to the removal of an unjustified feature and to a qualified applicant being hired.
+- Monitoring worked. The monthly group-outcome check is what found the silent model change — without it, version 2.4 would still be running.
+- The pilot was kept small. Because the pilot was limited to 100 applications, the harm from the model change was limited to 41 decisions, all of which were reviewed.
+- The incident was handled well. The system was paused the same day, affected applicants were contacted, and the recovery was evidenced before restart.
+
+## Overall opinion: Limited assurance
+
+I give Limited assurance. The governance around HireFlow is real — the DPIA and FRIA were done, human oversight works, and monitoring caught a serious problem. But a Critical finding was open at the time of this review: the vendor changed the model without telling anyone, and the organisation had no way of knowing until the damage showed up in the outcomes. Until the change-notification control is proven to work, and until the age gap is re-tested and closed, I cannot give more than Limited assurance. The pilot may continue, with the conditions in this report, but full deployment is not approved.
+
+What would have to change for the opinion to improve: the vendor's change-notification arrangement proven over two consecutive model changes; blind re-scoring by age, sex and ethnicity showing no unexplained gap; the training-data licence evidence provided; and the override-pattern check operating for one full month.
+
+
+## Follow-up
+
+I will re-test Finding 2 on 19 December 2025, Findings 1, 3 and 4 on 16 January 2026, and Findings 5 and 6 on 30 January 2026. I will issue a short follow-up note after each re-test, and a full re-review before any decision on full deployment. No recommendation will be closed on the strength of a promise; I will close it when I have seen the evidence.
+
+
+# Appendix A — Document control
+
+
+Field | Detail
+Document | AI Audit / Assurance Report
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | June 2026
+Related documents | DPIA; FRIA; AI Governance Framework and Operating Model; Post-Market Monitoring Plan; AI Incident Response Plan; EU AI Act Articles 9–15 Compliance Checklist; AI Risk Register
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- Assurance is testing, not ticking boxes: I re-run checks from the raw data, I blind re-score a sample, and I watch people work.
+- I rate findings by severity and I never soften an opinion — a Critical finding open means the opinion is Limited, whatever else is working.
+- I write findings about controls, not people: if someone made a mistake, I ask what in the process allowed it.
+- I never close a recommendation on a promise. I close it when I have seen the evidence.
+- The HireFlow review shows the whole approach: Limited assurance, seven findings, the pilot allowed to continue with conditions, and full deployment not approved.

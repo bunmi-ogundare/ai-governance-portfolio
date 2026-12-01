@@ -1,0 +1,229 @@
+AI GOVERNANCE PORTFOLIO
+Applying the EU AI Act:
+Four Real-Life Scenarios
+How I classify AI systems, assign provider and deployer duties, and turn Articles 9–15, Article 50 and the GPAI rules into controls, tests and evidence — worked through four realistic cases.
+Bunmi Ogundare  •  December 2026
+Prepared as part of my AI governance training (Phase 3: Law and regulation, Lessons 22–36).
+
+How to read this document
+Each scenario follows the same order, because that is the order I would work in on the job:
+Background — the fictional organisation, the system, and the question I was asked.
+Classification, step by step — prohibited, high, limited or minimal risk, with the Article 5, Annex III or Article 50 reasoning written down.
+Provider vs deployer — whose duties are whose, and whether anything in the plan would change the role.
+Duties that apply — the specific articles, and what each one demands in practice.
+Controls and evidence — what I would put in place, and what artefact proves it works.
+Decision — go, conditional go, or no-go, with reasons.
+What I did as the governance analyst — the concrete work, in my own voice.
+Interview-ready takeaway — the one-minute answer I would give if asked about this case.
+A short methods section at the start explains the classification routine I use in every scenario, and a closing section pulls the four cases together into the habits an employer can expect from me.
+My classification routine — used in all four scenarios
+I classify before anything else, and I record the reasoning. The routine is four questions, in this order:
+Is this use prohibited? Check Article 5 first. If yes, stop — do not tier it as high risk and do not look for a control that makes it acceptable.
+Is the use listed in Annex III, or is the AI a safety component of a product already regulated in the EU? If yes, it is high risk.
+Does it interact with people or create synthetic content? If yes, plan Article 50 transparency duties, even if it is not high risk.
+If none of the above applies, it is minimal risk — it still goes on the AI inventory, and I set a review trigger in case the use changes.
+Then I decide the role — provider or deployer — per system and per use, never once for the whole company. A deployer that substantially modifies a system, rebrands it as its own, or changes its intended purpose into a high-risk one can become a provider in substance, with the full build duties. I check that before any change is agreed, not after.
+Finally, I turn each applicable article into a test, a control and an evidence folder. Article 9 is the risk file; Article 10 is the dataset records and bias examination; Article 11 is technical documentation before launch; Article 12 is logs I have actually used to reconstruct a decision; Article 13 is deployer instructions tested with real users; Article 14 is oversight rehearsed, including the override; Article 15 is accuracy declared per purpose and group, with robustness and security tested, not asserted.
+The Act in one page — the facts I rely on
+
+
+Scenario 1 — The CV screener going to Europe
+High risk  •  Annex III employment  •  Conditional GO
+Background
+Northgate Recruitment is a fictional UK recruitment firm with 60 staff. It buys a CV-screening tool, called HireFlow in this scenario, from a US supplier to rank applicants for warehouse and customer-service roles. Most of its clients are UK firms. One large client, a logistics group, now wants Northgate to recruit for its sites in Germany and the Netherlands as well. The operations lead asks the new governance analyst — me — a simple question: “Are we okay to use the same tool for the EU roles?”
+The tool ranks applications and recommends who progresses to interview. A recruiter makes the final decision, but in practice most recruiters follow the ranking. The supplier's sales material describes the tool as “bias-free” and quotes a single overall accuracy figure of 94%. No selection rates by sex, age or ethnicity have been shared, and nothing has been said about the data the model was trained on.
+Step-by-step classification
+Prohibited? No. Nothing in Article 5 covers screening job applications. The use is not social scoring, manipulation, untargeted facial scraping, workplace emotion inference or predictive policing.
+High risk? Yes. Recruitment and selection, including screening and ranking of applicants, is listed in Annex III under employment and worker management. For the EU roles the tool is a high-risk AI system. That is the classification that decides everything else.
+Transparency? Yes, as well — candidates must be told AI assists screening, and how to ask for human reconsideration. But transparency is in addition to the high-risk duties, not instead of them.
+UK roles: the Act does not apply directly to hiring for UK-only roles, but UK GDPR, the Equality Act 2010 and the UK automated-decision safeguards (Articles 22A–22D, as reformed by the Data (Use and Access) Act 2025) do. Northgate decides to run one high standard across both, rather than two weaker ones — one control set, mapped to both regimes.
+Classification recorded: high risk (Annex III, employment), signed by the operations director, with the Annex III heading, the reasoning and the date. A classification with no record helps nobody.
+Provider vs deployer
+Provider: the US supplier. It built the tool and places it on the market, so it carries the heavy build duties — risk management, data governance, technical documentation, conformity assessment, registration and post-market monitoring.
+Deployer: Northgate. It uses the tool under its own authority to decide whose applications progress. Deployer duties are real work: use the system as instructed, assign competent human oversight, monitor operation, keep logs, inform candidates, and carry out a fundamental rights impact assessment (FRIA) where required.
+Role-change warning: Northgate plans to retrain the ranking on its own past hiring data, rebrand the candidate portal with its own name, and add a prediction of whether a candidate is “likely to stay 12 months”. Any one of those could make Northgate a provider in substance for that version. I flag this in writing before the plan hardens, and the retraining idea is paused pending legal advice. That flag, sent early, is one of the most valuable things a governance analyst does.
+Duties that apply (Articles 9–15)
+
+Controls and evidence
+Evidence request in contract language: no EU deployment until the provider's documentation pack is received and reviewed. The purchase is not cancelled — it is sequenced. Evidence first, deployment second.
+Blind re-scoring test before launch: a held-back set of past applications, re-scored blind. The tool progresses men and women at similar rates but progresses applicants over 50 at a markedly lower rate, driven largely by a feature rewarding “recent continuous employment”. That is both an Act problem (Articles 9, 10 and 14 are not satisfied on this evidence) and an Equality Act problem.
+Oversight designed to be real: any week with zero overturns triggers a review, because zero usually means rubber-stamping. A dummy application test proves it — a strong candidate ranked low because of a career break is progressed by the recruiter, and the log proves oversight worked.
+Candidate information and challenge route: candidates are told AI assists screening, told how to request human reconsideration, and given a route that reaches a person within a set time.
+Monthly group monitoring after launch, with a named owner and a review date.
+Decision: CONDITIONAL GO — after the condition is met
+The launch decision is a conditional no-go at first: the “recent continuous employment” feature is removed or justified with evidence, the test is rerun, and monthly group monitoring is set as a launch condition. Two months later the gap narrows to within the agreed threshold, the retest is filed, and EU deployment launches with monitoring, a review date and a named owner. The condition was the point: a go without it would have put a discriminatory tool into live hiring in two countries.
+
+What I did as the governance analyst
+I classified the system before anything else and wrote the reasoning down. I mapped the roles and caught a plan — retraining and rebranding — that would have changed Northgate from deployer to provider. I turned the provider's marketing into a documented evidence gap, logged it as a high risk, and paused EU use until the pack arrived. I designed oversight that can be proved from the logs, ran the group test that found the age gap, and held the launch until the retest passed. None of that needed quoting the regulation at length. It needed running its logic, in order, in writing.
+Interview-ready takeaway
+“Yes — employment, including recruitment and selection, is in Annex III, so screening and ranking tools are high risk. That triggers Articles 9 to 15 for the provider and deployer duties for the employer: use as instructed, competent human oversight, monitoring, logs and information to candidates. I would also apply UK GDPR and Equality Act duties for UK hiring, and run one control set for both. And I would check whether any plan to retrain or rebrand the tool would make us a provider.”
+
+Scenario 2 — The chatbot that started deciding refunds
+Limited risk tipping toward high risk  •  Article 50 transparency  •  GPAI duties  •  Conditional GO
+Background
+ShopWell is a fictional UK retailer with an online store and 40 high-street shops. Its customer-service chatbot, ShopAssist, answers product questions and helps customers find items. It is built on a large general-purpose AI (GPAI) model supplied by a major model provider, accessed through an API. The chatbot was launched as a limited-risk transparency case: customers are told they are talking to AI, and AI-generated product images are labelled.
+Six months later the product team proposes an upgrade: let ShopAssist decide refund requests under £50 automatically, using the customer's order history and the reason given in chat. The team calls it “just a chatbot upgrade” and plans to ship it in three weeks.
+Step-by-step classification
+Prohibited? No. Nothing in Article 5 covers answering product questions or deciding small refunds.
+High risk? Not as launched. But the refund upgrade changes the use. Deciding refund claims is a decision with financial effect on a customer, and if the same pattern is extended to credit terms, affordability checks or eligibility decisions, it moves toward the Annex III essential-services area. Even at £50, an automated decision that refuses a refund needs the Article 50 transparency and the UK automated-decision safeguards — and the tier must be re-examined before launch, not after a complaint.
+Transparency (Article 50)? Yes, from day one: customers must be told they are interacting with AI at first interaction, in clear language — not buried in terms and conditions. AI-generated images must be labelled, and the label must survive the publishing chain.
+GPAI layer: the model underneath ShopAssist carries its own duties. The model provider owes documentation, information to downstream providers, a copyright policy and a public summary of training content; for models posing systemic risk, more — evaluation, adversarial testing, incident tracking and cybersecurity.
+Classification recorded: limited risk as launched (Article 50); refund-decision use to be re-tiered before any launch, with the re-tiering trigger written into the change process. A chatbot that starts deciding refunds is no longer just a chatbot.
+Provider vs deployer
+GPAI model provider: builds the foundation model; owes the GPAI duties (documentation, training-content summary, copyright policy, evaluation and incident tracking for systemic-risk models).
+ShopWell (application provider/deployer): builds ShopAssist on top of the model and puts it into service under its own name. Whatever the model provider owes, ShopWell still owes the full duties for its own application — the base model's compliance is an input, never a substitute.
+Model changes are system changes: if the model provider quietly moves ShopAssist to a new model version, answer style shifts and new failure modes can appear. Change-notification clauses and version logging are the controls for exactly this.
+Duties that apply
+
+Controls and evidence
+Disclosure tested like any user-facing requirement: on the real interface, in the real languages, with users who were not briefed. If a tester cannot say when they learned it was AI, the control fails.
+Golden-question test set for the chatbot: refunds, delivery, faulty goods, shared accounts, vulnerable customers. Run on every model-version change as a regression suite — the model is the platform, ShopAssist is the app.
+Refund pilot with a human in the loop: for the first month every automated refund decision is sampled and reviewed by a person, with overturns logged. A week with zero overturns triggers a review.
+Opt-out and challenge journey tested end to end: a test customer challenges a refusal, submits new evidence, and times how long a human answer takes.
+Version log: model name, version, date changed, tests rerun, results filed. No silent engine swaps.
+Decision: CONDITIONAL GO — chatbot continues; refund automation paused
+ShopAssist as a product-advice chatbot continues — limited risk, transparency duties met and evidenced. The refund-decision upgrade does not ship in three weeks. It ships only after the re-tiering decision, the DPIA update, the human-review route and the sampled pilot are in place. The product team's “just a chatbot upgrade” framing was the risk: regulators and auditors look at what the system actually does, not what it is called.
+
+What I did as the governance analyst
+I caught the tier change at the point the feature was proposed, not after a customer complained. I separated the two layers — the GPAI model and ShopWell's application — and asked for the evidence each layer owed. I made the refund decision a re-tiering event with a written record, insisted on a DPIA update, and designed the challenge route as a service I could test myself. I also treated the model version as a release: no unlogged engine change, and a regression suite on every update.
+Interview-ready takeaway
+“A chatbot is limited risk under Article 50 — disclose it is AI, label synthetic content. But the tier follows the use, not the product name. The moment it starts deciding refunds, I re-tier it, update the DPIA, and build the UK automated-decision safeguards: notice, representations, and human review that can change the answer. And I log the model version, because a change of engine is a change of system.”
+
+Scenario 3 — The feature that had to be refused
+Unacceptable risk  •  Article 5 prohibited practice  •  NO-GO
+Background
+Meridian Logistics is a fictional UK warehouse operator with 400 staff across three sites. A vendor offers a “workforce wellbeing” system: cameras in the warehouse that infer workers' emotions from their faces, score each shift's mood, and flag staff who look stressed, tired or disengaged to their line manager. The vendor says the system is “EU AI Act compliant” and offers a discount if Meridian signs before the end of the quarter. The operations director asks me to “run a quick governance check so we can get it in”.
+A second proposal arrives in the same month from a different team: a housing association, Harbourside Homes (fictional), wants a tenant “trust score” combining rent-payment history, complaints and “community behaviour” into one number, used across housing allocation, repairs priority and tenancy reviews. I treat it in the same review because it raises the same question: is this a use the law allows at all?
+Step-by-step classification
+Prohibited? Yes — for the warehouse cameras. Article 5 bans inferring emotions in the workplace (with only narrow medical or safety exceptions, which do not apply here). There is no compliance route: no risk assessment, no DPIA, no consent form and no vendor certificate makes a banned practice lawful. The governance answer is not “add a control” — it is “stop, do not build it.”
+Prohibited? Yes, in substance — for the tenant trust score. Social scoring of people by a public authority, and general-purpose scoring that follows a person across contexts with consequences in unrelated areas, is the pattern Article 5 prohibits. Renaming it a “trust score” or a “wellbeing score” does not change what it is. A score that ranks citizens and follows them across services is social scoring in a new jacket.
+High risk or limited risk? Neither question arises. Once a use is prohibited, tiering stops. I do not tier a banned practice as high risk and I do not debate it as a cost-benefit question.
+UK law, for completeness: even without the Act, both proposals would face UK GDPR (no lawful basis for this processing, and inferred emotion data is sensitive), the Equality Act (emotion inference penalises people whose expressions differ, including many disabled people) and employment law. The Act's ban is the headline; it is not the only reason to refuse.
+Classification recorded: unacceptable risk (Article 5), with the reasoning, the vendor's claim, and the decision, signed and filed. A refused prohibited use, evidenced, is governance succeeding.
+Provider vs deployer
+The vendor is the provider of the camera system, but that does not help Meridian: deploying a prohibited system is itself prohibited. “The vendor said it was compliant” is not a defence, and a vendor's “EU compliant” claim never replaces my own check.
+For the trust score, Harbourside Homes would be both the deployer and, if it built the scoring logic in-house, the provider. Either way the ban applies to the use.
+I also record the commercial pressure — the end-of-quarter discount — because that is exactly the pressure that makes a written refusal valuable later.
+Duties that apply
+
+Controls and evidence
+Article 5 screening at intake, for every new use: a one-page checklist applied before any procurement discussion. Near-ban reasoning is written down and escalated — governance lives at these edges.
+Vendor-feature check: new features inside an existing product get the same screening as a new product. A banned practice can arrive dressed as a feature inside a larger system.
+Refusal letter to the vendor, kept on file, stating the Article 5 basis plainly and asking for the lawful alternative. Polite, short, and final.
+Briefing note for the operations director and the housing team explaining the human pattern behind the ban — power imbalance and dignity — not just the article number. People remember the pattern; they forget the citation.
+Decision: NO-GO — both proposals refused
+Both proposals are refused, in writing, with reasons. No pilot, no “limited trial”, no anonymised version — the ban does not have a trial mode. The lawful alternatives are offered instead, and the screening checklist is added to the intake process so the next proposal is caught earlier. Saying no, with evidence, is the deliverable here.
+
+What I did as the governance analyst
+I recognised the ban early, before procurement momentum made refusal expensive. I did not let the vendor's compliance claim or the discount deadline set the timetable. I wrote the refusal down with the article and the reasoning, offered lawful alternatives instead of just saying no, and fixed the intake checklist so the pattern is caught next time. The most useful thing I produced in this scenario is a one-page “no” that would stand up in front of a regulator.
+Interview-ready takeaway
+“Article 5 bans a short list of practices outright — workplace emotion inference is one of them, and social scoring is another. There is no control set that makes them acceptable, so the answer is a documented refusal, not a mitigation plan. I would also check for renamed versions of the same practice, because vendors do not always call a trust score a trust score.”
+
+Scenario 4 — The affordability check that decides who gets credit
+High risk  •  Annex III essential services  •  DPIA + FRIA  •  Conditional GO
+Background
+Fairlend is a fictional UK lender offering small personal loans online. It wants to replace its manual affordability checks with an AI system, LendScore, bought from a specialist vendor. LendScore takes a customer's income, outgoings, bank-transaction categories and credit-file data, and recommends approve, refer or decline. A human underwriter reviews “refer” cases, but “approve” and “decline” are usually actioned as recommended. Fairlend also wants to offer the same product to customers in Ireland, so the EU rules are in scope from the start.
+The vendor's documentation is thin: an overall accuracy figure, no selection rates by age, sex or ethnicity, no statement of the training data, and a standard contract that says the vendor “accepts no liability for lending decisions”. The compliance team asks me to assess the system before the board signs the contract.
+Step-by-step classification
+Prohibited? No. Credit decisions are not on the Article 5 list.
+High risk? Yes. Access to essential private services — creditworthiness evaluation — is listed in Annex III. For the Irish customers the system is high risk under the Act; for UK customers the same controls are needed under UK GDPR, the FCA's Consumer Duty and the Equality Act, so Fairlend runs one control set for both markets.
+Transparency? Yes — customers must be told AI is involved in the decision, and how to challenge it.
+Automated decision? In substance, yes. A human who actioned nearly every recommendation without real review is a rubber stamp (Lesson 10), and the law treats that as solely automated decision-making. That triggers the UK safeguards in Articles 22A–22D: inform the person, let them make representations, provide human intervention, and let them contest the outcome.
+Classification recorded: high risk (Annex III, essential services — credit), with the automated-decision analysis and the rubber-stamp finding written down. Calling a rubber stamp “human in the loop” does not make it one.
+Provider vs deployer
+Provider: the LendScore vendor. It owes Articles 9–15, conformity assessment, registration and post-market monitoring.
+Deployer: Fairlend. It owes the deployer duties — use as instructed, competent human oversight, monitoring, logs, information to customers, incident reporting back to the provider, and a fundamental rights impact assessment (FRIA) before use in the EU.
+Contract gap: the vendor's “no liability for lending decisions” clause does not move Fairlend's duties. The employer — here, the lender — is liable for discrimination its tools produce, whoever built them. The contract must require documentation, incident notification, change notification and audit rights, or the gap is logged as a risk and the contract is not signed as drafted.
+Duties that apply (Articles 9–15, plus UK law)
+
+Controls and evidence
+Group testing before launch: on a held-back set of past applications, re-scored blind, the system declines applicants over 55 at a higher rate, driven by a feature rewarding “recent continuous employment”. The launch is paused until the feature is justified or removed and the test is rerun — the same failure pattern as the Amazon hiring tool, in a credit setting.
+Challenge journey tested end to end: a test customer is declined, submits evidence the data missed (a repaid debt), and a human reviewer overturns the decision within days. Every safeguard in Articles 22A–22D appears in that story — because it was built before launch.
+Monthly monitoring: approval and decline rates by protected group, overturn rates, complaint themes, and model drift. A month with zero overturns triggers a review.
+DPIA that changed the design: the necessity step removes 17 of 40 proposed data fields; the model performs almost identically, the privacy risk drops sharply, and the DPIA records why each surviving field earns its place. The DPIA is written before launch — an assessment after deployment is evidence the duty was missed.
+FRIA for the EU deployment: impact on fundamental rights (non-discrimination, access to services, privacy) assessed before use, with mitigations and a review date.
+Decision: CONDITIONAL GO — after the conditions are met
+No launch, and no contract signature as drafted, until: the vendor supplies the documentation pack and group performance data; the “recent continuous employment” feature is justified or removed and the test rerun; the human-review route is staffed and timed; the DPIA and FRIA are signed; and the contract carries documentation, incident and change-notification duties. With those in place, a phased launch — “refer” cases first, then a sampled rollout of automated decisions — is a conditional go. The conditions are the product: without them, Fairlend would be lending on a score it cannot explain, to customers it cannot answer.
+
+What I did as the governance analyst
+I classified the system, named the rubber stamp for what it was, and mapped one control set across the EU Act, UK GDPR, the Consumer Duty and the Equality Act. I turned the vendor's thin documentation into a contractual condition instead of a post-signature surprise. I ran the group test that found the age gap, tested the challenge journey myself, and held the launch until the retest passed. The board got a decision it could defend, not a sales deck.
+Interview-ready takeaway
+“Credit scoring is Annex III essential services, so it is high risk — Articles 9 to 15, a DPIA, and a FRIA for EU use. Because the underwriter mostly follows the score, it is solely automated in substance, so the UK safeguards in Articles 22A to 22D apply: notice, representations, and human review that can change the answer. I would test outcomes by protected group before launch, because the lender — not the vendor — is liable if the model discriminates.”
+
+What the four scenarios show together
+
+Habits an employer can expect from me
+I classify before anything else — prohibited, high, limited or minimal — with reasons recorded.
+I decide provider or deployer per system and per use, and I watch for changes that shift the role.
+I turn each article into a test, a control and an evidence folder — and I test the evidence by reconstructing a real decision from it.
+I never accept a headline accuracy figure without group results and dataset information.
+I confirm dates from official sources and say so, instead of bluffing — several application dates in the Act have moved or are still being finalised.
+I design the challenge route as a service I can test myself, and I treat a week with zero overturns as a warning sign, not a success.
+How this fits my other portfolio work
+This piece builds on my earlier portfolio: the HireFlow CV-screener case (NIST AI RMF, Govern–Map–Measure–Manage end to end), the ShopAssist risk-tiering work covering all 12 NIST Generative AI Profile risk areas, and the 12-project portfolio pack. The same fictional organisations reappear here deliberately — HireFlow/Northgate and ShopAssist/ShopWell — so a reader can see one system examined through two frameworks. The method is the same throughout: a fictional worked example, a decision, and evidence a sceptic would accept.
+Sources and further reading
+Regulation (EU) 2024/1689 (EU AI Act) — in force 1 August 2024; prohibitions and AI literacy from 2 February 2025; GPAI duties from 2 August 2025; most Annex III high-risk duties from 2 August 2026.
+My Phase 3 training materials: Lessons 22–36 and the EU AI Act Deep Dive (classification, roles, Articles 9–15, timelines and enforcement) and the UK GDPR Deep Dive (DPIA, automated decisions, inferences as personal data).
+UK GDPR and the Data Protection Act 2018; Data (Use and Access) Act 2025, Articles 22A–22D; Equality Act 2010; FCA Consumer Duty.
+Real-world references are labelled as such in each scenario: Reuters (Amazon hiring tool, October 2018); CNIL / ICO / Dutch DPA (Clearview AI fines, 2022–2024); Reuters / BBC (Taylor Swift deepfakes, January 2024); New York State Department of Financial Services (Apple Card report, March 2021).
+All organisations, people and figures in the four scenarios are fictional worked examples, presented as portfolio work, not as work done for a real employer.
+Important — read this first. Every organisation, person, product name and figure in the four scenarios is fictional. These are worked examples written to show how I would apply the EU AI Act in practice; they are portfolio work, not work done for a real employer, and they must not be presented as such. Where a real case is mentioned — for example the Amazon hiring tool or Clearview AI — it is labelled clearly as a real-world reference, separate from the fictional scenario. This document explains the law in plain English for learning and job preparation. It is not legal advice. Where a date or a detail matters for a real decision, check the official source first: several application dates in the Act have been, or are still being, adjusted.
+
+Fact | What it means here
+In force | 1 August 2024. Applies in stages, not on one date.
+Prohibitions + AI literacy | Applied from 2 February 2025 — already live.
+General-purpose AI duties | Applied from 2 August 2025.
+Most high-risk duties (Annex III) | Apply from 2 August 2026; longer transition for AI embedded in regulated products, to 2 August 2027. Details have been subject to adjustment — always re-check the official source before relying on a date.
+Fines | Up to €35 million or 7% of worldwide turnover for the gravest breaches (prohibited practices). High-risk and transparency breaches sit lower. The structure matters more than the headline: bans first, paperwork last.
+Enforcement | National market-surveillance authorities, plus the EU AI Office for general-purpose AI.
+UK position | No statutory tiers in the UK. The UK is principles-led and sector-led (Lesson 30), but the Act still applies where a system is placed on the EU market or affects people in the EU — so a UK analyst must be able to tier under EU rules. UK GDPR, the Equality Act 2010 and the Data (Use and Access) Act 2025 apply alongside it for UK uses.
+
+Article | Duty | What it means for Northgate
+Art. 9 — Risk management | Continuous risk management across the lifecycle, including foreseeable misuse | A living risk file for the screening use, updated when the use or the data changes; misuse cases tested, not assumed away.
+Art. 10 — Data governance | Training, validation and test data relevant, representative, examined for bias, documented | Demand the training-data statement and the bias examination. Test selection rates by sex, age and ethnicity on Northgate's own applicants — do not accept the vendor's global figure.
+Art. 11 — Documentation | Technical documentation before market placement | A documentation pack from the provider, reviewed and filed before EU use — not marketing material.
+Art. 12 — Logging | Automatic logs that let a decision be reconstructed | Logs kept under Northgate's control; I test them by reconstructing a real past decision from the log alone.
+Art. 13 — Transparency to deployers | Instructions honest and complete enough to use the system safely | Written instructions, tested with real recruiters: capabilities, limits, and when not to trust the score.
+Art. 14 — Human oversight | Oversight designed in, with people who can understand, override and switch off | Recruiters see the full application, not just the score; they can and do progress candidates the tool ranked low; overturns are logged.
+Art. 15 — Accuracy & robustness | Accuracy declared per purpose and group; resilience to errors and attacks | Accuracy per group, not one headline number; robustness testing on edge cases such as career breaks and non-standard CV formats.
+
+Real-world reference (not part of the fictional scenario): Amazon built a CV-screening tool trained on ten years of its own hiring data. It learned to penalise CVs containing the word “women's” — for example, “women's chess club” — because most past hires had been men, and Amazon scrapped the project (Reuters, October 2018). That is the failure mode Northgate's blind re-scoring test is designed to catch before launch.
+
+Duty | Source | What it means for ShopWell
+Disclose AI at first interaction | Art. 50 | Chatbot says it is AI in its first message, in plain language, in the languages customers use. Tested with real users who were not briefed.
+Label synthetic content | Art. 50 | AI-generated images labelled; labels checked through the publishing chain so export does not strip them.
+GPAI documentation & change notice | GPAI chapter | Model name and version recorded; provider documentation requested and filed; engine changes trigger retesting.
+Automated-decision safeguards (UK) | UK GDPR Arts. 22A–22D | For refund refusals: tell the customer the decision was automated, accept representations, provide human review that can reach a different answer, and record all of it.
+DPIA | UK GDPR | Re-run the DPIA for the refund use before launch — new purpose, new risks, new controls.
+Human oversight | Art. 14 (if high-risk) / good practice | A human reviewer empowered to overturn a refusal, with a response time. A rubber stamp — approving every output without real review — is still solely automated in substance.
+
+Real-world reference (not part of the fictional scenario): In January 2024, sexually explicit AI-generated fake images of Taylor Swift spread widely on X and were viewed millions of times before the platform acted — at one point searches for her name were temporarily blocked. The images were not labelled as fake. Article 50 exists for exactly this: AI-generated content, especially deepfakes, must be clearly marked, and platforms need a plan before a viral fake, not after (Reuters / BBC, January 2024).
+
+Duty | Source | What it means here
+Do not deploy a prohibited practice | Art. 5 | Stop. Document the refusal. Do not redesign around the wording — a reworded ban is still a ban.
+AI literacy | Art. 4 | Staff who proposed the system need to understand why it is banned, so the next vendor pitch does not get further. A short briefing for the operations team, recorded.
+Record the decision | Accountability (UK GDPR) / good practice | Written record: what was proposed, which ban applies, who decided, when, and what lawful alternative was offered.
+Offer lawful alternatives | Good practice | For wellbeing: anonymous, voluntary staff surveys and a confidential support route — no cameras, no scoring. For tenancy: decide each service on its own relevant facts, with a human decision and a challenge route.
+
+Real-world reference (not part of the fictional scenario): Clearview AI scraped billions of photos from the internet to build a facial-recognition database without people's consent. France's regulator fined it €20 million (October 2022), the UK's ICO fined it £7.5 million (May 2022), and the Dutch regulator fined it €30.5 million (2024). Under the AI Act, untargeted scraping of faces to build recognition databases is now a banned practice — a system like this could not lawfully be built in the EU at all.
+
+Article / law | Duty | What it means for Fairlend
+Art. 9 — Risk management | Continuous risk management, including foreseeable misuse | Risk file covering wrongly declined customers, model drift as the economy changes, and misuse of the score for other products.
+Art. 10 — Data governance | Relevant, representative data, examined for bias | Training data examined for historic bias; proxies for protected characteristics (postcode, transaction categories) tested, not assumed harmless.
+Art. 11 — Documentation | Technical documentation before placement | Full pack from the vendor before the board signs — not after.
+Art. 12 — Logging | Logs that reconstruct a decision | Every decision logged with inputs, score, threshold and reviewer. I reconstruct a declined application from the log alone.
+Art. 13 — Instructions | Honest, complete deployer instructions | When the score should not be trusted, what the underwriter must check, and how to override.
+Art. 14 — Human oversight | Competent oversight that can override | Underwriters see the full file, not just the score; they have time, training and authority to overturn; overturns logged and reviewed.
+Art. 15 — Accuracy | Accuracy declared per purpose and group | Approval and decline accuracy by age, sex and ethnicity; performance monitored as economic conditions change.
+UK GDPR + DPIA | Lawful basis, minimisation, DPIA before high-risk processing | DPIA done before launch, risks written from the customer's viewpoint, residual risk signed by an accountable owner.
+UK GDPR Arts. 22A–22D | Safeguards for solely automated significant decisions | Notice, representations, human review that can change the answer, and a recorded outcome.
+FCA Consumer Duty | Good outcomes for retail customers | Fair value, clear communication, support for customers in difficulty — the score must not quietly punish vulnerability.
+Equality Act 2010 | No direct or indirect discrimination | Group outcome testing before and during use; any disparity investigated and justified, or the model changed.
+
+Real-world reference (not part of the fictional scenario): In 2019, Apple Card applicants complained that credit-limit decisions seemed to give men much higher limits than women with similar finances. New York's financial regulator investigated for two years and, in March 2021, found no unlawful discrimination — but it criticised the bank's governance, including weak explanations for decisions and poor handling of complaints. Even when no discrimination is found, a regulator will still judge you on whether you can explain the decision, test the model and handle challenges.
+
+Scenario | Tier | Decision | The one thing it proves
+1. CV screener (Northgate) | High risk — Annex III employment | Conditional GO | Classification decides everything downstream; a deployer can become a provider.
+2. Retail chatbot (ShopWell) | Limited, tipping toward high | Conditional GO (chatbot) / paused (refunds) | The tier follows the use, not the product name; the GPAI model is a separate layer.
+3. Emotion cameras / trust score | Unacceptable — Art. 5 | NO-GO | Some uses have no compliance route; a documented refusal is governance succeeding.
+4. Credit affordability (Fairlend) | High risk — Annex III essential services | Conditional GO | One control set, mapped across the EU Act, UK GDPR, Consumer Duty and equality law.

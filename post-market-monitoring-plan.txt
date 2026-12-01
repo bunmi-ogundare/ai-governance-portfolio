@@ -1,0 +1,194 @@
+Post-Market Monitoring Plan
+Watching AI systems after go-live — and knowing when to stop them
+Bunmi Ogundare, Data and AI Compliance Manager
+December 2025
+
+This is portfolio work, not work done for a real employer. All organisations, people, systems and figures in this document are fictional worked examples, created to show how I apply AI governance in practice. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first.
+
+Contents
+1. Why I monitor after go-live
+2. Purpose and scope
+3. What I monitor
+4. Metrics and thresholds
+5. Monitoring frequency by risk tier
+6. Roles and responsibilities
+7. Reporting
+8. Escalation and stop rules
+9. Model changes and re-testing
+10. Incidents, complaints and challenges
+11. Review triggers and records
+12. Worked example — monitoring the HireFlow pilot
+13. My sign-off — and what I would say in an interview
+Appendix A — Monitoring schedule
+Appendix B — Document control
+
+1. Why I monitor after go-live
+A system that passes its tests before go-live can still fail afterwards. The data it sees changes, the people it affects change, the vendor changes the model underneath it, and the small biases I measured at launch quietly grow. I have seen the same pattern in testing for years: a build that passes on day one and degrades in production because nobody was watching it. Post-market monitoring is how I make sure that does not happen to an AI system.
+
+Monitoring is also a legal duty, not just good practice. For a high-risk system under the EU AI Act, the provider must run post-market monitoring and the deployer must monitor the system in use, watch for serious incidents, and feed what it finds back up the chain. Under UK GDPR I must be able to show that personal data is still being handled lawfully and that the risks in my DPIA have not grown. And under the Equality Act, a fairness gap that appears after launch is still my employer's liability — "it was fair when we bought it" is not a defence.
+
+So I treat go-live as the start of the work, not the end of it. The risk assessment and the DPIA say what I expect to happen. This plan says how I will check whether it is actually happening — and what I will do when it is not.
+
+2. Purpose and scope
+This plan sets out how I monitor every AI system on our AI inventory after it goes live, what I measure, how often, who is responsible, and what happens when a threshold is crossed. It applies to every system on the inventory, from a minimal-risk spam filter to a high-risk CV screener — the depth of monitoring follows the risk tier, but no live system is unmonitored.
+
+It covers systems we build, systems we buy, and systems built on general-purpose AI models. It covers the model, the data, the people affected, and the humans who oversee it. It does not replace the risk assessment, the DPIA or the incident response plan — it is the routine that tells me whether those documents are still true.
+
+In scope: every live AI system has a monitoring owner, a monitoring frequency, and a set of metrics with thresholds.
+In scope: every metric has a named source, a named reviewer, and a written record.
+In scope: every threshold breach has a defined action and a deadline — including stopping the system.
+
+I review this plan itself every six months, and whenever a system is added, retired, or materially changed.
+
+3. What I monitor
+I monitor seven things. Each one answers a different question, and together they tell me whether the system is still safe, fair and lawful.
+
+3.1 Accuracy and performance
+Does the system still do what it claimed to do? I track accuracy against the pass marks agreed before go-live, measured on recent real cases — not on the vendor's original test set. I watch for drift: accuracy falling, or the system behaving differently on new kinds of input. A slow decline is as important as a sudden failure, and it is easier to miss, so I plot the trend rather than looking at one month in isolation.
+
+3.2 Fairness by group
+This is the monitoring I care about most. I measure outcomes by sex, age, ethnicity, disability and any other protected characteristic the system affects, and I compare them with the baseline I recorded before go-live. I do not wait for a complaint to tell me a group is being disadvantaged — by then the harm has already happened. I also watch for proxy discrimination: a feature that looks neutral but tracks a protected characteristic, such as "recent continuous employment" tracking age.
+
+3.3 Data drift and input quality
+I check what is actually going into the system: has the mix of applicants, customers or cases changed? Are fields missing, or filled in differently? Is the system being used for cases it was never designed for? If the input population has shifted, the test results from before go-live may no longer apply, and I re-test before I trust the outputs.
+
+3.4 Human oversight
+I monitor the humans, not just the machine. How often are overseers overriding the system — and how often are they simply accepting it? A week with zero overrides is a warning sign, not a success: it usually means rubber-stamping. I sample overridden and accepted decisions, check that overrides were recorded with reasons, and check that overseers still have the time, information and authority to change an outcome.
+
+3.5 Incidents, complaints and challenges
+I count and classify every incident, every complaint, every subject-access request and every challenge to an automated decision. I look for patterns: the same complaint twice is a signal, not a coincidence. I track how long challenges take to resolve, and whether the human review actually changes outcomes — a challenge route that never overturns anything is a control that is not working.
+
+3.6 Model, vendor and environment changes
+I log every change to the model, the training data, the vendor's terms, and the environment the system runs in. A general-purpose model sitting underneath our product can change without us asking — and when it does, our testing was run on the old engine. No model change goes live for us without a notification, a version record, and a re-test (see Section 9).
+
+3.7 Security and data protection
+I monitor access to the system and its data, retention against the limits I set, and any unauthorised use — including staff pasting personal data into an unapproved tool. I check that logs are complete enough to reconstruct a decision, and that prompts and outputs are not being kept longer than the DPIA allows.
+
+4. Metrics and thresholds
+Every metric below has two thresholds. Amber means "investigate and report" — I look into it, I record what I found, and I decide whether to act. Red means "act now" — I escalate, I restrict or pause the system, and I do not wait for the next scheduled review. I set the numbers before go-live, with the system owner, and I write down why I chose them. A threshold I invent after a failure is not a threshold — it is an excuse.
+
+Metric | How I measure it | Amber — investigate | Red — act now
+Overall accuracy | Against the agreed pass mark, on recent real cases | Below pass mark for one month, or falling for two months in a row | Below pass mark by 5 points or more, or falling for three months
+Group outcome gap | Selection / success rate by protected group, vs baseline | Any group gap 5 points wider than baseline | Any group gap 10 points wider than baseline, or any new gap
+False rejection rate by group | Share of qualified people wrongly rejected, by group | Any group 5 points above the overall rate | Any group 10 points above the overall rate
+Override rate | Share of decisions overseers change | Below 2% or above 40% in a month | Zero overrides in a month, or above 60%
+Challenge rate and overturn rate | Challenges received, and share overturned on human review | Challenges up 50% on the previous month | Overturn rate above 25%, or a challenge unanswered after 10 working days
+Incident count | Incidents and near-misses logged | Any serious incident, or 3 minor incidents in a month | Any incident causing harm, or a repeated serious incident
+Data drift | Change in the mix of inputs vs the pre-launch population | A material shift in any key input | A shift that invalidates the pre-launch fairness testing
+Model change | Any change to model, version or training data | Any change notified without test evidence | Any change made without notification
+
+I record the threshold, the actual figure, and the action taken, every time I measure. A metric without a record is a metric I cannot defend.
+
+5. Monitoring frequency by risk tier
+High-risk systems get the closest watch, because the harm of a failure is greatest. But minimal-risk systems are still monitored — lightly, and on a schedule — because a system can drift into a higher tier, and because "minimal risk" is a classification I made, not a fact of nature.
+
+Risk tier | Routine monitoring | Full review | Fairness testing
+High | Monthly | Every 6 months | Monthly, by group
+Limited | Quarterly | Every 12 months | Every 6 months
+Minimal | Every 6 months | Every 12 months | Annually, or on change
+Prohibited (refused) | Not applicable — the system must not be deployed | Not applicable | Not applicable
+
+I also monitor out of cycle whenever a trigger fires (see Section 11) — a complaint, an incident, a model change, a new user group, or a threshold breach. The schedule is the minimum, not the maximum.
+
+6. Roles and responsibilities
+Role | What I expect them to do
+Data and AI Compliance Manager (me) | Own this plan; set metrics and thresholds; review monitoring reports; escalate breaches; recommend pause or stop; keep the monitoring record.
+System owner | Own the system day to day; make sure data is collected; act on amber findings within the agreed deadline; report incidents promptly.
+Human overseers | Review decisions properly; record overrides with reasons; raise concerns when the system looks wrong — even if they cannot prove it.
+Data Protection Officer | Advised on DPIA-related monitoring; consulted when personal-data risks change; informed of serious data incidents.
+Vendor / provider | Supply post-market monitoring information; notify incidents and model changes before they happen; supply evidence on request.
+Governance Group | Receive quarterly reports; decide on accepted risks; approve a restart after a pause; own the decision to retire a system.
+
+No role is a rubber stamp. If the monitoring owner and the system owner are the same person, I record that as a conflict and arrange independent review of the monitoring reports.
+
+7. Reporting
+Monitoring that nobody reads is not monitoring. I report on a fixed rhythm, in writing, with numbers — not with "all seems fine".
+
+Monthly: a one-page monitoring report for high-risk systems — the metrics, the thresholds, any amber or red findings, incidents, overrides, and what I did about them. Sent to the system owner and to me.
+Quarterly: a summary across all systems, to the Governance Group — trends, repeated issues, and any system approaching a threshold.
+Annually: a full review of this plan and of every system's monitoring record — what worked, what was missed, and what changes for next year.
+Immediately: any red threshold, serious incident, or stop decision is reported the same day, not at the next scheduled report.
+
+Every report is filed with the system's risk assessment and DPIA, so the whole history sits in one place. When a regulator asks what we did, I want to show them a file, not a memory.
+
+8. Escalation and stop rules
+I decide the stop rules before go-live, when nobody is under pressure — because deciding them during an incident is how systems stay live too long.
+
+Situation | Action | Who decides | Deadline
+Amber threshold crossed | Investigate, record findings, agree an action plan | Me, with the system owner | 5 working days
+Red threshold crossed | Restrict or pause the system; notify the Governance Group | Me, with the system owner | Same day
+Serious incident or harm to a person | Pause the system; notify the DPO and Governance Group; consider regulator notification | Governance Group | Same day
+Fairness gap appears for a new group | Pause affected decisions; re-test; do not resume until the gap is explained or fixed | Me, with the system owner | Same day for the pause
+Model changed without notification | Suspend use; demand evidence; re-test before resuming | Me | Same day
+Oversight has failed (no real overrides, or overseers cannot change outcomes) | Pause automated decisions; restore human review; retrain overseers | Me, with the system owner | 5 working days
+
+Pausing a system is a governance success, not a failure. I record every pause, the reason, and the conditions for restart — and I do not restart until those conditions are evidenced, not just promised.
+
+9. Model changes and re-testing
+A model change is a system change. I treat it that way, every time.
+
+Notification: the vendor must notify me before changing the model, the model version, the training data, or the intended purpose — with enough time for me to re-test.
+Version record: I log the old version, the new version, the date, and what changed.
+Re-test: I re-run the pre-launch tests on the new version — accuracy, fairness by group, and the golden questions — before I accept the change. If the results are worse, I do not accept it.
+Silent change: if a change arrives without notification, I suspend use and treat it as a red threshold (Section 8).
+
+This applies to general-purpose models too. When the model underneath our product changes, the product has changed — even if nobody touched our code.
+
+10. Incidents, complaints and challenges
+I log every incident, complaint and challenge in one place, with the date, the person affected, what happened, what I did, and how long it took. I classify each one: data incident, fairness incident, accuracy failure, oversight failure, or vendor failure — and I look for patterns monthly.
+
+For challenges to automated decisions, I track the whole journey: was the person told the decision was automated, did they know how to challenge it, how long did human review take, and did the review change the outcome? Under the UK rules on solely automated decisions (Articles 22A–22D of UK GDPR, as amended by the Data (Use and Access) Act 2025), a person must be able to make representations, obtain human intervention, and contest the outcome. I test that route myself, as a user would — if I cannot exercise it, it does not work.
+
+Serious incidents are reported to the provider, and I consider whether the regulator needs to be told. I never decide that alone — I take it to the DPO and the Governance Group the same day.
+
+11. Review triggers and records
+I review the monitoring for a system — out of cycle, not just on schedule — whenever any of these happens:
+- A threshold is crossed, amber or red.
+- An incident, a complaint, or a challenge that reveals a new harm.
+- A model, vendor, data source or purpose changes.
+- A new group of people starts being affected.
+- The law, the regulator's guidance, or our own policy changes.
+- The system is used in a way the risk assessment did not cover.
+
+Records I keep for every system: the monitoring reports, the metric figures and thresholds, the incident and challenge log, the override log, the version log, and the decisions — including pauses and restarts, with reasons. I keep them for as long as the system is live, plus the retention period in the DPIA. If I cannot show a regulator what I monitored and what I did about it, I have not monitored it.
+
+12. Worked example — monitoring the HireFlow pilot
+To show how I use this plan, here is a fictional worked example. Northbridge Manufacturing Ltd is a fictional company with 840 staff. Its HireFlow AI CV screener (version 2.3, fictional) was approved for a controlled pilot only — 100 applications, human review of every rejection, monthly monitoring. These figures are fictional, created for this example.
+
+The pilot and the baseline
+Before the pilot, I recorded the baseline from blind re-scoring of past applications: qualified applicants aged 50 and over progressed at 24%, against 37% for applicants under 40; women were falsely rejected at 18% against 9% for men; Black African applicants were selected at 22% against 38% for White British applicants. The vendor had agreed to remove or justify the "recent continuous employment" feature, which was driving much of the age gap. My thresholds for the pilot were: amber if any group gap widened by 5 points from baseline, red if it widened by 10 points; amber if the override rate fell below 2%, red if it hit zero in a month.
+
+Month 1 — January 2026
+82 applications. The age gap narrowed slightly — 50-and-over applicants progressed at 26% against 37% for under-40s — after the feature was removed. The sex gap in false rejections held at 17% against 9%. Overseers overrode 6% of decisions, all with reasons recorded. One candidate challenged a rejection; human review upheld it, and the challenge was answered in 4 working days. No amber thresholds crossed. I recorded the report and the pilot continued.
+
+Month 2 — February 2026
+94 applications. The age gap widened again — 50-and-over applicants progressed at 21% against 38% for under-40s, a 7-point widening from the baseline gap. That crossed my amber threshold. I investigated: the vendor had quietly updated the model to version 2.4 without notifying us, and the new version re-weighted employment history. I suspended use of the new version the same day, reverted to 2.3, and demanded the change evidence and a re-test. The vendor apologised and supplied it. I recorded the incident as a vendor failure and a red threshold for silent model change, and I reported it to the Governance Group.
+
+Month 3 — March 2026
+After the re-test on version 2.4, the age gap was still wider than baseline, so I did not accept the new version. The pilot continued on 2.3, and the age gap settled at 25% against 37%. Overseers overrode 5% of decisions. No new complaints. My recommendation at the end of the pilot: extend the pilot for a further 100 applications on version 2.3, with monthly monitoring continuing, and do not approve full deployment until the vendor can show a version that holds the age gap at or below baseline on our own held-back data. The Governance Group agreed.
+
+What this example shows: monitoring caught two things the pre-launch testing could not — a silent model change, and a fairness gap that moved after launch. Without monthly group monitoring, both would have run for months before anyone noticed. That is the whole point of this plan.
+
+13. My sign-off — and what I would say in an interview
+I wrote this plan because go-live is where governance usually stops — and it is where it matters most. A system I do not watch is a system I cannot defend, to a candidate, to a regulator, or to myself. If an interviewer asks me how I monitor AI after deployment, I would walk them through this plan: the metrics, the thresholds, the HireFlow pilot, and the month the monitoring caught a silent model change that the vendor had not told us about. Then I would say the sentence that matters most: I paused the system the same day, and I did not restart it until the evidence was there. That is what monitoring is for.
+
+Appendix A — Monitoring schedule
+The standing schedule for the systems on our inventory. I update this table whenever a system is added, retired, or re-tiered.
+
+System | Tier | Routine monitoring | Next full review | Owner
+HireFlow CV screener (pilot) | High | Monthly | June 2026 | Me, with HR
+ShopAssist retail chatbot | Limited | Quarterly | December 2026 | Me, with Customer Service
+Credit / affordability tool | High | Monthly | June 2026 | Me, with Lending
+Spam / phishing filter | Minimal | Every 6 months | December 2026 | IT Security
+Stock optimiser | Minimal | Every 6 months | December 2026 | Operations
+
+All systems, owners and dates in this schedule are fictional, for the worked example.
+
+Appendix B — Document control
+Field | Detail
+Version | 1.0
+Date | December 2025
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Reviewer | Governance Group
+Next review | June 2026
+Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA; Incident Response Plan

@@ -1,0 +1,220 @@
+# AI Risk Register
+
+How I score, own and treat AI risk — and the register I actually keep
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I keep a risk register because an AI system without a written risk record is a system nobody is actually governing. If a risk is not written down, it has no owner, no treatment and no review date — and when something goes wrong, nobody can show what was known, what was decided, or why. This document is the register I use, and the method behind it.
+
+Important note on this document. Part A is the method and the blank register: any organisation can adopt it as it stands, replacing the role titles and system names with their own. Part B is a completed register with sixteen fictional risks across four systems, showing how I score, treat and review risk in practice. Every organisation, person, system and figure in this document is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice. The law referred to is the EU AI Act, Regulation (EU) 2024/1689, the UK GDPR and the Data Protection Act 2018, and the Equality Act 2010.
+
+
+# Part A — The Method and the Blank Register
+
+
+## 1. Purpose and scope
+
+The purpose of this register is to give every AI risk a home: a description, a score, a named owner, a treatment, a residual risk and a date when it will be looked at again. It covers every system on my AI inventory — high risk, limited risk and minimal risk alike — because a limited-risk system can still harm people, and a minimal-risk system can drift into a higher tier if it is used differently from how it was approved.
+
+I record a risk when I find it, not at the next quarterly review. A risk found in a DPIA, a vendor questionnaire, a monitoring report, an incident, a complaint or an override log goes straight into the register the same week. A risk that is only raised verbally is a risk that will be forgotten.
+
+
+## 2. How I score risk
+
+I score every risk on two scales, each from 1 to 5, and I multiply them. I score the risk before any treatment — the inherent risk — and then again after treatment, to show the residual risk. Both numbers stay on the register, because the difference between them is the evidence that the treatment did something.
+
+Likelihood. Likelihood — how likely is this to happen if nothing changes?
+
+
+Score | Meaning | What it looks like in practice
+1 — Rare | Almost never happens | No known cases anywhere; would need several unusual failures at once.
+2 — Unlikely | Could happen, but not expected | Has happened elsewhere, but not to us; our controls make it hard.
+3 — Possible | Might happen | Has happened to similar organisations; our controls are partial.
+4 — Likely | Probably will happen | Has happened to us before, or is happening in a small way now.
+5 — Almost certain | Will happen, or is happening | Already occurring; only the scale is uncertain.
+
+Impact. Impact — how bad is it if it happens?
+
+
+Score | Meaning | What it looks like in practice
+1 — Negligible | No real harm | Minor inconvenience; no effect on a person's rights or the business.
+2 — Minor | Small harm, easily fixed | A few people affected briefly; a correction puts it right.
+3 — Moderate | Real harm to some people | Wrong decisions for a group of people; complaints; rework needed.
+4 — Major | Serious harm or legal exposure | Unlawful discrimination; a data breach; regulatory action; loss of trust.
+5 — Severe | Very serious harm | Prohibited use; widespread discrimination; serious incident; enforcement action.
+
+I score impact from the affected person's point of view, not from the organisation's. A risk that costs us little but ruins someone's chance of a job is a high-impact risk. I also score the impact of one person being affected badly, not only the impact of many people being affected slightly — a single unlawful rejection matters.
+
+
+### The scoring matrix
+
+Risk score = likelihood × impact. The band decides what happens next:
+
+
+Score | Band | What it means | What I do
+1–4 | Low | Acceptable as it stands | Record it; review at the next scheduled review.
+5–9 | Medium | Needs a treatment plan | Owner assigned; treatment with a date; review monthly.
+10–14 | High | Needs action now | Treatment starts immediately; escalate to the AI Governance Group; review fortnightly.
+15–25 | Very high | Stop or fix before continuing | Escalate to the accountable executive the same day; do not go live, or pause the system, until the treatment is in place.
+
+Two rules I never break. First, a single score of 15 or above is a stop: the system does not go live, or it is paused, until the treatment is evidenced. Second, I never average risks away. A system with one very high risk and nine low risks is a very high risk system, not a low risk one — the average hides the danger.
+
+
+## 3. Treatment options
+
+For every risk I choose one treatment, and I write down why I chose it. The options are:
+
+- Avoid. Avoid — stop doing the thing that creates the risk. I use this for prohibited uses and for risks where no treatment would make the use acceptable.
+- Reduce. Reduce — put controls in place so the risk is less likely, or less harmful. Human review, bias testing, removing a feature, limiting the rollout — most of my treatments are reductions.
+- Transfer. Transfer — move part of the risk to someone else, usually through a contract: a vendor warranty, an indemnity, insurance. I never treat a contract clause as a substitute for my own controls — a vendor paying for a harm does not undo the harm.
+- Accept. Accept — live with the risk, knowingly and in writing, because the treatment would cost more than the risk justifies, or because the residual risk is genuinely low. Acceptance needs a named approver and a review date; it is never the default.
+A treatment is only finished when there is evidence it happened — a test result, a changed setting, a signed contract clause, a training record. A promise from a vendor is not evidence. If the treatment does not work, the residual risk stays high and the risk stays open.
+
+
+## 4. Who owns what
+
+
+Role | Responsibility
+Data and AI Compliance Manager (me) | Own the register; score risks; challenge treatments; report to the AI Governance Group.
+Risk owner (named person) | Own one or more risks; deliver the treatment by the agreed date; report progress.
+System owner | Own the system the risk sits on; give the risk owner time and access to fix it.
+Accountable executive | Decide on very high risks and on accepted risks; own the risk appetite.
+AI Governance Group | Review the register monthly; challenge scores; approve closures.
+
+Every risk has one named owner — a person, not a team. A risk owned by a committee is a risk owned by nobody. If the owner leaves, the risk is reassigned the same week.
+
+
+## 5. Review rhythm
+
+
+What | When | Who
+New risks added | Same week they are found | Me, with the risk owner
+Very high risks | Fortnightly until below 15 | Me and the risk owner
+High risks | Monthly | AI Governance Group
+Medium and low risks | Quarterly | AI Governance Group
+Full register review | Quarterly, and after any incident | AI Governance Group and accountable executive
+Risk appetite check | Annually | Board
+
+A risk is closed only when the treatment is evidenced and the residual risk has been re-scored and accepted by the AI Governance Group. A risk is never closed because its review date passed, and never deleted — closed risks stay on the register with their history, so we can learn from them.
+
+
+## 6. The blank register
+
+Copy this table and use it as it stands. One row per risk. Fill in every column — a blank cell is a question nobody has answered yet.
+
+
+ID | Risk | System | Cause | Consequence | L | I | Score | Band | Owner | Treatment | Residual | Review
+R-__ |  |  |  |  |  |  |  |  |  |  |  | 
+R-__ |  |  |  |  |  |  |  |  |  |  |  | 
+R-__ |  |  |  |  |  |  |  |  |  |  |  | 
+R-__ |  |  |  |  |  |  |  |  |  |  |  | 
+R-__ |  |  |  |  |  |  |  |  |  |  |  | 
+
+
+# Part B — The Completed Register (fictional worked example)
+
+The register below is fictional. Northbridge Manufacturing Ltd, ShopWell Ltd and Northgate Credit Ltd are fictional companies; HireFlow, ShopAssist and CreditCheck are fictional systems; every person and figure is invented. I use the same figures as my DPIA, FRIA and monitoring plan so the documents agree with each other: the HireFlow pilot covered 100 applications in November 2025, applicants aged 50 and over progressed at 24% compared with 37% for applicants under 40, women were falsely rejected at 18% compared with 9% for men, and Black African applicants were selected at 22% compared with 38% for White British applicants.
+
+The register was first compiled in December 2025 and reviewed monthly by the fictional AI Governance Group. Sixteen risks, across four systems and one cross-cutting theme.
+
+
+## The sixteen risks
+
+
+ID | Risk | System | Cause | Consequence | L | I | Score | Band | Owner | Treatment | Residual | Review
+R-01 | Age discrimination in shortlisting | HireFlow (CV screener) | 'Recent continuous employment' feature penalises career breaks; covering letters not passed to the system | Qualified applicants over 50 rejected; unlawful indirect discrimination (Equality Act 2010) | 4 | 5 | 20 | Very high | Head of Recruitment | Reduce: feature removed; covering letters included; human review of every rejection; pilot extended, full deployment not approved | 6 (Medium) | Jan 2026
+R-02 | Sex bias: women falsely rejected | HireFlow | Training data under-represents women returning from career breaks; feature weights not tested by sex | Women rejected at twice the rate of men (18% vs 9% false rejections); discrimination claims | 4 | 4 | 16 | Very high | Head of Recruitment | Reduce: blind re-scoring by sex; feature removed; second checker on all rejections | 6 (Medium) | Jan 2026
+R-03 | Ethnicity bias in selection | HireFlow | Training data reflects historic hiring patterns; no group testing by ethnicity before go-live | Black African applicants selected at 22% vs 38% for White British applicants; discrimination claims | 4 | 4 | 16 | Very high | Data and AI Compliance Manager | Reduce: blind re-scoring by ethnicity; vendor evidence demanded; monthly group monitoring | 6 (Medium) | Jan 2026
+R-04 | Silent vendor model change | HireFlow | Vendor updated model v2.3 to v2.4 without notice; no change-notification clause enforced | Scores shift without warning; monitoring baselines break; decisions made on an untested version | 3 | 4 | 12 | High | Vendor Manager | Reduce: contract clause requiring 14 days' notice; version pinned; same-day pause rule; v2.3 restored | 4 (Low) | Dec 2025
+R-05 | Solely automated decisions without safeguards | HireFlow | No human review step designed in at go-live; applicants not told AI was used | Breach of UK GDPR Articles 22A–22D; applicants have no route to challenge | 3 | 5 | 15 | Very high | Data Protection Officer | Reduce: named overseer for every decision; plain-language notice; 5-working-day appeal route | 4 (Low) | Dec 2025
+R-06 | Candidate data held by the vendor | HireFlow | CVs stored in the vendor's cloud with 18-month retention and no deletion test | Personal data kept longer than needed; breach exposure; UK GDPR storage-limitation breach | 3 | 3 | 9 | Medium | Data Protection Officer | Reduce: retention cut to 6 months; deletion tested; data processing agreement updated | 3 (Low) | Feb 2026
+R-07 | Chatbot grants refunds it should not | ShopAssist (retail chatbot) | Refund authority given to the chatbot with no spending limit and no human check | Money lost; inconsistent treatment of customers; fraud exposure | 3 | 4 | 12 | High | Head of Customer Service | Reduce: refunds over £50 need human approval; chatbot's refund role paused until tested | 4 (Low) | Jan 2026
+R-08 | Chatbot gives wrong policy advice | ShopAssist | Model hallucinates returns and warranty terms; no grounding in the policy document | Customers misled; complaints; refunds promised that cannot be honoured | 4 | 3 | 12 | High | Head of Customer Service | Reduce: answers grounded in the policy document; disclaimer added; weekly spot-checks | 6 (Medium) | Jan 2026
+R-09 | Customer data pasted into the chatbot | ShopAssist | Advisers paste customer emails, including health details, into the chatbot to draft replies | Personal and special-category data shared with a third party; data breach | 3 | 3 | 9 | Medium | Data Protection Officer | Reduce: approved drafting tool only; team training; prompt to remove personal data before pasting | 3 (Low) | Feb 2026
+R-10 | Postcode used as a proxy for ethnicity | CreditCheck (affordability tool) | Model uses postcode and shopping patterns that correlate with ethnicity; no proxy testing done | Unlawful discrimination in credit decisions; people refused credit unfairly | 4 | 5 | 20 | Very high | Head of Credit Risk | Reduce: proxy features removed; testing by protected characteristic; human review of every refusal | 6 (Medium) | Jan 2026
+R-11 | Credit decisions cannot be explained | CreditCheck | Model gives a score with no reasons; staff cannot tell applicants why they were refused | Applicants cannot challenge; breach of transparency duties; complaints upheld | 3 | 4 | 12 | High | Head of Credit Risk | Reduce: reasons required for every refusal; plain-language explanation letter; appeal route | 4 (Low) | Feb 2026
+R-12 | Stale data in affordability checks | CreditCheck | Income data up to 12 months old; no refresh before a decision | People refused credit they could afford, or given credit they cannot afford | 3 | 3 | 9 | Medium | Head of Credit Risk | Reduce: data refreshed within 30 days of a decision; manual check where data is old | 3 (Low) | Mar 2026
+R-13 | Emotion inference in the workplace | Emotion cameras (proposed) | Cameras proposed to infer staff emotion from facial expressions | Prohibited under EU AI Act Article 5; serious intrusion into dignity and privacy | 2 | 5 | 10 | High | Data and AI Compliance Manager | Avoid: proposal refused; recorded as a NO-GO; staff told why | 0 — risk removed | Closed
+R-14 | Tenant trust score from behaviour data | Tenant trust score (proposed) | Score built from rent history, complaints and social data to decide who gets a tenancy | Unfair, opaque decisions about people's homes; discrimination; Article 5 and Article 22 exposure | 3 | 5 | 15 | Very high | Data and AI Compliance Manager | Avoid: proposal refused; recorded as a NO-GO; no data collected | 0 — risk removed | Closed
+R-15 | Staff paste confidential data into public AI tools | Cross-cutting | No approved tool list; staff use free public chatbots for drafting and summarising | Confidential and personal data leaves the organisation; breach; loss of control | 4 | 3 | 12 | High | Data and AI Compliance Manager | Reduce: approved tool list published; training; monitoring; one incident handled under the incident plan | 6 (Medium) | Jan 2026
+R-16 | Shadow AI — systems nobody knows about | Cross-cutting | Teams buy or try AI tools without telling governance; no complete inventory | Ungoverned systems making decisions; risks invisible until something goes wrong | 3 | 3 | 9 | Medium | Data and AI Compliance Manager | Reduce: quarterly sweep of purchases and logins; inventory made a condition of procurement | 3 (Low) | Mar 2026
+
+
+## Dashboard — the register at a glance
+
+I put this summary on the first page of the register I send to the AI Governance Group, so nobody has to read sixteen rows to know where we stand. Figures below are as at December 2025.
+
+
+### Risks by band
+
+
+Band | Count | Risks
+Very high (15–25) | 6 | R-01, R-02, R-03, R-05, R-10, R-14 — of which R-14 is closed (avoided)
+High (10–14) | 6 | R-04, R-07, R-08, R-11, R-13, R-15 — of which R-13 is closed (avoided)
+Medium (5–9) | 4 | R-06, R-09, R-12, R-16
+Low (1–4) | 0 | —
+
+Six very high, six high and four medium risks — sixteen in total. The two avoided proposals (R-13 and R-14) are still counted because they were real risks that were found and dealt with — hiding them would make the register look better than the truth. Fourteen risks remain open; two are closed by avoidance.
+
+
+### Risks by system
+
+
+System | Risks | Highest band | Status
+HireFlow (CV screener) | 6 (R-01 to R-06) | Very high | Pilot only; full deployment not approved
+ShopAssist (retail chatbot) | 3 (R-07 to R-09) | High | Refund role paused; advice role under monitoring
+CreditCheck (affordability tool) | 3 (R-10 to R-12) | Very high | Proxy features removed; refusals human-reviewed
+Emotion cameras (proposed) | 1 (R-13) | High | Refused — NO-GO
+Tenant trust score (proposed) | 1 (R-14) | Very high | Refused — NO-GO
+Cross-cutting | 2 (R-15, R-16) | High | Controls in place; monitoring continues
+
+
+### Risks by owner
+
+
+Owner | Risks | Highest band
+Data and AI Compliance Manager (me) | 5 (R-03, R-13, R-14, R-15, R-16), plus ownership of the register | Very high
+Head of Recruitment | 2 (R-01, R-02) | Very high
+Head of Credit Risk | 3 (R-10, R-11, R-12) | Very high
+Head of Customer Service | 2 (R-07, R-08) | High
+Data Protection Officer | 3 (R-05, R-06, R-09) | Very high
+Vendor Manager | 1 (R-04) | High
+
+
+### What the dashboard tells me
+
+- HireFlow first. The HireFlow pilot is where the risk sits: three very high risks, all about discrimination. That is why the pilot is extended and full deployment is not approved — the register, not my opinion, is what holds that decision.
+- Refusals count. Two proposals were refused outright. A register that only ever records risks that were accepted is a register nobody trusts.
+- Nothing closed early. No risk is closed by treatment alone yet. Every treated risk still has a residual score of 4 or 6, and every one of them has a review date in January to March 2026. A register full of closed risks in December would be a register that was written to look good.
+- Watch the cross-cutting risks. The cross-cutting risks (R-15 and R-16) are the ones that worry me most for the future: they are not about one system, they are about how the whole organisation uses AI.
+
+## 7. How I use this register in practice
+
+Three habits keep the register alive rather than ornamental. First, I bring it to every AI Governance Group meeting and we work through the very high and high risks one by one — owner, treatment, evidence, date. Second, every DPIA, FRIA, vendor questionnaire and monitoring report ends with the same question: what new risks does this add to the register? Third, when a risk is closed, I write down what was learned, not just that it was closed — because the next system will bring the same risk in a different shape.
+
+If I am asked in an interview how I manage AI risk, this register is my answer: I find the risks, I score them from the affected person's point of view, I give each one a named owner and a dated treatment, I refuse the uses that cannot be made safe, and I keep the record until the evidence says the risk is actually gone.
+
+
+# Appendix A — Document control
+
+
+Field | Detail
+Document | AI Risk Register
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | March 2026
+Related documents | AI Governance Framework and Operating Model; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA; Post-Market Monitoring Plan; AI Incident Response Plan; EU AI Act Articles 9–15 Compliance Checklist
+
+This document is portfolio work. All organisations, people, systems and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- I score risk as likelihood × impact, from the affected person's point of view — never from the organisation's alone.
+- A single score of 15 or above is a stop: no go-live, or the system is paused, until the treatment is evidenced.
+- Every risk has one named owner, a dated treatment, and a residual score — a treatment without evidence is not finished.
+- I record refusals as well as treatments: the emotion cameras and the tenant trust score are in my register as NO-GO risks, and that is the point.
+- The HireFlow example shows the whole method: three very high discrimination risks, a pilot extended instead of a deployment approved, and a register that holds the decision.

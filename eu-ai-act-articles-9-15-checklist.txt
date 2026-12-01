@@ -1,0 +1,240 @@
+# EU AI Act Compliance Checklist
+
+Articles 9–15 — the requirements for high-risk AI systems
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this checklist because Articles 9 to 15 of the EU AI Act are where the law stops being principles and starts being work. Each article sets a duty for the provider of a high-risk AI system — risk management, data governance, technical documentation, record-keeping, transparency, human oversight, and accuracy, robustness and cybersecurity — and each duty has to be evidenced, not just claimed. This checklist turns those seven articles into questions I can answer with a yes, a partial or a no, and for every question it says what evidence I expect to see. If I cannot point to the evidence, the answer is not "met".
+
+This checklist is for a high-risk AI system under the EU AI Act, Regulation (EU) 2024/1689. It is written so any organisation can adopt it: it works for a provider building a system, and for a deployer checking that the system they have bought actually meets the duties — because a deployer who cannot get the evidence from their provider has a problem they need to deal with before the system goes live, not after.
+
+Important note on this document. Part A is the checklist itself, written as a blank, company-ready document. Part B is a completed worked example: I check the fictional HireFlow CV screening system against all seven articles, and I show what passed, what failed and what was fixed. Every organisation, person and figure in this document is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice.
+
+
+# Part A — The Checklist
+
+
+## How I use this checklist
+
+I complete this checklist for each high-risk system before it goes live, and again at every significant change — a new model version, a new data source, a new use, or a new deployment country — and at least once a year as part of my review. I work through it article by article, and for each check I record a status and the evidence I relied on.
+
+The statuses I use are:
+
+- Met — the requirement is fully satisfied and I can point to the evidence.
+- Partial — the requirement is partly satisfied, or the evidence is incomplete. I record what is missing and the date it will be closed.
+- Not met — the requirement is not satisfied. The system must not go live, or must be paused, until it is.
+- Not applicable — the requirement does not apply to this system, with a reason recorded. I use this rarely, and I always write the reason down, because "not applicable" is the easiest box to tick and the hardest to defend.
+A system is ready to go live when every check is Met or Not applicable, or when any Partial items are low-risk, have a dated fix, and have been accepted in writing by the accountable executive. A single Not met on a high-risk system is a stop. I do not work around it.
+
+Who completes it matters. I complete it as Data and AI Compliance Manager, with the system owner and the provider's evidence in front of me. The provider supplies their documentation; I test it. A vendor summary that says "no bias found" is not evidence — I want the group results, the test method and the date it was run.
+
+
+## Article 9 — Risk management system
+
+Article 9 requires a risk management system that runs through the whole lifecycle of the system: risks are identified, analysed, evaluated, and then reduced with measures that are judged against the risk that remains. It is not a one-off document written at launch and forgotten. It is a process that keeps running while the system is in use.
+
+
+# | Check | Evidence I expect to see | Status
+9.1 | A risk management process is documented and covers the whole lifecycle — design, development, deployment and use. | Written risk management procedure, named owner, review dates. | 
+9.2 | Risks to health, safety and fundamental rights have been identified, including reasonably foreseeable misuse. | Risk register with risks identified from the intended purpose, foreseeable misuse and the deployment context. | 
+9.3 | Each risk has been analysed for likelihood and severity, and evaluated against the organisation's risk appetite. | Scored risk assessment with likelihood × severity, and a stated risk appetite. | 
+9.4 | Risk control measures are chosen, applied and recorded, with the residual risk judged after the measures. | Risk register showing measures, owner, due date and residual risk for each risk. | 
+9.5 | Risks are re-assessed when the system, the data, the use or the environment changes, and at least annually. | Dated review entries, change log, annual review record. | 
+9.6 | Risks that cannot be reduced to an acceptable level are escalated — the system is not deployed, or is paused. | Escalation record and decision, signed by the accountable executive. | 
+9.7 | Residual risks are communicated to the deployer in the instructions for use. | Instructions for use listing residual risks and limitations. | 
+
+
+## Article 10 — Data and data governance
+
+Article 10 is about the data the system is trained, validated and tested on. It requires data governance practices that cover how data is collected, prepared, checked for bias, and kept up to date — and, for high-risk systems, an examination of the training data for possible biases that could affect health, safety or fundamental rights.
+
+
+# | Check | Evidence I expect to see | Status
+10.1 | Data governance practices are documented: collection, preparation, annotation, cleaning, enrichment and aggregation. | Written data governance practices for this system, with a named data owner. | 
+10.2 | Training, validation and testing datasets are relevant, representative, and as free of errors as possible for the intended purpose. | Dataset descriptions, source register, and data quality checks with results. | 
+10.3 | The training data has been examined for possible biases that could lead to discrimination or other harm. | Bias examination report with method, group results and date; not a one-line claim. | 
+10.4 | Gaps in the data have been identified and addressed — for example under-represented groups, missing data, or outdated records. | Gap analysis and the action taken (more data, reweighting, or a documented limitation). | 
+10.5 | Data is kept up to date and versioned, so a decision can be traced to the data version in use at the time. | Dataset version register and change log. | 
+10.6 | Where special categories of personal data are used to detect and correct bias, the conditions in Article 10(5) are met and recorded. | Record of the legal basis, safeguards, and deletion once bias detection is complete. | 
+10.7 | Data provenance is recorded — where each dataset came from, under what licence or agreement, and what may be done with it. | Provenance register with sources, licences and restrictions. | 
+
+
+## Article 11 — Technical documentation
+
+Article 11 requires technical documentation, drawn up before the system is placed on the market or put into service, that demonstrates how the system complies with the Act. Annex IV sets out what it must contain. I treat it as the system's evidence file: if it is not in the documentation, I cannot rely on it.
+
+
+# | Check | Evidence I expect to see | Status
+11.1 | Technical documentation exists and was drawn up before the system was put into service. | Dated technical documentation file, with version and author. | 
+11.2 | It covers the system's intended purpose, the Annex III category, and the version and its changes. | Purpose statement, classification, and version history. | 
+11.3 | It describes the system design: the logic, the key design choices, the algorithms and the assumptions made. | Design description, including the model type and the reasons for the choices made. | 
+11.4 | It describes the data: the datasets used, their provenance, how they were prepared, and how they were checked. | Dataset descriptions aligned with the Article 10 evidence. | 
+11.5 | It describes the testing done: what was tested, the results, and what the system is not good at. | Test reports with methods, results and known limitations. | 
+11.6 | It describes the risk management system and the results of the risk assessment. | Risk management summary, linked to the Article 9 record. | 
+11.7 | It describes the human oversight measures and the instructions for use. | Oversight design and the instructions for use as supplied to deployers. | 
+11.8 | It is kept up to date when the system changes, and kept available for the required period. | Change log, and a retention commitment in the document control section. | 
+
+
+## Article 12 — Record-keeping and logs
+
+Article 12 requires high-risk systems to automatically record events — logs — while they are operating, so that what happened can be traced afterwards. Logs are what let me reconstruct a decision, investigate an incident, and prove what the system did on a particular day.
+
+
+# | Check | Evidence I expect to see | Status
+12.1 | The system automatically records events while operating — inputs, outputs, and the decisions made. | Log specification and a sample of actual logs. | 
+12.2 | Logs record the period of use, the input data, the reference database used, and the output. | Sample log entries showing all of these fields. | 
+12.3 | Logs record which natural person verified or overrode a result, where human oversight applies. | Sample log entries showing the overseer and any override. | 
+12.4 | Logs are retained for an appropriate period, proportionate to the system's purpose. | Retention statement — I expect at least 6 months, and longer where the system affects employment or access to services. | 
+12.5 | Logs are protected from unauthorised access and tampering, and are available to the deployer and to authorities on request. | Access controls and a procedure for producing logs on request. | 
+12.6 | Logs have actually been used — to reconstruct a decision, investigate a complaint, or test the system. | A dated example: a decision reconstructed from the logs. | 
+
+
+## Article 13 — Transparency and provision of information to deployers
+
+Article 13 requires the provider to give the deployer instructions for use that are clear enough for the deployer to use the system properly and to meet their own obligations. Transparency is not a marketing page — it is the information a deployer needs to run the system safely, including its limits.
+
+
+# | Check | Evidence I expect to see | Status
+13.1 | Instructions for use are provided, in a language the deployer can understand, before the system is put into service. | Instructions for use as supplied, dated and versioned. | 
+13.2 | They state the provider's identity and contact details, and the intended purpose and its limits. | Provider details and a purpose statement with limits. | 
+13.3 | They state the accuracy levels achieved, and the conditions under which accuracy was measured. | Accuracy figures with the test conditions and date. | 
+13.4 | They state the known limitations — what the system is not good at, and where it should not be used. | Limitations section, including groups or situations where performance drops. | 
+13.5 | They explain how the system's output should be interpreted, and what the human overseer needs to do. | Output explanation and oversight instructions. | 
+13.6 | They state what input data is needed, and the expected lifetime and maintenance of the system. | Input specification and maintenance information. | 
+13.7 | They describe the measures for human oversight, and any pre-determined changes to the system. | Oversight measures and a change-notification commitment. | 
+
+
+## Article 14 — Human oversight
+
+Article 14 requires high-risk systems to be designed and used so that they can be effectively overseen by natural persons. Oversight must be proportionate to the risk, and the overseer must be able to understand the system, monitor it, override it, and stop it. My human oversight procedure sets out how I do this in practice; this section of the checklist tests whether the system actually allows it.
+
+
+# | Check | Evidence I expect to see | Status
+14.1 | The system is designed so a person can oversee it — the overseer can see the inputs, the output, the reasons and the warnings. | Screenshots or a walkthrough of the overseer screen. | 
+14.2 | The overseer can override, disregard or reverse the system's output, and can stop the system. | Demonstrated override and stop functions, with access rights confirmed. | 
+14.3 | Overseers are trained, competent and given enough time — and competence is recorded. | Training records and caseload assessment for named overseers. | 
+14.4 | For decisions that require two-person verification under the Act, the system enforces it. | System configuration showing two-person verification where it applies. | 
+14.5 | Automation bias is guarded against — the design and the process do not push the overseer to simply agree. | Design features and process controls, e.g. case before score, blind samples. | 
+14.6 | Overrides are recorded and reviewed, and patterns are acted on. | Override log and a dated review of it. | 
+
+
+## Article 15 — Accuracy, robustness and cybersecurity
+
+Article 15 requires high-risk systems to achieve an appropriate level of accuracy, robustness and cybersecurity, and to perform consistently throughout their lifecycle. Accuracy is not a single number on a sales sheet — it is measured, by group, under stated conditions, and checked again after changes.
+
+
+# | Check | Evidence I expect to see | Status
+15.1 | Accuracy is stated, measured under stated conditions, and appropriate for the intended purpose. | Accuracy figures with conditions, method and date — not a marketing claim. | 
+15.2 | Accuracy is measured by group — age, sex, ethnicity and any other relevant group — not just overall. | Group-level accuracy and error-rate results. | 
+15.3 | The system is robust: it behaves consistently, and handles errors, unexpected inputs and edge cases safely. | Robustness test results, including edge cases and error handling. | 
+15.4 | The system is resilient to attempts to change its behaviour — data poisoning, adversarial inputs, model evasion. | Security testing results and the measures in place. | 
+15.5 | Cybersecurity measures are in place: access controls, encryption, vulnerability management, and incident reporting. | Security measures documented; vulnerability process and patch record. | 
+15.6 | Accuracy and robustness are re-tested after model changes, data changes and incidents, before the system is used again. | Re-test records linked to the change log. | 
+15.7 | Where a feedback loop exists (the system learning from its own outputs), the risk of it reinforcing errors is controlled. | Description of any feedback loop and the controls on it. | 
+
+
+## Summary scorecard
+
+I complete this scorecard after working through all seven articles. It is the page I take to the accountable executive, because it shows the whole picture at a glance.
+
+
+Article | Checks | Met | Partial | Not met | N/A
+9 — Risk management | 7 |  |  |  | 
+10 — Data and data governance | 7 |  |  |  | 
+11 — Technical documentation | 8 |  |  |  | 
+12 — Record-keeping and logs | 6 |  |  |  | 
+13 — Transparency | 7 |  |  |  | 
+14 — Human oversight | 6 |  |  |  | 
+15 — Accuracy, robustness, cybersecurity | 7 |  |  |  | 
+TOTAL | 48 |  |  |  | 
+
+My decision rule: a system may go live only when every check is Met or Not applicable, or when any Partial items are low-risk, have a dated fix, and have been accepted in writing. A single Not met is a stop. I record the decision below, with the reasons, and I keep this checklist with the system's file so it can be audited.
+
+
+## Sign-off
+
+
+Field | Detail
+System | 
+Version assessed | 
+Assessed by | Data and AI Compliance Manager
+Date assessed | 
+Decision | Go live  /  Go live with conditions  /  Do not go live  /  Pause
+Conditions (if any) | 
+Next review date | 
+Accountable executive signature | 
+
+
+# Part B — Worked example: checking HireFlow against Articles 9–15
+
+This worked example is fictional. Northbridge Manufacturing Ltd is a fictional company, HireFlow is a fictional AI CV screening system supplied by the fictional vendor TalentScreen Ltd, and every person and figure in this example is invented. I use it because it shows the checklist doing its job: it found real gaps, and each gap got a fix with a date and an owner.
+
+
+## The system and the assessment
+
+Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year. In November 2025 it began a controlled pilot of HireFlow, a CV screening system, to shortlist applications for warehouse and production roles. HireFlow is high risk under the EU AI Act: recruitment and selection is an Annex III category, so Articles 9 to 15 apply in full. I completed this checklist as the Data and AI Compliance Manager on 28 November 2025, before the pilot began, using the vendor's documentation, the pilot plan, and my own testing.
+
+
+## What passed
+
+The strongest areas were risk management and human oversight. The vendor had a written risk management process, and I had already built my own risk assessment for the pilot, so Article 9 was mostly met. The system was also designed so the overseer could see the inputs, the output, the reasons and the warnings, and could override or stop it — Article 14 passed on design, though the training and the override review had not yet been tested in practice.
+
+- Article 9 — risk management: Met 5, Partial 2. Risks were identified and scored, residual risk was judged, and the escalation route was clear. Partial on re-assessment after change (no change log yet) and on residual risks in the instructions for use (not yet supplied).
+- Article 14 — human oversight: Met 4, Partial 2. The overseer screen, override and stop functions all worked, and the overseers had been trained. Partial on automation bias guards (the case-before-score change was planned but not yet built) and on the override log review (no log entries yet, because the pilot had not started).
+- Article 12 — record-keeping: Met 4, Partial 2. Logs recorded inputs, outputs, the period of use and the overseer. Partial on retention (the vendor's default was 90 days; I required 12 months) and on the logs actually being used (no decision had yet been reconstructed from them).
+
+## What failed — and what I did about it
+
+The checklist found three failures that mattered, and I treated each one as a condition of the pilot going ahead, not as a footnote.
+
+- Article 10 — data and data governance: Not met on bias examination. The vendor's summary said "no bias found", but they had not tested the "recent continuous employment" feature by age group. My own blind re-scoring of 100 applications showed applicants aged 50 and over progressed at 24%, compared with 37% for applicants under 40. Women were falsely rejected at 18%, compared with 9% for men, and Black African applicants were selected at 22%, compared with 38% for White British applicants. Fix: I required the vendor to run group-level testing on every feature, and I required my own monthly group-level monitoring during the pilot. The feature was later removed — see my human oversight procedure for the full story.
+- Article 11 — technical documentation: Not met on testing and limitations. The documentation described the design and the data, but the testing section gave overall accuracy only, with no group results and no statement of what the system was not good at. Fix: the vendor supplied a supplementary testing note with group results and a limitations section, and I recorded the remaining gaps as conditions of the pilot.
+- Article 13 — transparency: Not met on accuracy conditions and limitations. The instructions for use gave an accuracy figure with no conditions, no limitations and no guidance on interpreting the output. Fix: the vendor rewrote the instructions for use before the pilot began, and I checked them line by line against this checklist.
+There were also two Partial items under Article 15. Accuracy was stated overall but not by group, and the system had not been re-tested after the last model change — because the vendor had not told us the model had changed. That second point became an incident in its own right when the model moved from v2.3 to v2.4 without notification in November 2025; it is written up in my AI incident response plan. The fix was a contractual change-notification clause and a re-test requirement in my post-market monitoring plan.
+
+
+## Scorecard for HireFlow, 28 November 2025
+
+
+Article | Checks | Met | Partial | Not met | N/A
+9 — Risk management | 7 | 5 | 2 | 0 | 0
+10 — Data and data governance | 7 | 3 | 2 | 2 | 0
+11 — Technical documentation | 8 | 4 | 2 | 2 | 0
+12 — Record-keeping and logs | 6 | 4 | 2 | 0 | 0
+13 — Transparency | 7 | 3 | 2 | 2 | 0
+14 — Human oversight | 6 | 4 | 2 | 0 | 0
+15 — Accuracy, robustness, cybersecurity | 7 | 3 | 3 | 1 | 0
+TOTAL | 48 | 26 | 15 | 7 | 0
+
+The decision on 28 November 2025 was: go live with conditions, for a controlled pilot of 100 applications only. Full deployment was not approved. The seven Not met items became conditions with named owners and dates, and I re-checked them on 12 December 2025: five were closed, two were still open — the group-level accuracy re-test and the vendor's change-notification process — so the pilot was extended rather than approved for full deployment. That is the checklist doing what it is for: not producing a tidy score, but stopping a system from going further than the evidence supports.
+
+
+## What I learned from this assessment
+
+- A vendor summary is not evidence. "No bias found" meant "not tested by group". I now ask for the method, the results and the date, every time.
+- The gaps clustered. Data, documentation, transparency and accuracy all failed in the same place — group-level evidence. One weak area usually means several, because they all depend on the same testing.
+- The checklist is strongest before go-live. It is much harder to get a vendor to rewrite instructions for use, or to run group testing, once a system is already in use and people are relying on it.
+- Conditions need dates and owners. A condition without a date is a hope, not a control. Every condition in this assessment had both, and I re-checked them on the date I set.
+
+# Appendix — Document control
+
+
+Field | Detail
+Document | EU AI Act Compliance Checklist — Articles 9–15
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | June 2026
+Related documents | AI Governance Framework and Operating Model; DPIA; FRIA; Human Oversight Procedure; Post-Market Monitoring Plan; AI Incident Response Plan; Vendor AI Due Diligence Questionnaire; AI Contract Checklist
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- Articles 9 to 15 are where the Act becomes work: risk management, data, documentation, logs, transparency, oversight, accuracy and security — and each one needs evidence, not a claim.
+- My rule: if I cannot point to the evidence, the answer is not "met". A vendor summary saying "no bias found" is not evidence — I want the method, the group results and the date.
+- The HireFlow assessment found 7 Not met out of 48 checks, all clustered around group-level evidence, and the decision was a conditional pilot of 100 applications only — full deployment was not approved.
+- A single Not met on a high-risk system is a stop, and a condition without a date and an owner is a hope, not a control.

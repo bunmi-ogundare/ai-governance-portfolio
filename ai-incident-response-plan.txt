@@ -1,0 +1,306 @@
+AI Incident Response Plan
+
+What I do when an AI system goes wrong — quickly, in the right order, with a record
+
+Bunmi Ogundare, Data and AI Compliance Manager
+
+December 2025
+
+This is portfolio work, not work done for a real employer. All organisations, people, systems and figures in this document are fictional worked examples, created to show how I apply AI governance in practice. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first.
+
+Contents
+
+1. Why I have an incident plan
+
+2. Purpose and scope
+
+3. What counts as an AI incident
+
+4. Severity levels
+
+5. Roles and the incident team
+
+6. The first hour — what I do first
+
+7. Containment and stopping the system
+
+8. Investigation
+
+9. Telling affected people
+
+10. Regulator notification
+
+11. Recovery and re-testing
+
+12. Lessons learned and records
+
+13. Worked example — the HireFlow screener changes overnight
+
+14. My sign-off — and what I would say in an interview
+
+Appendix A — Incident log
+
+Appendix B — Contact and escalation table
+
+Appendix C — Document control
+
+1. Why I have an incident plan
+
+An AI system does not fail the way a normal IT system fails. It does not usually crash or show an error message. It keeps working — quietly, confidently, and wrong. It rejects the wrong candidates, offers the wrong credit terms, or answers a vulnerable customer badly, and nobody notices until the harm has already happened. That is why I need a plan written before anything goes wrong, not one I invent while people are waiting for answers.
+
+In testing I learned the same lesson in a smaller way: the worst defects were never the ones that stopped the build. They were the ones that passed silently and reached real users. An incident plan is my answer to that pattern for AI. It tells me, in advance, what counts as an incident, who decides what, how fast I must act, who I must tell, and how I prove afterwards that I did it properly.
+
+It is also a legal expectation. Under the EU AI Act, serious incidents involving high-risk systems must be reported, and the provider and the deployer both have duties when one happens. Under UK GDPR, a personal data breach must be reported to the ICO within 72 hours where it is likely to risk people's rights and freedoms, and the people affected must be told without undue delay where the risk is high. Under the Equality Act, a fairness failure is still my employer's liability even if a vendor's model caused it. The plan does not make me a lawyer — it makes sure I do not miss a deadline or a duty while I am busy fixing the problem.
+
+2. Purpose and scope
+
+This plan sets out how I respond when an AI system on our AI inventory causes harm, or could have caused harm: how I find out, how I stop it, how I investigate, who I tell, and how I bring the system back safely — or retire it. It applies to every AI system on the inventory, whatever its risk tier, and to incidents caused by the model, the data, the vendor, the human overseers, or the way the system is used.
+
+It covers incidents affecting candidates, customers, staff, patients, or any other person the system touches, and incidents affecting personal data, fairness, safety, security, or the law. It covers incidents I find myself through monitoring, incidents reported by staff or overseers, complaints and challenges from affected people, and incidents notified to me by a vendor.
+
+In scope: Every incident is logged, classified, and given a severity and an owner — including near-misses.
+
+In scope: Every serious incident has a named incident lead, a containment decision, and a written record.
+
+In scope: No live system is restarted after an incident until the recovery conditions in Section 11 are evidenced.
+
+This plan works alongside the Post-Market Monitoring Plan, which is how I find incidents early, and the Initial Risk Assessment and DPIA, which say what I expected to happen. When an incident shows those documents were wrong, I update them — see Section 12.
+
+3. What counts as an AI incident
+
+An AI incident is any event where an AI system has caused, or could have caused, harm to a person, or has broken the law, our policy, or the controls I set for it. I count near-misses too: an event where harm was only avoided by luck, or by one person noticing in time, is an incident, because next time nobody may notice.
+
+The table below gives the types I look for. One event can sit in more than one type — I record all of them, because the regulator I notify and the people I tell depend on which types apply.
+
+Type | What it means | Examples
+Fairness incident | The system treats a group of people worse than others, for a reason connected to a protected characteristic | A screener rejects qualified older applicants; a chatbot gives worse answers in a second language
+Accuracy failure | The system is wrong in a way that matters, or its performance has dropped sharply | A triage tool marks urgent cases as low priority; accuracy falls 10 points after a model update
+Data incident | Personal data is exposed, misused, kept too long, or used for a purpose nobody approved | Call recordings used to train a model without a lawful basis; a prompt containing personal data is retained for 18 months
+Automation / oversight failure | A solely automated decision is made with no real human review, or overseers cannot change the outcome | A recruiter clicks "approve" on every output without reading it; an override button that does nothing
+Security incident | The system is attacked, manipulated, or accessed without authority | Prompt injection that makes a chatbot reveal internal instructions; training data poisoned
+Vendor / model incident | The vendor changes the model, the data or the terms without telling us, or the model behaves differently from the version I tested | A silent model update re-weights a feature; a provider notifies a serious incident in its own system
+Transparency failure | People are not told they are dealing with AI, or are misled about what the system does | A chatbot uses a human name and photo; synthetic content published without a label
+Harm to a person | Any of the above causes real harm — a lost job, refused credit, a missed medical need, distress, or financial loss | An applicant loses an interview they should have had; a customer is refused credit they should have received
+
+If I am not sure whether something is an incident, I log it as one and let the severity assessment decide. It is cheaper to downgrade a logged near-miss than to explain later why a harm was never recorded.
+
+4. Severity levels
+
+Severity decides speed, who is involved, and whether I notify a regulator. I assign it in the first hour, from the facts I have at the time, and I revise it as the investigation finds more. I never wait for a perfect picture before assigning a severity — a wrong first guess, corrected later, is better than no response while I investigate.
+
+Severity | Meaning | Examples | Response time
+S1 — Critical | Harm has happened to one or more people, or is happening now; or a serious legal breach | Qualified candidates wrongly rejected at scale; health data exposed; a prohibited use is found live | Immediate — within 1 hour
+S2 — Major | Serious harm is likely, or a high-risk system is behaving in a way its controls did not cover | A fairness gap appears for a new group; a model changed without notification; personal data used for an unapproved purpose | Same working day
+S3 — Moderate | Harm is possible but limited, or a control has failed without harm yet | An overseer override rate of zero for a month; a transparency label missing from a published page | Within 3 working days
+S4 — Minor / near-miss | No harm, and harm was unlikely — but the event shows a weakness I should fix | A test catches a biased output before go-live; a staff member pastes personal data into an approved tool once | Within 5 working days
+
+Severity is about harm to people, not embarrassment to us. A small incident affecting one person badly is S1. A large incident affecting many people slightly is at least S2. I write down the severity, the reason, and who assigned it — and I record every change to it.
+
+5. Roles and the incident team
+
+An incident is not a one-person job, and it is not a meeting that waits for everyone to be free. I keep the team small, the roles clear, and the authority to stop a system in one person's hands. For a minor incident, the team may be two people. For a critical incident, it is everyone in the table below.
+
+Role | What I expect them to do
+Incident lead — Data and AI Compliance Manager (me) | Own the response; assign severity; decide containment; keep the log; notify the Governance Group and the DPO; decide when the incident is closed.
+System owner | Provide the facts about the system and its data; carry out containment actions; supply logs and test evidence; implement the fix.
+Human overseers / frontline staff | Report what they saw, in their own words, without filtering; stop using the system if told to; help identify who was affected.
+Data Protection Officer | Advised on every data incident and every DPIA-related decision; decides, with me, whether the ICO must be notified; reviews the wording of any notice to affected people.
+Vendor / provider contact | Supply what changed, when, and why; supply the model version and test evidence; notify us of any incident on their side that affects us.
+Governance Group / accountable executive | Receive S1 and S2 reports the same day; approve a restart after a pause; approve regulator notification; own the decision to retire a system.
+HR / Legal / Communications (as needed) | Advise on employment, contractual and public communication issues; review any external statement before it goes out.
+
+The incident lead can pause a system without waiting for a meeting. That authority is written here, in advance, because it is the decision most likely to be delayed when it matters most. If the incident lead is unavailable, the system owner acts, and tells the incident lead as soon as possible.
+
+6. The first hour — what I do first
+
+The first hour sets the shape of everything that follows. I do not try to solve the problem in the first hour. I try to understand it well enough to stop the harm, protect the evidence, and tell the right people. I work through these steps in order, and I write down the time I did each one.
+
+1. Log it. Log it. Open an incident record (Appendix A) with a time, a reporter, a one-line description, and the system and model version. Give it an incident number. If the report came from an affected person, record their words, not my summary of them.
+
+2. Assign a severity. Assign a severity. Use the table in Section 4, from the facts I have now. If I cannot tell yet, I assign the higher severity and revise down later — never the other way round.
+
+3. Tell the right people. Tell the incident lead and the system owner. For S1 or S2, I also tell the DPO and the Governance Group the same hour, even if the facts are incomplete. "We have a serious incident, here is what we know so far, here is what we are doing" is a better message than silence followed by a complete report a day late.
+
+4. Protect the evidence. Protect the evidence. Preserve the logs, the inputs and outputs, the model version, and the data as they were at the time of the incident. I do not delete, overwrite, or "tidy up" anything until the investigation is complete. If the vendor can change the model remotely, I ask them to freeze the version in writing.
+
+5. Decide on containment. Decide on immediate containment. Can the system stay live while I investigate, or must it be paused now? Section 7 gives the rules. If in doubt, I pause it — I can restart a paused system, but I cannot undo decisions it makes while I am deciding.
+
+6. Start the affected-people list. Note who may have been affected. I start the list of affected people at once, even if it is only an estimate — who the system touched, in what period, and how badly. This list drives Sections 9 and 10, so I do not leave it until the end.
+
+I do not spend the first hour arguing about blame, or about whether the vendor or the model is at fault. Blame comes later, in the lessons-learned review, when the harm has stopped. The first hour belongs to the people affected.
+
+7. Containment and stopping the system
+
+Containment means stopping the harm, not necessarily stopping the system. Sometimes I can stop the harm by narrowing what the system does — for example, by routing one group of decisions to human review while the rest continues. Sometimes the only safe action is to stop the system entirely. I choose the smallest action that stops the harm, and I write down why I chose it.
+
+Situation | Containment action | Who decides | Deadline
+Harm is happening now, or could happen in the next decisions the system makes | Pause the system immediately; route all decisions to human review | Incident lead | Within 1 hour
+Harm is limited to one group, one feature, or one use | Suspend that group, feature or use; keep the rest running only if it is safe and evidenced | Incident lead, with the system owner | Within 1 hour
+The model changed without notification | Suspend use of the new version; revert to the last tested version if that is safe, or pause entirely | Incident lead | Same day
+Personal data is exposed or misused | Stop the processing; restrict access; preserve the data as evidence | Incident lead, with the DPO | Within 1 hour
+Oversight has failed — no real human review is happening | Pause automated decisions; restore human review of every decision | Incident lead | Same day
+Severity is S3 or S4 and no harm is happening now | Keep the system running with extra monitoring; set a deadline for the fix | Incident lead, with the system owner | Within 3 working days
+
+Pausing a system is a governance success, not a failure, and I say so in the record. I record the pause, the time, the reason, and the conditions for restart. I tell the people who use the system that it is paused, in plain language, and I tell them what happens to their work instead — a paused system with no alternative is a system people will work around.
+
+8. Investigation
+
+Once the harm has stopped, I investigate. The purpose is not to find someone to blame. It is to find out what happened, why, who was affected, and what must change so it does not happen again. I investigate in writing, with a timeline, because a verbal investigation leaves nothing for the next incident — or for a regulator — to learn from.
+
+My investigation answers these questions, in this order:
+
+Timeline: What happened, and when? A timeline, built from the logs: what the system did, what the inputs were, what the model version was, and what the humans did. I reconstruct at least one affected decision end to end, from input to outcome.
+
+People affected: Who was affected, and how badly? The full list, by group where relevant. I count the people, I describe the harm in their terms — a lost interview, a refused loan, a medical need missed — and I check whether any group was affected more than others.
+
+Cause: What was the cause? The model, the data, a feature, a vendor change, a human error, a missing control, or a control that existed on paper and did not work in practice. I keep asking "why" until I reach a cause I can fix — "the model was biased" is not a cause; "the model was trained on ten years of hiring data that under-represented women, and nobody tested the shortlist by sex before go-live" is.
+
+Control failure: Why did our controls not catch it? Which control should have caught it — monitoring, testing, oversight, vendor notification — and why did it not? A control that failed is itself a finding, and I fix the control as well as the system.
+
+Wider impact: What else could be affected? The same model, the same data, or the same vendor in another system. I check the inventory for systems that share the cause, and I treat them as potentially affected until I have evidence they are not.
+
+I interview the people involved — the overseers, the system owner, the person who reported it — and I record what they said, not what I think they meant. I keep the investigation record with the incident log, and I do not close the incident until the investigation is written, reviewed, and signed off by the incident lead and the DPO where personal data is involved.
+
+9. Telling affected people
+
+People who have been harmed by an AI system have a right to know — and in many cases, the law requires me to tell them. But beyond the law, telling people is what makes the difference between an organisation that made a mistake and an organisation that hid one. I tell people in plain language, I tell them what happened to them specifically, and I tell them what I am doing about it.
+
+What I tell them:
+
+What happened: What happened, in plain words, without jargon and without blaming the person. "Our screening system wrongly rejected your application" — not "an algorithmic anomaly affected your candidacy".
+
+How it affects them: How it affects them, specifically: what decision was made about them, and what it meant — a missed interview, a refused application, a delayed payment.
+
+What I have done: What I have done: the system is paused, the decision is being reviewed, and what the next step is for them.
+
+How to challenge it: How to challenge it: how to ask for a human review, who to contact, and how long it will take. Under the UK rules on solely automated decisions (Articles 22A–22D of UK GDPR, as amended by the Data (Use and Access) Act 2025), a person must be able to make representations, obtain human intervention, and contest the outcome — and I must make that route real, not theoretical.
+
+What happens next: What I am doing to stop it happening again, in one sentence, honestly. I do not promise a fix I have not yet made.
+
+When I tell them: without undue delay, and in any case as soon as I know who was affected and what happened to them. I do not wait for the investigation to finish before I tell people they were affected — I tell them what I know, and I update them as I learn more. Where the risk to a person is high — for example, a personal data breach likely to result in a high risk to their rights — UK GDPR requires me to tell them without undue delay, and I record the date I did.
+
+How I tell them: by the same channel the person used, or the most direct channel I have — email, letter, or phone for the most serious cases. I do not bury a notice in a terms-and-conditions update. I keep a copy of every notice, and a record of who was told, when, and how.
+
+10. Regulator notification
+
+Some incidents must be reported to a regulator, and some must be reported fast. I do not decide this alone, and I do not decide it late: for any S1 or S2 incident, I raise regulator notification with the DPO and the Governance Group on the same day the incident is logged. The table below is my checklist — but the DPO makes the final call on whether a notification is legally required, and I record that decision either way.
+
+Regulator / body | When I notify | Deadline | Who decides
+Information Commissioner's Office (ICO) | A personal data breach likely to risk people's rights and freedoms (UK GDPR Article 33). I also consider a DPIA consultation where a high risk remains that I cannot mitigate. | Within 72 hours of becoming aware of the breach | DPO, with me
+Market surveillance authority (EU AI Act) | A serious incident involving a high-risk AI system — one that causes death, serious harm to health, serious damage to property, or a serious and irreversible disruption to the management of critical infrastructure, or that seriously infringes fundamental rights. The provider reports, and I as deployer report what I know and cooperate. | Without undue delay once the incident is established | Governance Group, with me and the DPO
+EU AI Office (general-purpose AI) | A serious incident involving a general-purpose AI model with systemic risk, where I am the provider or the deployer who knows of it. | Without undue delay | Governance Group, with me
+Sector regulator (for example, the FCA for financial services, the EHRC for discrimination) | Where the incident falls under a sector regulator's rules — for example, a credit decision, or discrimination in employment. | As that regulator requires | Governance Group, with me
+The provider / vendor | Every serious incident, and every incident the provider needs to know about to fix the model or warn other deployers. I notify them in writing, with the model version and the evidence. | Same day for S1/S2 | Incident lead
+The police | Where the incident involves a criminal offence — for example, unauthorised access, or a deliberate attack on the system. | As advised by Legal | Legal, with me
+
+What I include in a regulator notification: what happened, when, which system and model version, who was affected and how many, what harm resulted, what I have done to contain it, and what I am doing next. I keep a copy of every notification, and the regulator's response, with the incident record. If I decide not to notify, I record the reason and who agreed — "we decided not to tell the regulator" with no record is not a decision.
+
+11. Recovery and re-testing
+
+Recovery is not "the vendor says it is fixed". Recovery is a set of conditions, evidenced, before the system is allowed to run again. I write the conditions down at the time of the incident, and I do not restart until each one is met — with evidence, not promises.
+
+My recovery conditions, for every serious incident, are:
+
+Fix evidenced. The cause is fixed, and I can say what the fix was — a feature removed, a model reverted, data corrected, a control repaired — not just "the vendor updated the model".
+
+Re-tested. The system is re-tested on the same tests I used before go-live, on held-back data I control: accuracy, fairness by group, and the golden questions. The results meet the pass marks I agreed in advance. If they do not, the system stays paused.
+
+Affected decisions reviewed. The affected decisions are reviewed by a human, and anyone wrongly affected is offered a corrected decision — a re-run, a fresh interview, a re-assessment — not just an apology.
+
+Control fixed. The control that failed is fixed, and I can show it working — the monitoring threshold, the vendor notification, the oversight check — on a real case, not in a document.
+
+Documents updated. The risk assessment, the DPIA and, where relevant, the FRIA are updated to reflect what the incident taught me, and the monitoring plan is updated with any new metric or threshold the incident showed I needed.
+
+Restart approved. The Governance Group approves the restart, in writing, against the evidence above. I do not restart on a verbal "sounds fine".
+
+If the system cannot be fixed — if the vendor cannot explain the behaviour, or the fairness gap cannot be closed — I retire it. Retiring a system that cannot be made safe is a governance success, and I record it as one. The inventory entry is updated, the people affected are told, and the lessons are kept for the next system.
+
+12. Lessons learned and records
+
+Every incident, including near-misses, ends with a lessons-learned review. I hold it within 10 working days of the incident closing — while the facts are still fresh — and I keep it short: what happened, what worked, what did not, and what changes. The review asks the question I most want answered: what would have caught this earlier, and why did it not?
+
+The review produces actions, each with an owner and a date: a change to a template, a new monitoring metric, a new test, a new vendor clause, a training need. I track those actions until they are closed, in the same way I track the conditions on a conditional go. An incident review that produces no actions has not looked hard enough.
+
+Records I keep for every incident: the incident log entry, the severity and its reasons, the containment decision, the investigation, the list of affected people, copies of every notice to affected people and every regulator notification, the re-test evidence, the restart decision, and the lessons-learned review. I keep them for as long as the system is live, plus the retention period in the DPIA — and I keep the lessons-learned actions in a separate list, so they are not buried inside a closed incident file.
+
+I also share the lessons, without naming the people affected, with the teams who run other AI systems. An incident in one system is a warning for every system that shares its model, its data, or its vendor — and a lesson I keep to myself is a lesson I will have to learn twice.
+
+13. Worked example — the HireFlow screener changes overnight
+
+To show how I use this plan, here is a fictional worked example. Northbridge Manufacturing Ltd is a fictional company with 840 staff. Its HireFlow AI CV screener is a fictional system, approved for a controlled pilot only: 100 applications, human review of every rejection, monthly monitoring by group. These figures are fictional, created for this example.
+
+What happened
+
+On Monday 10 November 2025, I opened the monthly monitoring report for the HireFlow pilot and saw that qualified applicants aged 50 and over had progressed at 18% in the last two weeks, against 37% for applicants under 40. The baseline I had recorded before the pilot was 24% against 37%. The gap had widened by 6 points in a fortnight. At the same time, the override rate had fallen to zero — no overseer had changed a single decision in two weeks.
+
+I checked the version log. The vendor had updated HireFlow AI from version 2.3 to version 2.4 on Friday 7 November 2025, without notifying me. The new version, I later learned, re-weighted employment history — the same "recent continuous employment" feature I had asked the vendor to remove, because it tracked age. The pilot had processed 41 applications on version 2.4 before I noticed.
+
+The first hour — Monday 10 November 2025, 09:00–10:00
+
+09:05 — I logged the incident (INC-2025-014, S2 — Major) and recorded the facts as I knew them: the widened age gap, the zero override rate, and the unnotified model change. 09:10 — I told the system owner in HR and the DPO. 09:20 — I decided on containment: pause the screener immediately and route all 41 applications decided on version 2.4 to human review. 09:30 — I asked the vendor, in writing, to freeze version 2.4 and to send the change record and the test evidence for it. 09:45 — I told the Governance Group that I had paused the pilot and why. I started the list of affected people: the 41 applicants decided on version 2.4, of whom 9 were aged 50 and over and had been rejected.
+
+Investigation — 10 to 14 November 2025
+
+I reconstructed the 41 decisions from the logs. Of the 9 applicants aged 50 and over who had been rejected on version 2.4, 5 were qualified on the criteria I had agreed before the pilot — they should have progressed to interview. None of the 5 had been challenged yet, because none of them knew the decision had been made by a system that had changed. The cause was the re-weighting of employment history in version 2.4, combined with two control failures: the vendor had not notified the change, as the contract required, and the overseers had stopped reviewing properly — the zero override rate was rubber-stamping, and the monthly monitoring had only caught the change because I checked the version log myself.
+
+I also checked the inventory. The same vendor supplied a second system — a staff scheduling tool — but it did not use the same model version, and I found no evidence it was affected. I recorded that check, so the question would not have to be asked twice.
+
+Telling the affected people — 12 November 2025
+
+I wrote to the 5 qualified applicants who had been wrongly rejected, in plain language: our screening system had made a mistake after a change we had not been told about, their application had been reviewed by a person, and they were invited to interview. Three accepted, two had already taken other roles — I recorded that, and I apologised to all five. I did not blame the vendor in the letter; the decision was ours, and so was the responsibility.
+
+Regulator notification — 12 November 2025
+
+I raised regulator notification with the DPO and the Governance Group on 10 November 2025, the same day I logged the incident. We decided together: this was a fairness failure affecting a protected characteristic, and the system was a high-risk system under the EU AI Act's employment category, so the provider had a serious-incident duty and I, as deployer, had to cooperate and report what I knew. The vendor notified the market surveillance authority, and I supplied my incident record and the re-test evidence to support it. The ICO was not notified as a data breach, because no personal data had been exposed — but I recorded the DPO's reasoning for that decision, so it could be checked later. I also reminded the Governance Group that, had personal data been exposed, the ICO 72-hour clock would have applied.
+
+Recovery — 14 to 28 November 2025
+
+I set six recovery conditions, and I did not restart until each was evidenced. The vendor reverted the model to version 2.3 and supplied the change record for version 2.4. I re-tested version 2.3 on held-back data: the age gap was back to 25% against 37%, within my amber threshold, and the false rejection rates were within their pass marks. All 41 decisions on version 2.4 were reviewed by a human. The overseers were retrained, and I changed the oversight check: I now sample 10 accepted decisions a week, not just the overrides, so a zero override rate would be caught in days, not a month. The risk assessment, the DPIA and the monitoring plan were updated — the monitoring plan now includes a weekly version check, so a silent model change cannot run for a fortnight again. The Governance Group approved the restart in writing on 28 November 2025, for the pilot only, on version 2.3.
+
+Lessons learned — 5 December 2025
+
+My lessons-learned review, held on 5 December 2025, produced four actions, each with an owner and a date. One, a weekly version check in the monitoring plan (me, done). Two, a vendor clause requiring 10 working days' notice of any model change, with a right to suspend use if notice is not given (me, with Legal, by 31 December 2025). Three, overseer retraining and the weekly sample of accepted decisions (me, with HR, done). Four, a change to the intake form: every new high-risk system must now name the model version it was tested on, and the re-test that follows any change (me, done). The incident was closed on 5 December 2025, with the lessons recorded and the actions tracked.
+
+What this example shows: the plan worked because the decisions were made in advance. I knew what severity to assign, I knew I could pause the system without a meeting, I knew who to tell, and I knew what evidence a restart needed. The harm — five qualified people wrongly rejected — was real, and I do not pretend otherwise. But it was caught in two weeks, not two months, because I was monitoring by group, and it was fixed in three weeks, because the recovery conditions were written down before the incident happened. That is what this plan is for.
+
+14. My sign-off — and what I would say in an interview
+
+I wrote this plan because an incident is the moment governance is tested — not in a document, but in an hour, with real people affected and a system still running. If an interviewer asks me what I would do if an AI system started rejecting the wrong people, I would not give them a theory. I would walk them through this plan: the first hour, the pause, the 41 decisions reviewed by a human, the five people invited to interview, and the weekly version check that came out of it. Then I would say the sentence that matters most: I paused the system the same day I found the problem, and I did not restart it until the evidence was there. That is what an incident response plan is for — and it is the document I would reach for first.
+
+Appendix A — Incident log
+
+One row per incident. I keep this log for every system on the inventory, and I review it monthly for patterns.
+
+Incident no. | Date / time | System | Severity | Type | Owner | Status
+INC-2025-014 | 10 Nov 2025, 09:05 | HireFlow CV screener (v2.4) | S2 — Major | Fairness; vendor / model | Me | Closed 5 Dec 2025
+INC-2025-___ |  |  |  |  |  | 
+INC-2025-___ |  |  |  |  |  | 
+INC-2025-___ |  |  |  |  |  | 
+
+All incidents in this log are fictional, for the worked example.
+
+Appendix B — Contact and escalation table
+
+Fill in the names and contact details for your organisation. I keep this table up to date and I test it — I do not want to discover during an incident that a phone number is out of date.
+
+Role | Name | Phone / email | When to contact
+Incident lead (Data and AI Compliance Manager) | ________________________ | ________________________ | Every incident, immediately
+System owner | ________________________ | ________________________ | Every incident, immediately
+Data Protection Officer | ________________________ | ________________________ | Every data incident; every S1/S2 incident
+Governance Group chair / accountable executive | ________________________ | ________________________ | S1/S2, same day; restart approval
+Vendor / provider contact | ________________________ | ________________________ | Every vendor-related incident, same day
+Legal | ________________________ | ________________________ | S1/S2; any regulator notification
+Communications | ________________________ | ________________________ | Any incident likely to become public
+IT Security | ________________________ | ________________________ | Any security incident
+
+No real names or numbers are given in this template — fill them in for your organisation, and review them every six months.
+
+Appendix C — Document control
+
+Field | Detail
+Version | 1.0
+Date | December 2025
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Reviewer | Governance Group
+Next review | June 2026
+Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA; Post-Market Monitoring Plan; AI Policy and Acceptable Use

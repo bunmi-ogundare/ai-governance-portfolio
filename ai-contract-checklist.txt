@@ -1,0 +1,179 @@
+AI Contract Checklist
+Clauses that must be in a vendor AI contract —
+and how I check them before I sign
+Bunmi Ogundare, Data and AI Compliance Manager
+December 2025
+
+This is portfolio work, not work done for a real employer. All organisations, people, systems and figures in this document are fictional worked examples, created to show how I apply AI governance in practice. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first — and have a qualified lawyer review the contract before it is signed.
+
+Contents
+1. Why I use this checklist
+2. How to use it
+3. The clause-by-clause checklist
+4. Parties and roles
+5. Intended purpose and limits
+6. Data and training-data rights
+7. EU AI Act provider duties and documentation
+8. Accuracy and fairness evidence
+9. Human oversight
+10. Incident and model-change notification
+11. Audit rights
+12. Intellectual property and indemnity
+13. Liability
+14. Data protection and security
+15. Sub-processors
+16. Exit, data return and deletion
+17. Termination
+18. Worked example — reviewing the HireFlow vendor contract
+19. My sign-off
+Appendix A — Document control
+1. Why I use this checklist
+Most of the AI an organisation uses, it buys. So most of its AI risk arrives in a contract — and most of that risk is decided before anyone reads the contract properly. I wrote this checklist because I have seen the same pattern again and again: a team falls in love with a tool, procurement signs a standard software agreement, and only later does someone ask who is the provider under the EU AI Act, what the model was trained on, or what happens when the vendor changes the model overnight.
+A contract is a governance control. It is the only place where I can make a vendor promise, in writing, to do the things my risk assessment depends on: supply documentation, tell me about incidents, notify me before a model change, let me audit, and take our data back properly when we leave. If a promise is not in the contract, I treat it as not promised. Goodwill evaporates precisely when an incident makes the promise valuable.
+I use this checklist for every AI purchase, from a chatbot to a CV screener. The depth of my review follows the risk tier: a minimal-risk tool gets a light pass, a high-risk system gets every clause checked and evidenced. Nothing in this checklist replaces legal advice — I work with our lawyers on the final wording — but it makes sure I arrive at that conversation knowing exactly what I need, and what is missing.
+2. How to use it
+I work through the checklist in order, with the vendor's draft contract, their due diligence answers and their documentation open beside me. For each clause I record one of three ratings:
+without this, I will not recommend signing. The contract is not ready until it is fixed.Must have — 
+I want it, and I will push for it. If the vendor refuses, I record the gap as a risk and the Governance Group decides whether to accept it.Should have — 
+a clause that actively harms us: a warranty I cannot rely on, a liability cap that leaves us carrying the risk, or a right the vendor keeps that I need. A red flag stops the signing until it is resolved.Red flag — 
+I record the rating, the evidence I relied on, and the name of the person who reviewed it. The completed checklist goes into the vendor due diligence file, next to the questionnaire answers and the risk assessment. When the contract is signed, the checklist becomes the monitoring plan: the promises I check the vendor against for the life of the contract.
+Two habits make the checklist work. First, I check the contract against the system as we will actually use it — not the system in the sales demo. Second, I never accept a vendor's claim in place of a clause: 'we are EU compliant' is advertising until it is written into the contract, with evidence attached.
+3. The clause-by-clause checklist
+This is the heart of the document. I check every row, and I do not sign until every 'Must have' row is satisfied or its absence is recorded as an accepted risk.
+
+4. Parties and roles
+I start here, because everything else follows from it. The contract must name, in words, who is the provider and who is the deployer under the EU AI Act, and who is the controller and who is the processor under UK GDPR. I never leave a role to implication, and I never accept 'the vendor is the provider' without checking what we are actually doing with the system.
+The reason is simple: roles carry duties that cannot be contracted away. If we substantially modify a system, rebrand it as our own, or change its intended purpose, the Act can treat us as the provider, with the full build duties. If we put our name on a vendor's screening tool, that is a legal decision, not a marketing one. I check for that risk explicitly, and I ask our lawyers to confirm the position before we sign.
+provider, deployer, controller and processor named; the named roles match what we actually do with the system.Must have: 
+a clause that says the vendor has no responsibility for how the system is used, while the system is sold for a high-risk use; or a clause that silently makes us the provider by requiring us to rebrand or retrain the system.Red flag: 
+In my HireFlow example (Section 18), the vendor's draft called itself the provider and us the deployer — which was right for the standard product, but wrong the moment we planned to retrain the ranking on our own past hiring data. I flagged it, and we paused that plan until our lawyers confirmed the position.
+5. Intended purpose and limits
+The contract must state the intended purpose of the system — the exact use, the user groups, the decisions it will and will not make — and it must say that use outside that purpose is a breach. This matters for three reasons: the EU AI Act duties follow the purpose, the DPIA is written for the purpose, and the fairness testing is designed for the purpose. A system used for a different purpose than the one it was assessed for is an unassessed system.
+intended purpose, user groups and decision types written down; explicit limits (for example, 'must not be used for candidates under 18', or 'must not be used to decide dismissals').Must have: 
+a purpose so broad it covers anything ('for HR purposes'), or a clause that lets the vendor extend the purpose without our agreement.Red flag: 
+6. Data and training-data rights
+Training data is where most AI legal risk hides, and it hides in the contract. I check two directions: what the vendor trained on, and what happens to our data.
+For the vendor's training data, I want the sources listed, the licences identified, and confirmation that opt-outs were respected. I ask for the training-content summary the EU AI Act requires of general-purpose AI providers, and for the provider's copyright policy. If the vendor cannot say where its data came from, I record that as a risk — and for a high-risk system, I treat it as a must-have gap.
+For our data, the rule is simple: our data is not used to train the vendor's models unless we agree in writing, and we can say no. I also check what happens to prompts, logs and inputs — how long the vendor keeps them, where, and whether 'de-identified service data' can be used to improve their models. That phrase has hidden more data use than any other in AI contracts.
+training-data sources and licences disclosed; our data not used for training without written agreement and an opt-out; retention limits for prompts, logs and inputs.Must have: 
+a clause allowing the vendor to use our inputs to train its models by default, or to retain our data indefinitely for 'service improvement'.Red flag: 
+7. EU AI Act provider duties and documentation
+For a high-risk system, the provider owes us the evidence the Act requires: technical documentation, instructions for use that are honest enough to govern with — capabilities, limits, accuracy by group, oversight requirements — and the results of the conformity assessment. I want these documents before go-live, not after. A contract that promises them 'on request' is a contract that will not produce them when I need them.
+I also check the post-market monitoring duty: the provider must watch the system after sale and tell us what it finds. And I check registration: for high-risk systems the provider must register the system in the EU database, and I want the registration reference in the file.
+technical documentation and instructions for use supplied before go-live; conformity assessment evidence; post-market monitoring and registration confirmed.Must have: 
+documentation promised only after payment, or a clause that the documentation is confidential and cannot be shared with our auditors or our regulator.Red flag: 
+8. Accuracy and fairness evidence
+A vendor's accuracy figure means nothing until I know what it was measured on. I ask for test results by group — sex, age, ethnicity and any other group the system affects — measured on data like ours, and I re-test on our own held-back data before go-live. The contract should commit the vendor to supplying that evidence, and to re-testing when the model changes.
+I also check the fairness language. 'Bias-free' is an advertising claim, not a contractual promise. What I want is a promise to test, to share the results, and to fix or withdraw a system that fails — with a timetable. If the vendor will not promise that, I record the gap and the Governance Group decides whether to accept it.
+accuracy and fairness evidence by group, supplied before go-live; a commitment to re-test on model change; a fix-or-withdraw promise for a failed test.Must have: 
+a single global accuracy figure with no breakdown by group, or a warranty that the system is 'free from bias' with no evidence behind it.Red flag: 
+9. Human oversight
+Human oversight is a design duty, not a sentence in a manual. The contract must give us what oversight needs: information about how the system reaches its outputs, the ability to override a decision, and the ability to switch the system off. I check that our overseers will have the information, the time, the competence and the authority to change an outcome — and that the vendor's system actually lets them do it.
+I also check the training: the vendor should train our overseers on the system, including its limits and its failure modes, and re-train them when the system changes. An overseer who has never been shown how the system fails is not an overseer — they are a rubber stamp, and the law now treats rubber-stamping as no oversight at all.
+override and switch-off capability; the information overseers need to review a decision; training for overseers, updated on change.Must have: 
+a system that only allows 'accept' or 'accept with a note', with no real way to change the outcome.Red flag: 
+10. Incident and model-change notification
+Two notification duties, and I want both in the contract with names and times attached. First, incidents: the vendor must tell us promptly about serious incidents, failures and misuse — with a named contact, a time limit, and the information we need to act. Second, model changes: the vendor must tell us before changing the model, the training data or the purpose, so we can re-test before we accept the change. A model that changes silently is a system I cannot govern.
+I learned this from the general-purpose AI pattern: a vendor quietly moves its product to a new model, the answers shift, new failure modes appear, and all our testing was run on the old engine. Change-notification clauses and version logging are the deployer controls for exactly that.
+incident notification with a named contact and a time limit; model-change notification before the change, with re-testing rights.Must have: 
+notification 'as soon as reasonably practicable' with no time limit, or a right for the vendor to update the model at any time without telling us.Red flag: 
+11. Audit rights
+I need to be able to check that the vendor is doing what it promised. The contract should give us the right to audit, or to appoint an independent auditor, and to receive logs and evidence on request. I do not expect to audit a frontier model laboratory — but I do expect the evidence that lets me verify the claims that matter for our use.
+Where a direct audit is not realistic, I accept an alternative: an independent assurance report, a certification, or a right to receive the vendor's own test evidence on a schedule. What I do not accept is nothing — a contract with no audit right and no evidence right leaves me governing on trust, and trust is not a control.
+audit or independent-assurance rights; logs and evidence supplied on request, in time to act on them.Must have: 
+a clause that the vendor's processes are confidential and cannot be audited or evidenced in any form.Red flag: 
+12. Intellectual property and indemnity
+AI creates IP risk in three directions: the training data may infringe, the outputs may reproduce protected material, and ownership of AI-generated work may be unclear. I check the contract for all three. Who owns the outputs? Can we use them commercially? What happens if the model reproduces a competitor's copy, or a block of copyleft-licensed code?
+The indemnity is the clause I read most carefully. The vendor should indemnify us for IP infringement arising from its model and training data — and the indemnity must be big enough to matter. An indemnity from a vendor too small to honour it is a paper control, and I record it as such. I also check the cap: an IP indemnity capped at the annual licence fee is, for a serious infringement claim, barely an indemnity at all.
+output ownership and use rights clear; IP indemnity for the model and training data; indemnity and liability cap read together, not separately.Must have: 
+an indemnity capped at one year's fees, or a clause that makes us indemnify the vendor for its own training data.Red flag: 
+13. Liability
+Liability caps are where contracts quietly decide who pays when AI harms someone. I read the cap alongside the risks, not alongside the price. A cap set as a multiple of the annual fee may be reasonable for a spam filter and reckless for a CV screener that can cost a person their livelihood. I ask our lawyers to check the cap against the foreseeable harm, and I check the exclusions: the risks that matter most — discrimination, data protection breaches, IP infringement — must not be excluded from liability altogether.
+I also check that the cap does not make the indemnity meaningless. An indemnity and a liability cap are read together: if the cap is lower than the indemnity, the cap wins, and the indemnity was an illusion.
+liability cap proportionate to the foreseeable harm; key risks (discrimination, data protection, IP) not excluded.Must have: 
+a cap of one year's fees for a high-risk system, or a blanket exclusion of liability for the accuracy of the system's outputs.Red flag: 
+14. Data protection and security
+Where the vendor processes personal data for us, the contract must name the controller and processor roles and include the Article 28 processor terms UK GDPR requires: only process on our instructions, keep data confidential, help us with people's rights, delete or return data at the end, and let us audit. I check that the data protection schedule is in the contract, not in a separate policy the vendor can change unilaterally.
+I also check transfers — where personal data goes, which countries, and the transfer mechanism used — and security: named measures, access control, encryption, and breach notification within the legal deadline. A vendor that processes our data in a country with no adequate transfer mechanism, and no clause addressing it, is a red flag I will not wave through.
+controller/processor roles named; Article 28 terms; transfer countries and mechanism stated; security measures and breach notification in the contract.Must have: 
+no Article 28 terms, or a data protection policy incorporated by reference that the vendor can change without telling us.Red flag: 
+15. Sub-processors
+A vendor's sub-processors are our data's next stop, and I want to know who they are. The contract should list them, require the vendor to tell us before adding a new one, and give us the right to object. I check the list against the data flow: if the vendor's model runs on a third party's infrastructure, that third party is a sub-processor, and it belongs on the list.
+sub-processors listed; prior notice before a new one is added; a right to object.Should have: 
+an open-ended right to use any sub-processor, with no notice and no list.Red flag: 
+16. Exit, data return and deletion
+I plan the exit at entry. The contract must say how we get our data back — in a usable format, on a timetable, at no punitive charge — and how the vendor deletes it and confirms deletion in writing. Backups should be deleted within an agreed period, and the confirmation should cover them too. I have seen exits fail on this clause more than on any other: the data comes back in a format nobody can use, or the vendor charges so much to return it that the organisation stays locked in.
+data returned in a usable format, on a timetable, without a punitive charge; deletion confirmed in writing, including backups.Must have: 
+no data-return clause, or a return charge so high it makes exit impractical.Red flag: 
+17. Termination
+We must be able to leave. The contract should let us terminate for breach, for a regulatory change that makes the use unlawful, and for a material change to the model or its purpose. I also check the notice periods and the consequences: what happens to live decisions, to people affected, and to our data on the day the contract ends. Termination is not a legal detail — it is the last control I have over a system that has become unsafe.
+termination for breach, regulatory change and material model change; consequences for live use and data spelled out.Must have: 
+a long fixed term with no early termination for regulatory change or for a model change we did not agree to.Red flag: 
+18. Worked example — reviewing the HireFlow vendor contract
+To show the checklist in use, here is a short fictional example — the kind of case I would walk an interviewer through. Northbridge Manufacturing Ltd is a fictional company with 840 staff. In November 2025 it proposed using HireFlow AI version 2.3, a CV-screening tool from a fictional vendor, TalentFlow Ltd, to rank applicants for warehouse and office roles — about 3,800 applications a year. I reviewed the vendor's draft contract against this checklist before anyone signed it.
+What was in the contract
+The draft named TalentFlow as provider and Northbridge as deployer, and Northbridge as controller with TalentFlow as processor. That matched the standard product, and I recorded it as satisfied.Parties and roles. 
+The purpose was stated: ranking applicants for interview for warehouse and office roles. The limits were stated too: not for candidates under 18, and not for dismissal decisions. I recorded that as satisfied.Intended purpose. 
+TalentFlow promised to notify Northbridge within 48 hours of a serious incident, with a named contact. I recorded that as satisfied, and I noted the contact's name in the file.Incident notification. 
+The draft promised our data back in CSV format within 30 days of termination, at no charge, with deletion confirmed in writing. I recorded that as satisfied.Data return. 
+What was missing
+The draft said nothing about what HireFlow was trained on — no sources, no licences, no statement about opt-outs. I rated this Must have / missing, and I asked TalentFlow for its training-data summary and copyright policy.Training data. 
+The draft gave one global accuracy figure — 89% — with no breakdown by group. I rated this Must have / missing, and I asked for test results by sex, age and ethnicity, on data like ours.Accuracy and fairness evidence. 
+The draft allowed TalentFlow to update the model 'at any time to improve performance', with no notice to us. I rated this a Red flag, and I asked for prior notice and a right to re-test before accepting a change.Model-change notification. 
+The draft indemnified us for IP infringement, but capped the indemnity at one year's licence fees — £18,000. I rated this a Red flag, because a serious infringement claim would cost far more than that, and the cap made the indemnity close to meaningless.IP indemnity. 
+The draft said the system 'supports human decision-making' but did not commit to an override or a switch-off. I rated this Must have / missing, and I asked for the override to be written into the contract.Human oversight. 
+What I negotiated
+I sent TalentFlow a marked-up list of the five gaps, with the clause wording I wanted for each. They agreed to four: they supplied a training-data summary and copyright policy, they supplied accuracy and fairness results by group, they accepted prior notice of model changes with a re-test right, and they wrote the override and switch-off into the contract. On the fifth — the IP indemnity cap — they would not move above one year's fees. I recorded that as an accepted risk: the Governance Group noted the cap, weighed it against the benefit of the pilot, and decided to proceed for the controlled pilot only, with the cap recorded in the risk register and a review date set.
+The contract was signed only after the four fixes were in. The checklist went into the vendor file, and the five ratings — four fixed, one accepted risk — became the monitoring plan: I check TalentFlow against the incident, model-change and fairness promises every month for the life of the pilot. That is what this checklist is for: not to kill a purchase, but to make sure the purchase we make is one we can govern.
+What I would say in an interview
+If an interviewer asked me how I handle vendor AI contracts, I would tell them this story, and then I would add the principle behind it: I check the contract against the system as we will actually use it, I never accept a vendor's claim in place of a clause, and I record what I could not get as a risk — because a gap I have written down is a gap I can manage, and a gap I have ignored is a gap that will manage me.
+19. My sign-off
+I use this checklist for every AI purchase, and I do not recommend signing until every 'Must have' row is satisfied or its absence is recorded as an accepted risk, with a named owner and a review date. A red flag stops the signing until it is resolved. The checklist is a living document: I review it at least once a year, and immediately after a material change in the law or a lesson learned from a contract that went wrong.
+
+Appendix A — Document control
+
+I review this checklist at least once a year, and immediately after a material change in the law. Suggestions for improving it are welcome from anyone in the organisation — a checklist that only the governance team can change is a checklist that will not survive contact with the real business.
+# | Clause | What I look for | Rating
+1 | Parties and roles | Provider, deployer, controller, processor named; no role left to implication | Must have
+2 | Intended purpose and limits | The exact use, user groups and limits written down; use outside the purpose is a breach | Must have
+3 | Training data — sources and licences | Sources listed, licences identified, opt-outs respected; no unlawful or scraped data | Must have
+4 | Training data — our data | Our data is not used to train the vendor's models unless we agree in writing, with an opt-out | Must have
+5 | EU AI Act provider documentation | Technical documentation, instructions for use, accuracy and limits supplied before go-live | Must have
+6 | Accuracy and fairness evidence | Test results by group, on data like ours; re-testing on our own data before go-live | Must have
+7 | Human oversight | Oversight designed in: information, authority and ability to override or switch off | Must have
+8 | Incident notification | Vendor tells us promptly about incidents, serious failures and misuse — with a named contact and a time limit | Must have
+9 | Model-change notification | Vendor tells us before changing the model, data or purpose; we re-test before accepting | Must have
+10 | Audit rights | We can audit, or appoint an auditor; vendor supplies logs and evidence on request | Must have
+11 | IP — outputs | Who owns the outputs; our right to use them; no infringement of third-party rights | Must have
+12 | IP — indemnity | Vendor indemnifies us for IP infringement from its model and training data; the indemnity is big enough to matter | Must have
+13 | Liability cap | Cap high enough to cover foreseeable harm; no exclusion for the risks that matter most | Must have
+14 | Data protection — controller / processor | Controller and processor roles named; Article 28 processor terms where the vendor processes personal data for us | Must have
+15 | Data protection — transfers | Where personal data goes, which countries, and the transfer mechanism used | Must have
+16 | Security | Named security measures, access control, encryption, and breach notification within the legal deadline | Must have
+17 | Sub-processors | Sub-processors listed; vendor must tell us before adding one; we can object | Should have
+18 | Exit — data return | Our data returned in a usable format, on a timetable, at no punitive charge | Must have
+19 | Exit — deletion | Vendor deletes our data and confirms deletion in writing; backups deleted within an agreed period | Must have
+20 | Termination | We can terminate for breach, for regulatory change, and for material change to the model or purpose | Must have
+21 | Logging and record-keeping | Automatic logs kept long enough to reconstruct a decision, and made available to us | Should have
+22 | Transparency to affected people | Vendor supplies the information we need to tell people AI is used and how to challenge a decision | Should have
+23 | AI literacy and training | Vendor provides training for our overseers and users, updated when the system changes | Should have
+24 | Governing law and dispute | Governing law and forum we can actually use; no clause that forces us abroad for a small dispute | Should have
+
+Field | Detail
+Checked by | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Vendor / system | 
+Risk tier | 
+Decision | ☐ Ready to sign   ☐ Sign with accepted risks (recorded)   ☐ Do not sign
+Accepted risks | 
+Review date | 
+
+Field | Detail
+Title | AI Contract Checklist
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Version | 1.0
+Date | December 2025
+Next review | June 2026
+Applies to | Every AI purchase — built, bought or embedded; depth follows the risk tier
+Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA template; FRIA template; AI policy; Vendor AI Due Diligence Questionnaire; AI Governance Framework and Operating Model
+Status | Portfolio work — fictional worked examples only; not legal advice

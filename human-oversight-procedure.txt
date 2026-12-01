@@ -1,0 +1,247 @@
+# Human Oversight Procedure
+
+Meaningful human oversight of AI decisions — EU AI Act Article 14
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this procedure because a person who simply clicks "approve" on whatever an AI system says is not oversight. Oversight is a real job: a trained person, with the information they need, the authority to say no, and the time to do it properly, checking a decision before it affects someone's life. If a decision cannot be checked in that way, it should not be automated in that way.
+
+This procedure applies to every high-risk AI system we operate, and to any other system where a decision about a person is made with AI support. It is written so any organisation can adopt it: replace the role titles and system names with your own and it will work as it stands.
+
+Important note on this document. Part A is the procedure itself, written as a blank, company-ready document. Part B is a completed worked example. Every organisation, person and figure in this document is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice. The law referred to is the EU AI Act, Regulation (EU) 2024/1689, and the UK GDPR and Data Protection Act 2018 where noted.
+
+
+# Part A — The Procedure
+
+
+## 1. Purpose and scope
+
+The purpose of this procedure is to make sure a human being stays genuinely in control of every AI-supported decision that affects a person. It sets out who oversees, what they must see, what they must check, when they must override or stop the system, and how their decisions are recorded.
+
+Scope: this procedure covers:
+
+- Every high-risk AI system under the EU AI Act (Annex III), including recruitment and worker management, creditworthiness and access to essential services, and education or vocational training decisions.
+- Any AI system that supports a decision about a person, even if it is not classified high risk — for example a chatbot that decides a refund, or a triage tool that prioritises cases.
+- Any use of a general-purpose AI model where its output is used to decide something about a person.
+It does not cover purely internal, non-decisional uses such as drafting, summarising or searching, which are covered by my AI Policy and Acceptable Use Policy instead.
+
+The legal anchor is Article 14 of the EU AI Act: high-risk systems must be designed and used so that they can be effectively overseen by natural persons. Oversight must be proportionate to the risk, and for some decisions — such as biometric identification — the Act requires two-person verification. I also apply the UK GDPR position: a person must not be subject to a decision based solely on automated processing that has a legal or similarly significant effect on them, unless an exception applies and safeguards are in place (UK GDPR Articles 22A–22D).
+
+
+## 2. What "meaningful" oversight means
+
+I use five tests. If any one of them fails, the oversight is not meaningful and the decision must not go ahead on the AI's recommendation alone.
+
+1. The overseer understands the system. They know what it does, what data it uses, what it is good and bad at, and what its limits are. They have had training, not just a one-page brief.
+1. The overseer sees enough to judge. They can see the inputs, the output, the confidence or score, the reasons the system gives, and any warnings. A bare "accept / reject" with no reasons is not enough.
+1. The overseer has real authority. They can override, change or disregard the recommendation without asking permission, and no one penalises them for doing so.
+1. The overseer has enough time. The workload and the deadline allow a genuine check. If the queue is so long that nobody can read a case properly, the process is broken and must be fixed, not worked around.
+1. The oversight is recorded. What was checked, what was decided and why is written down, so the decision can be explained, challenged and audited later.
+I check these five tests at every review of a system, and I record the result. A system that passes four out of five still needs fixing — the failing test is the one that will cause the harm.
+
+
+## 3. Who oversees, and what competence they need
+
+Oversight is a named role, not a task that falls to whoever happens to be free. I name the overseer for each system in the AI inventory record, and I record a deputy for absence cover.
+
+
+Role | Responsibility | Competence required
+Overseer (named person) | Reviews AI-supported decisions before they take effect; overrides or escalates where needed; records each decision. | Trained on this system and its limits; understands the subject matter (e.g. recruitment); understands bias and automation bias.
+Second checker (high-risk decisions) | Independently reviews decisions the first overseer has flagged, and all decisions in the categories listed in section 6. | Same as the overseer, plus experience of reviewing edge cases.
+Data and AI Compliance Manager (me) | Designs the oversight arrangements; trains overseers; reviews override logs; reports to the AI Governance Group. | AI governance, EU AI Act Articles 9–15, UK GDPR, risk assessment.
+System owner | Makes sure the overseer has working tools, access to the inputs, and time in their workload; acts on escalations. | Understands the business process the system supports.
+Data Protection Officer | Advises on solely automated decisions and on telling people how decisions are made. | Data protection law and practice.
+
+I will not name someone as an overseer unless they have completed the training in section 10 and have shadowed an experienced overseer for at least five real cases. I review competence every year, and after any incident involving oversight. A new overseer starts with a smaller caseload and a second checker until I am satisfied they are ready to work alone.
+
+
+## 4. What the overseer sees
+
+Before an overseer is asked to judge a decision, the system must show them all of the following. If any item is missing, the overseer must not accept the recommendation — they escalate it to me and the system owner, and we fix the gap before the decision goes ahead.
+
+- The input: what the system was given — the application, the document, the data fields — in a form the overseer can read, not a raw data dump.
+- The output: the recommendation or score, and what it means in plain language (for example, "ranked 42 of 120" rather than "score 0.63").
+- The reasons: the main factors that drove the output, in a form a person can follow. If the vendor cannot explain the output, that is a finding, not a detail.
+- The confidence: how certain the system is, and what low confidence looks like for this system. A system that is always confident is a system that hides its uncertainty.
+- Warnings: any flag the system itself raised — unusual inputs, missing data, a case outside the training distribution, or a score close to a threshold.
+- The history: what has happened with this person or this case before, where relevant — for example, a previous appeal or a correction to the record.
+- What the person said: any information the affected person has provided, including anything they have said in their own words.
+I also insist the overseer can see the same information the system saw. If the system used a field the overseer cannot see — a hidden score, a third-party data point, a proxy for something sensitive — then the overseer cannot judge the decision, and the arrangement fails my second test in section 2.
+
+
+## 5. What the overseer must check before accepting a decision
+
+This is the core of the procedure. I give every overseer a decision checklist (Appendix A) and require them to work through it. The checks are:
+
+1. Is the input complete and correct? Check the key facts against the source. Missing or wrong inputs are the commonest cause of a wrong output, and the system will not tell you it was given the wrong date of birth.
+1. Does the output make sense for this person? Read the case, not just the score. If the recommendation surprises you, that is a reason to look closer, not to trust the machine.
+1. Is anything about this person or case unusual? A career break, a non-standard qualification, a name the system may have scored oddly, a gap in the record — these are the cases where AI systems most often go wrong.
+1. Has the system flagged anything? Read every warning. A warning is the system telling you it is unsure; ignoring it is not oversight.
+1. Could the output be unfair? Ask whether the recommendation would be the same for a similar person of a different age, sex or background. If you cannot answer that, escalate.
+1. Is the decision proportionate? Does the consequence fit the evidence? A borderline score should not produce a final, irreversible decision without a second look.
+1. Would I be comfortable explaining this decision to the person affected? If the answer is no, the decision is not ready.
+For routine, low-impact decisions the overseer may work through the checklist quickly, but they must still work through it. For high-impact decisions — a rejection, a refusal, a downgrade — I require a written note of the checks done and the reason for the decision. The note can be short; it cannot be absent.
+
+
+## 6. When to override, and when to stop the system
+
+The overseer must override the AI recommendation when any of the following applies:
+
+- The input is wrong, incomplete or out of date.
+- The output does not fit the evidence in the case.
+- The system has flagged a warning that has not been resolved.
+- The decision would be unfair, or the overseer cannot rule unfairness out.
+- The person affected has provided information the system did not have, or could not use.
+- The overseer's professional judgement, on the evidence, points the other way.
+An override is not a failure and it is never held against the overseer. I say that in training, I repeat it in reviews, and I check the override log: if overrides are rare, I ask whether people are really checking, or just agreeing. A healthy override rate for a high-risk system is usually somewhere between 5% and 20% of decisions. Zero overrides is a warning sign, not a success.
+
+The overseer must stop the system — pause it and escalate to me and the system owner immediately — when:
+
+- The same error appears more than once, or the same type of person keeps being treated badly.
+- The system starts behaving differently without a notified change — scores shift, reasons change, or the pattern of decisions changes.
+- The system is unavailable, or the information the overseer needs is not showing.
+- A serious incident has occurred or is suspected.
+Stopping a system is a protective act. I would rather pause a system for a day and check it than let it make a hundred wrong decisions while we investigate. The post-market monitoring plan and the AI incident response plan set out what happens next.
+
+
+## 7. How overrides are recorded
+
+Every override is recorded in the override log. The record must include:
+
+- The case reference (not the person's name in the log itself — names stay in the case file).
+- The system's recommendation and score.
+- What the overseer decided instead, and why, in two or three sentences.
+- Which check from section 5 led to the override.
+- Whether a second checker was involved.
+- The date and the overseer's name.
+I review the override log every month for high-risk systems and every quarter for others. I look for patterns: the same reason appearing repeatedly, one overseer overriding far more or far less than the others, or overrides clustering around a particular group of people. A pattern is evidence about the system, and I treat it as such — I raise it with the vendor, I update the risk assessment, and I report it to the AI Governance Group. Overrides are never used to judge an individual overseer's performance.
+
+
+## 8. Automation bias — and how I guard against it
+
+Automation bias is the tendency to trust a machine's answer more than your own judgement, especially when you are busy, tired or unsure. It is the single biggest threat to meaningful oversight, and I design against it deliberately:
+
+- I present the case before the score. Where the tool allows it, the overseer reads the application first and forms a view, then sees what the system recommends. A person who has already thought about the case is much harder to sway with a number.
+- I randomise a small sample. Each month I take a sample of cases and ask a second overseer to review them without seeing the system's recommendation. If the two reviewers disagree often, the system is not as reliable as we thought.
+- I vary the workload. No overseer reviews the same type of decision for a whole day without a break, and no overseer carries a caseload that makes a proper check impossible. I set the caseload from the time a real check takes, not from the number of cases waiting.
+- I train on real mistakes. Training uses real (anonymised) examples of the system getting it wrong, including the one in Part B of this document, so overseers learn what a wrong output looks like.
+- I measure it. I track the override rate, the agreement rate in the blind sample, and the time taken per case. If the override rate falls towards zero while the blind sample shows disagreement, I treat that as automation bias and I intervene — usually by retraining and by reducing caseloads.
+
+## 9. Escalation
+
+An overseer escalates to me, the Data and AI Compliance Manager, when:
+
+- They are unsure whether to accept or override a decision, and the consequence is significant.
+- They have found a pattern of errors, or a possible fairness problem.
+- The system is behaving differently, or a warning cannot be resolved.
+- The affected person has challenged a decision, or asked for a human review.
+- They feel under pressure to accept a recommendation they do not agree with — from anyone, at any level.
+I respond to an escalation about a live decision the same working day. If I am unavailable, the escalation goes to the system owner and the DPO. No decision is forced through while an escalation is open. I also make it explicit, in writing, that raising an escalation is always the right thing to do, and that no one will be criticised for it.
+
+
+## 10. Training
+
+No one oversees a system without training. The training I require covers:
+
+- How the system works, what data it uses, and what it cannot do.
+- The law that applies: EU AI Act Articles 9–15, the UK GDPR rules on automated decisions, and the Equality Act 2010.
+- Bias: how it creeps in, what it looks like in practice, and what to do about it.
+- Automation bias, with worked examples of real mistakes.
+- The decision checklist in Appendix A, practised on real (anonymised) cases.
+- How to record an override, how to escalate, and how to handle a challenge from an affected person.
+Training is refreshed every year, and after any significant change to the system or any incident. I keep a training record for every overseer, and I will not name someone as an overseer if their training is out of date.
+
+
+## 11. Telling people, and handling challenges
+
+People affected by an AI-supported decision must be told, in plain language, that AI was involved, what it did, and that a human reviewed the decision. They must also be told how to ask for a human review or to challenge the decision, and how long that will take. I check that the wording used is actually understandable — I test it on someone outside the team before it goes live.
+
+When a person challenges a decision, the challenge is handled by a person who was not the original overseer, and who reviews the case from the beginning. The challenger is told the outcome and the reason, in writing, within five working days. I log every challenge and review the log monthly: a rising number of challenges is a signal about the system, not about the people challenging it.
+
+
+## 12. Review
+
+I review this procedure every six months, and immediately after any incident involving oversight, any change to the system, or any change in the law. The review looks at the override log, the challenge log, the blind-sample results, training records, and feedback from overseers. I report the findings to the AI Governance Group, and I update the procedure where the evidence says it needs updating.
+
+
+# Part B — Worked example: the reviewer who caught a wrong rejection
+
+This worked example is fictional. Northbridge Manufacturing Ltd is a fictional company, HireFlow is a fictional AI CV screening system, and every person and figure in this example is invented. I use it because it shows what good oversight looks like in practice — not a policy on a shelf, but a person, a checklist, and a decision that changed someone's outcome.
+
+
+## The system and the people
+
+Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year. In November 2025 it began a controlled pilot of HireFlow, a CV screening system supplied by the fictional vendor TalentScreen Ltd, to shortlist applications for warehouse and production roles. The pilot covered 100 applications only, and every HireFlow recommendation was reviewed by a named human overseer before any decision was sent to an applicant.
+
+The overseer for this case was Priya, a recruitment adviser with six years' experience, who had completed my oversight training and shadowed an experienced overseer for ten cases. The second checker was Tom, the recruitment manager. I was the Data and AI Compliance Manager overseeing the pilot.
+
+
+## The case
+
+On 18 November 2025, Priya was reviewing HireFlow's recommendations for a warehouse operative role. One application stood out. HireFlow had scored the applicant, a woman aged 54, at 0.31 — below the 0.40 shortlist threshold — and recommended rejection. The reason the system gave was "limited recent continuous employment".
+
+Priya worked through the checklist in section 5 before accepting the recommendation. She read the application first. The applicant had twelve years' experience in warehouse work, including five years as a team leader, and a forklift licence that was still in date. Her employment history showed a two-year gap, which she had explained in her covering letter: she had cared for her mother full-time, and had returned to work the previous year through an agency, completing eleven months of continuous warehouse shifts.
+
+Priya checked the input. HireFlow had been given the applicant's CV, but the covering letter — where the gap was explained — had not been passed to the system. The system had scored the gap as a negative, without the context that would have explained it. That was check 1 (input complete and correct) failing, and check 3 (anything unusual about this person) pointing the same way.
+
+Priya also noticed the pattern. This was the third applicant over 50 in the pilot whose recommendation had been driven by the "recent continuous employment" feature. The pilot's monitoring data already showed that applicants aged 50 and over were progressing at 24%, compared with 37% for applicants under 40. That was check 5 (could the output be unfair) — and Priya could not rule unfairness out.
+
+
+## What Priya did
+
+1. She did not accept the recommendation. She overrode it, and recorded the override in the log: the system's score, her decision to shortlist the applicant, and her reason — the covering letter had not been given to the system, the gap was explained, and the applicant's experience met the role requirements.
+1. She flagged the pattern to me the same day, as an escalation under section 9, because the same feature had driven three similar recommendations.
+1. I reviewed the override log and the pilot data that week. I asked TalentScreen for the evidence behind the "recent continuous employment" feature, and for the group's results from their bias testing. Their testing had not included this feature broken down by age.
+1. I suspended the use of that feature for the rest of the pilot, and I required every recommendation in the pilot to be re-checked where the feature had contributed to the score. Four applicants were affected; two were invited to interview who would otherwise have been rejected.
+1. The applicant in this case was interviewed on 2 December 2025 and offered the role. She accepted, and started in January 2026.
+
+## What changed because of this override
+
+- The vendor was required to justify the "recent continuous employment" feature or remove it. They could not justify it, and it was removed from the model for the pilot.
+- Covering letters are now passed to the system as part of the input, and the overseer always sees them.
+- The monitoring plan was updated: the age-group progression rate is now checked weekly during a pilot, not monthly.
+- Priya's override was used — with her permission, and with the applicant's details removed — as a training example for every new overseer. It is the clearest example I have of a checklist working exactly as it should.
+- The pilot was extended rather than approved for full deployment, because the fairness gap had not yet been closed. That decision is recorded in the DPIA and the FRIA for this system.
+What I take from this case, and what I tell interviewers: oversight is not a rubber stamp. It is a person with a checklist, the time to use it, and the authority to say no — and a system around them that treats an override as useful evidence, not as a problem. If Priya had simply clicked "accept", a qualified applicant would have been rejected for a reason that had nothing to do with her ability to do the job, and we would never have found the problem with the feature.
+
+
+# Appendix A — Decision checklist for overseers
+
+Work through every item before accepting a recommendation. Tick each one, and write a short note for any item that raises a concern.
+
+
+# | Check | What to look for
+1 | Input complete and correct? | Key facts against the source; missing or wrong data; documents the system did not see.
+2 | Output makes sense for this person? | Read the case, not just the score; does the recommendation fit what you know?
+3 | Anything unusual? | Career breaks, non-standard qualifications, gaps, unusual names or formats.
+4 | Warnings read? | Every system warning read and resolved; low confidence treated as a reason to look closer.
+5 | Could it be unfair? | Would the recommendation be the same for a similar person of a different age, sex or background?
+6 | Proportionate? | Does the consequence fit the evidence? Borderline scores need a second look.
+7 | Can I explain it? | Could I explain this decision to the person affected, in plain language?
+
+If any check raises a concern: override or escalate. If you are unsure: escalate. Escalation is always the right thing to do.
+
+
+# Appendix B — Document control
+
+
+Field | Detail
+Document | Human Oversight Procedure
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | June 2026
+Related documents | AI Policy and Acceptable Use Policy; AI Governance Framework and Operating Model; DPIA; FRIA; Post-Market Monitoring Plan; AI Incident Response Plan; EU AI Act Articles 9–15 Compliance Checklist
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.
+
+
+# Interview notes — how I talk about this
+
+- Oversight is a job, not a click: trained person, full information, authority to say no, time to check, and a record.
+- My five tests for meaningful oversight — understanding, information, authority, time, record — and I check all five at every review.
+- Automation bias is the biggest risk, so I design against it: case before score, blind samples, varied workload, training on real mistakes, and I measure the override rate.
+- Zero overrides is a warning sign, not a success — a healthy rate for a high-risk system is roughly 5% to 20%.
+- The HireFlow example shows the whole thing working: a reviewer, a checklist, an override, a pattern found, a feature removed, and a qualified applicant hired.

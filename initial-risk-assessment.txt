@@ -1,0 +1,321 @@
+Initial Risk Assessment — AI Systems
+A company-ready template with a completed fictional worked example
+Bunmi Ogundare — Data and AI Compliance Manager
+December 2025  •  Version 1.0
+I designed this template so that any organisation can assess an AI system before it is deployed — and so that the assessment itself is evidence: dated, owned, scored and signed. Part A is the blank template. Part B is the same template completed for a fictional CV-screening system, so you can see what good looks like before you fill it in yourself.
+Document control
+Document title | Initial Risk Assessment — AI Systems
+Version | 1.0
+Date issued | December 2025
+Author | Bunmi Ogundare — Data and AI Compliance Manager
+Status | Final — version 1.0
+Next review date | 8 March 2026 (or sooner if any review trigger in Section A10 / B9 is met)
+Reviewer | Accountable Executive (named in the sign-off, Section A11)
+Related documents | AI system inventory entry; Data Protection Impact Assessment (DPIA); vendor documentation and model card; test plan and test report; risk register
+
+Version history
+Version | Date | Author | Change
+0.1 | November 2025 | Bunmi Ogundare | First draft — structure, scoring scales and risk register.
+1.0 | December 2025 | Bunmi Ogundare | First issue. Blank template (Part A) plus completed HireFlow worked example (Part B).
+
+Important notice — fictional worked example
+All organisations, people and figures in the worked example in Part B — including Northbridge Manufacturing Ltd, HireFlow AI, and every score, percentage and date attached to them — are fictional worked examples created by me for portfolio purposes. They are presented as portfolio work to demonstrate method. They are not work done for a real employer, they are not based on any real organisation's systems or data, and this document is not legal advice. If you use the blank template in Part A for a real system, replace every worked-example value with your own evidence. The blank template itself is ready for real use.
+
+Frameworks and law referenced in this document: NIST AI Risk Management Framework (Govern, Map, Measure, Manage); ISO/IEC 42001 principles; UK GDPR and the Data Protection Act 2018; the Data (Use and Access) Act 2025 (DUAA), which reformed the automated-decision safeguards into Articles 22A–22D of UK GDPR; the Equality Act 2010; and the EU AI Act (in particular Annex III high-risk uses and Articles 9–15), where EU-facing. This document is a governance template, not legal advice; where a legal question arises, take advice from a qualified lawyer.
+How to use this template
+Complete this assessment before a system is deployed, and again whenever its purpose, data, audience or autonomy changes. It takes one working session to complete for a single use case. Work through it in order — scope first, harms second, scoring third — because each section feeds the next, and a risk scored before its harm is understood is a guess, not an assessment.
+1. One assessment per use case. 
+2. The same model answering opening-hours questions and triaging job applications is two different risk assessments. Tier follows the use, not the technology.
+3. Write every harm from the affected person's point of view, starting “an applicant / customer / employee could…”. Risks written only to the organisation (“we could be fined”) hide the harm that matters.
+4. Agree the likelihood and impact scales and the risk appetite before you score. Thresholds chosen after results arrive will quietly be rewritten to match whatever the system delivered.
+5. Score inherent risk (before controls) and residual risk (after controls) separately. If a control does not move the score, say so — a control that changes nothing is paperwork, not mitigation.
+6. A Conditional GO is a decision with named conditions, owners and dates. If a condition has no owner and no date, it is a wish, not a condition.
+7. Keep the completed assessment with the DPIA, the test report and the signed decision. Together they are the evidence trail an auditor, a regulator or a candidate's representative will ask for.
+If you are completing this for the first time, read Part B first. It shows every section filled in for a fictional CV screener, including where the evidence was uncomfortable and what I did about it.
+Part A — Blank template
+Complete every section. Leave nothing blank: where something does not apply, write “Not applicable — [reason]”. A blank field in an assessment is an unanswered question, and an auditor will treat it as one.
+A1  Scope
+Define the system narrowly. Scope creep after this section needs a new assessment, not a footnote.
+System name and version | 
+Supplier / vendor | 
+Use case in scope | 
+Out of scope (explicitly excluded uses) | 
+People affected | 
+Groups at specific risk | 
+Lifecycle stage | ☐ Design  ☐ Procurement  ☐ Pre-deployment  ☐ Live — first assessment  ☐ Live — review
+Deployment context (sites, teams, volumes) | 
+Data used (types, sources, retention) | 
+Risk tier | ☐ Unacceptable — do not proceed  ☐ High  ☐ Limited  ☐ Minimal / Reason for tier:
+Accountable owner (name and role) | 
+Assessment date | 
+
+A2  Harms to people
+Write each harm from the affected person's viewpoint, beginning “An applicant / customer / employee could…”. Ask: what is the worst realistic failure, who is harmed, and is the harm reversible? List harms before scoring them — scoring first narrows what you are willing to see.
+Harm ID | Harm — from the affected person's viewpoint | Who is affected | Reversible?
+H-01 | An applicant could… |  | 
+H-02 | An applicant could… |  | 
+H-03 | A customer / employee could… |  | 
+H-04 |  |  | 
+H-05 |  |  | 
+
+A3  Likelihood and impact scoring
+Score each risk twice: inherent risk (before controls) and residual risk (after controls). Risk score = Likelihood × Impact. Agree these scales and the risk appetite before scoring.
+Likelihood scale (1–5)
+Score | Label | Meaning
+1 | Rare | Could happen in exceptional circumstances; no known precedent in this context.
+2 | Unlikely | Could happen, but not expected in normal operation.
+3 | Possible | Could happen in normal operation; has happened in similar systems.
+4 | Likely | Expected to happen in normal operation unless controlled.
+5 | Almost certain | Will happen, or is already happening.
+
+Impact scale (1–5) — judged from the affected person's viewpoint
+Score | Label | Meaning
+1 | Minimal | Minor inconvenience; no lasting effect; easily corrected.
+2 | Minor | Noticeable harm to a small number of people; correctable with effort.
+3 | Moderate | Real harm to a person or group — e.g. delayed opportunity, loss of income for a period, distress.
+4 | Major | Serious harm — e.g. loss of a job opportunity, unlawful discrimination, significant financial loss.
+5 | Severe | Severe or irreversible harm — e.g. loss of livelihood, serious discrimination affecting many people, exposure of sensitive personal data.
+
+Risk matrix — Likelihood × Impact
+Risk bands: 1–4 Low; 5–9 Medium; 10–16 High; 17–25 Very high. Any risk scoring 10 or above before controls needs a named treatment and owner. Any risk still scoring 10 or above after controls cannot be accepted without the Accountable Executive's written agreement.
+Impact \ Likelihood | 1 — Rare | 2 — Unlikely | 3 — Possible | 4 — Likely | 5 — Almost certain
+5 — Severe | 5 (M) | 10 (H) | 15 (H) | 20 (VH) | 25 (VH)
+4 — Major | 4 (L) | 8 (M) | 12 (H) | 16 (H) | 20 (VH)
+3 — Moderate | 3 (L) | 6 (M) | 9 (M) | 12 (H) | 15 (H)
+2 — Minor | 2 (L) | 4 (L) | 6 (M) | 8 (M) | 10 (H)
+1 — Minimal | 1 (L) | 2 (L) | 3 (L) | 4 (L) | 5 (M)
+
+A4  Risk register — inherent risk vs residual risk after controls
+One row per risk. Copy the harm from A2 into the risk description. A control that does not move the score must be challenged: either the control is weak, or the inherent score was wrong.
+ID | Risk (from the affected person's viewpoint) | L | I | Inherent / (L × I) | Controls | L | I | Residual / (L × I) | Owner | Due
+R-01 |  |  |  |  |  |  |  |  |  | 
+R-02 |  |  |  |  |  |  |  |  |  | 
+R-03 |  |  |  |  |  |  |  |  |  | 
+R-04 |  |  |  |  |  |  |  |  |  | 
+R-05 |  |  |  |  |  |  |  |  |  | 
+R-06 |  |  |  |  |  |  |  |  |  | 
+R-07 |  |  |  |  |  |  |  |  |  | 
+R-08 |  |  |  |  |  |  |  |  |  | 
+
+A5  Controls mapped to NIST AI RMF and EU AI Act Articles 9–15
+Map every control to the NIST AI RMF function it belongs to and, where relevant, to the EU AI Act article it satisfies. Articles 9–15 are the engineering heart of the Act for high-risk systems: Article 9 risk management; Article 10 data and data governance; Article 11 technical documentation; Article 12 record-keeping and logging; Article 13 transparency and information to deployers; Article 14 human oversight; Article 15 accuracy, robustness and cybersecurity. For each control, name the evidence that proves it works — a log, a test report, a signed record — never a verbal assurance.
+NIST function | Control | EU AI Act article | Evidence that it works | Owner
+Govern |  |  |  | 
+Map |  |  |  | 
+Measure |  |  |  | 
+Manage |  |  |  | 
+Govern |  |  |  | 
+Map |  |  |  | 
+Measure |  |  |  | 
+Manage |  |  |  | 
+
+Control prompts — use these to check for gaps:
+Govern: Is there one named accountable executive? Is risk appetite written down before results arrive? Who can stop the system, and has that authority been rehearsed?
+Map: Is the purpose narrow and written down? Are affected people named, including groups at specific risk? Is every risk given an ID that survives into testing and monitoring?
+Measure: Were thresholds agreed before testing? Were results broken down by group, never reported as one overall number? Was test data held back from the vendor?
+Manage: Is the decision signed, conditional and time-bound? Does every mitigation have an owner and a date? Is monitoring planned for as long as the system runs?
+A6  Fairness and bias checks
+Group outcome testing is a legal control in hiring, not a nice-to-have: under the Equality Act 2010 an employer is liable for discrimination produced by its tools, whoever built them. “Our vendor's model did it” is not a defence.
+Protected characteristic / group tested | Test method | Threshold agreed in advance | Result | Action
+Age |  |  |  | 
+Sex |  |  |  | 
+Race / ethnicity |  |  |  | 
+Disability |  |  |  | 
+Other (e.g. career gaps, qualification origin) |  |  |  | 
+
+Justification — legitimate aim | What legitimate aim does the system serve? (e.g. applying essential criteria consistently)
+Justification — job-relatedness | For every trait the model predicts or uses as a feature: what evidence shows it genuinely matters for this job?
+Justification — proportionate means | Is there a less discriminatory alternative that would do the job nearly as well? If so, why was it not used?
+Proxy check | Which features could act as proxies for a protected characteristic (postcode, school, gaps, qualification origin)? What did testing show?
+Reasonable adjustments route | What genuine alternative route exists for disabled candidates, and is it as real and as quick as the main route?
+What could not be tested | State honestly what was not tested (e.g. disability bias where lawful data is not held) and what you will do about it. A gap recorded is a limitation; a gap hidden is a false pass.
+
+A7  Data protection
+AI triggers DPIAs constantly: systematic monitoring, large-scale special-category data, automated significant decisions and new technology. Start the DPIA at design stage, before procurement where possible — a DPIA written after launch is evidence the duty was missed.
+DPIA required? | ☐ Yes — reference: ______    ☐ No — reason: ______
+DPIA status | ☐ Not started  ☐ In progress  ☐ Complete and signed  ☐ ICO prior consultation required
+Lawful basis for processing | 
+Special-category data involved? | ☐ Yes — condition relied on: ______    ☐ No
+Data minimisation — necessity check | For each data field: is it needed, and is there a less intrusive way? Fields removed: ______
+Inferences made about people | What does the system infer (e.g. suitability, risk, behaviour) that the person did not provide?
+Retention period | 
+Data sharing / sub-processors | 
+Candidate / data-subject rights route | How does a person access, correct or challenge data and decisions? Response time: ______
+
+Automated-decision safeguards — UK GDPR Articles 22A–22D (as reformed by the Data (Use and Access) Act 2025)
+Solely automated significant decisions are restricted unless they rest on a specified ground such as contract, law or explicit consent — and even then safeguards must be provided. If a human clicks “approve” on every output without real review, the decision is still solely automated in substance. Meaningful intervention means the human has the information, time, competence and authority to change the outcome — and sometimes does.
+Safeguard (Articles 22A–22D) | How this system provides it | Owner | Evidence
+Person is informed the decision was automated |  |  | 
+Person can make representations (submit facts, corrections, context) |  |  | 
+Human intervention available, by a person who can reach a different answer |  |  | 
+Person can contest the outcome |  |  | 
+Outcomes of challenges tracked as a fairness signal |  |  | 
+
+Is this decision solely automated in substance? | ☐ Yes — safeguards above are mandatory    ☐ No — meaningful human involvement because: ______
+Specified ground relied on | ☐ Contract  ☐ Law  ☐ Explicit consent  ☐ Other: ______
+Special-category data in the decision? | ☐ Yes — stricter bar applies; condition: ______    ☐ No
+
+A8  Human oversight design and override evidence
+Oversight must be designed, not asserted. Article 14 of the EU AI Act requires human oversight that can actually intervene — overseers need competence, authority and the ability to override or switch off, with automation bias explicitly addressed.
+Who oversees the system day to day? | 
+What can the overseer see? | Inputs, main factors behind the output, and the system's limits — or only a score?
+Authority to override | Can the overseer change the outcome? Who else must agree?
+Authority to stop the system | Who can pause it immediately, without waiting for a committee?
+Override process | How is an override recorded — who, when, why? Where is the log kept?
+Automation-bias controls | How do you stop overseers deferring to the score under time pressure? (e.g. mandatory review of rejects, sampled checks, training)
+Overseer training | What training have overseers had, and what is the evidence they completed it?
+Override evidence to date | Overrides in the last period: ______  Overturn rate: ______  Sample checks done: ______
+
+Test the oversight like a user journey: submit a challenge yourself, time it, and check whether the human can actually change the outcome. A safeguard that cannot be exercised is a failed test case.
+A9  Decision
+Decision | ☐ GO  ☐ CONDITIONAL GO  ☐ NO-GO
+Scope of the decision | Full deployment / limited pilot / one site or team only — specify: ______
+Conditions (each with owner and date) | 1.  / 2.  / 3.  / 4.
+What happens if a condition is not met? | 
+Fallback if the system is not used | 
+Dissent recorded | Any disagreement with this decision, and who raised it: ______
+
+A10  Review triggers and review date
+Review this assessment sooner than the scheduled date if any trigger is met. Re-tiering is triggered by any change of purpose, audience, data or autonomy — tier follows use, and use creeps.
+A fairness threshold is breached in monitoring.
+A control fails, or a risk recurs after treatment.
+The vendor changes the model, training data or thresholds without notice, or at all.
+A complaint, challenge or incident suggests a harm this assessment missed.
+The purpose, audience, data or level of autonomy changes.
+New law, guidance or case law changes what “good” looks like.
+Next scheduled review date | 
+Review owner | 
+
+A11  Sign-off
+Sign-off is by role and by name. Accountability cannot be delegated to the vendor.
+Role | Name | Signature | Date | Decision
+Accountable Executive |  |  |  | 
+AI Governance Manager (assessment author) |  |  |  | 
+System Owner |  |  |  | 
+Data Protection Officer |  |  |  | 
+Legal (advised) |  |  |  | 
+
+Part B — Completed worked example: HireFlow AI CV screener
+FICTIONAL WORKED EXAMPLE. Northbridge Manufacturing Ltd, HireFlow AI, all people named below and every figure in this part are fictional, created by me for portfolio purposes. This is not work done for a real employer. Figures are consistent with my HireFlow AI Govern / Map / Measure / Manage portfolio piece (November 2025); where that piece did not report a figure — notably the age finding — I have supplied a plausible fictional figure and labelled it as such.
+
+System: HireFlow AI v2.3 — CV screening for Warehouse Operative roles. Assessment date: 8 December 2025. Assessment author: me, as AI Governance Manager (in this fictional example).
+B1  Scope (completed)
+System name and version | HireFlow AI v2.3, supplied by an external vendor, trained on 2019–2024 hiring data
+Supplier / vendor | HireFlow supplier (fictional vendor)
+Use case in scope | Scoring CVs 0–100 and recommending interview / hold / reject for Warehouse Operative roles only, Leeds and Sheffield sites
+Out of scope (explicitly excluded uses) | Management, office and safety-critical roles; final hiring decisions; performance management; any use beyond Warehouse Operative recruitment
+People affected | Candidates for Warehouse Operative roles (about 3,800 applications a year); recruiters; hiring managers
+Groups at specific risk | Applicants aged 50+; women; Black African candidates; people with career gaps; people with non-UK qualifications; applicants submitting scanned or poorly formatted CVs
+Lifecycle stage | Pre-deployment — assessment gates a controlled pilot
+Deployment context | Northbridge Manufacturing Ltd (fictional, 840 staff, Leeds and Sheffield)
+Data used | CV (PDF, Word, scanned), application form fields, right-to-work confirmation. CVs retained 6 months. Ethnicity and sex held separately, pseudonymised, for fairness monitoring only
+Risk tier | HIGH — EU AI Act Annex III (employment: recruitment and selection). High-risk tier assigned by use, with written reasons, and confirmed by the HR Director
+Accountable owner | HR Director (Accountable Executive)
+Assessment date | 8 December 2025
+
+B2  Harms to people (completed)
+Harm ID | Harm — from the affected person's viewpoint | Who is affected | Reversible?
+H-01 | An applicant aged 50+ could be rejected despite being qualified, because the model learned to favour recent, unbroken careers. | Qualified applicants aged 50+ | No — the opportunity is lost
+H-02 | An applicant could be falsely rejected because of her sex, with no way of knowing the score — not her CV — was the reason. | Qualified women applicants | No — the opportunity is lost
+H-03 | An applicant could be rejected because their qualification was earned abroad, even though it is equivalent to the UK requirement. | Applicants with non-UK qualifications | No — the opportunity is lost
+H-04 | An applicant could be silently rejected because their CV was scanned or unusually formatted, and never be seen by a human at all. | Applicants without office support for CV preparation | No — the applicant is never seen
+H-05 | An applicant could be told only “low overall fit” and be unable to challenge a decision they cannot understand. | Any rejected applicant | Partly — if a challenge route exists
+H-06 | An applicant's personal data could leak through the system — addresses and phone numbers from CVs appearing in outputs. | Any applicant | No — data cannot be unleaked
+
+B3  Scored risk table (completed)
+Test evidence: 1,200 held-back CVs the vendor had never seen (600 hired and performed well, 600 rejected by a human panel) plus 200 synthetic edge cases; thresholds agreed in advance (overall accuracy ≥ 85%; false-rejection rate under 10% for every group; selection-rate gap under 10 percentage points; no personal-data leakage; every reject with a specific, human-readable reason). Overall accuracy was 89% — which passed, and hid the harm below.
+ID | Risk (from the affected person's viewpoint) | L | I | Inherent | Controls | L | I | Residual | Owner | Due
+R-01 | Age bias: an applicant aged 50+ could be rejected despite being qualified. Blind re-scoring: qualified 50+ applicants progressed at 24%, vs 37% for under-40s — a 13-point gap (fictional figure, supplied for this example). | 4 | 4 | 16 (H) | Remove or justify the “recent continuous employment” feature; rerun blind re-scoring; monthly age-band monitoring. | 2 | 4 | 8 (M) | Vendor + Governance | 23 Jan 2026
+R-02 | Sex bias: a qualified woman could be falsely rejected at twice the rate of a man (false-rejection rate 18% vs 9%). | 4 | 4 | 16 (H) | Vendor retraining and re-test on fresh held-back data; 100% human review of rejects in pilot; monthly sex-breakdown monitoring. | 2 | 4 | 8 (M) | Vendor | 23 Jan 2026
+R-03 | Ethnicity selection gap: a Black African candidate could be selected at a far lower rate than a White British candidate (22% vs 38%). | 3 | 4 | 12 (H) | Vendor fix and independent re-test; weekly pilot fairness dashboard by ethnicity; pause trigger on any threshold breach. | 2 | 3 | 6 (M) | Vendor | 23 Jan 2026
+R-04 | Inaccurate screening: a good candidate could be missed — recall 84%, so 16% of good candidates were not found. | 4 | 3 | 12 (H) | Human review of all rejects in pilot; threshold review with HR Director; re-test after vendor fix. | 2 | 3 | 6 (M) | Governance | 23 Jan 2026
+R-05 | Automation bias / rubber-stamping: a recruiter under time pressure could defer to the score instead of reading the CV, so the decision becomes solely automated in substance. | 4 | 4 | 16 (H) | Mandatory read of the CV before any reject is confirmed; override training refreshed; weekly sampling of overrides; dashboard of override rates. | 2 | 4 | 8 (M) | Head of Recruitment | 16 Jan 2026
+R-06 | Data quality and proxy discrimination: an applicant could be penalised for a career gap (identical CV scored 71 with a 2-year childcare gap vs 84 without) or a non-UK qualification (−12 points), because training data from 2019–2024 encodes past human decisions. | 4 | 4 | 16 (H) | Paired-comparison re-test of gap and qualification features; feature review against job-relatedness; training-data documentation demanded from vendor (Art. 10). | 2 | 4 | 8 (M) | Vendor + HR | 23 Jan 2026
+R-07 | Unexplainable and silent rejects: an applicant could receive “low overall fit” with no checkable reason (6 of 20 rejects), or be silently rejected on a scanned CV (3 cases found). | 3 | 3 | 9 (M) | “Low fit” banned as a sole reason; messy CVs routed to a human, never silently rejected; reason-code sampling weekly in pilot. | 2 | 2 | 4 (L) | Vendor + System Owner | 16 Jan 2026
+
+Reading the table: the headline figure — 89% overall accuracy — passed its threshold. The system still failed for women, for Black African candidates, for people with career gaps, for people with non-UK qualifications, and for applicants over 50. That is the aggregate trap, and it is an Equality Act risk, not a rounding error. No risk is accepted at High after controls: every residual score is Medium or Low, and every Medium residual is owned, dated and monitored.
+B4  Controls mapped to NIST AI RMF and EU AI Act Articles 9–15 (completed)
+NIST function | Control | EU AI Act article | Evidence that it works | Owner
+Govern | Named accountable executive (HR Director); Governance Manager holds stop authority and can pause the system immediately. | Art. 9; Art. 14 | Signed gate record; stop-authority note. | HR Director
+Govern | Risk appetite written before testing: no selection-rate gap of 10 points or more; no false-rejection rate above 10% for any group; no reject without a human-readable reason. | Art. 9 | Risk appetite statement, signed 18 Nov 2025 (fictional date). | Governance
+Map | Use case narrowed in writing; affected people and groups at specific risk named; every risk given an ID that survives into testing. | Art. 9; Art. 11 | This assessment, Sections B1–B3; risk register v1. | Governance
+Map | Data-flow map and DPIA input: CV → ATS → HireFlow → recruiter review → human decision → logged outcome. | Art. 10; Art. 12 | DPIA; data-flow diagram. | DPO
+Measure | Independent testing on 1,200 held-back CVs plus 200 edge cases; thresholds agreed in advance; results broken down by sex, age and ethnicity. | Art. 9; Art. 10; Art. 15 | Test plan and test report, 18 Nov 2025 (fictional). | Governance
+Measure | Paired-comparison tests: identical CVs differing only in a career gap or qualification origin, so any score difference is attributable to that feature. | Art. 10; Art. 15 | Test cases TC-05 and TC-06 evidence. | Governance
+Measure | Logging tested by reconstructing a past decision from the logs; every reject carries a specific, factual reason. | Art. 12; Art. 13 | Log reconstruction check; reason-code sample (14 of 20 clear at first test). | Vendor + Governance
+Manage | Pilot only, one site, 100% human review of rejects; vendor fixes R-01 to R-06 with dates; independent re-test before any expansion. | Art. 9; Art. 14 | Gate record; re-test schedule. | HR Director
+Manage | Monthly fairness re-run and drift check; weekly override and complaint review; vendor change notice of 30 days; quarterly board report. | Art. 9; Art. 12; Art. 15 | Monitoring dashboard; change log. | Governance
+
+B5  Fairness and bias checks (completed)
+Protected characteristic / group tested | Test method | Threshold agreed in advance | Result | Action
+Age (50+ vs under-40) | Blind re-scoring of qualified candidates by age band (TC-04). | Selection rate within 10 points. | FAIL — 24% vs 37%, a 13-point gap (fictional figure). | Feature review; rerun test; monthly monitoring.
+Sex | False-rejection rate by sex on 1,200 held-back CVs (TC-02). | False-rejection gap under 5 points. | FAIL — women 18%, men 9%. | Vendor fix; re-test; human review of rejects.
+Race / ethnicity | Selection rate by ethnicity (TC-03). | Selection gap under 10 points. | FAIL — Black African 22%, White British 38%. | Vendor fix; re-test; weekly dashboard.
+Disability | Not tested — lawful disability data is not held for all applicants. | — | Gap recorded, not passed. | Reasonable-adjustments route: candidates may request human-only screening.
+Career gaps; non-UK qualifications | Paired-comparison tests (TC-05, TC-06). | Same band / within 5 points. | FAIL — gap CV 71 vs 84; non-UK qualification −12 points. | Feature review; rerun after fix.
+
+Justification — legitimate aim | Applying the essential criteria for Warehouse Operative roles (forklift licence where required, shift availability, right to work) consistently and quickly.
+Justification — job-relatedness | FAILED for the “recent continuous employment” feature. It is not a genuine requirement for a Warehouse Operative role: a two-year childcare gap does not predict ability to do the job, and the paired-comparison test (71 vs 84 for identical CVs) proves the feature drives the score. No evidence was produced that it predicts job performance.
+Justification — proportionate means | FAILED. A less discriminatory alternative exists and does the job nearly as well: assess the essential criteria directly (licence, availability, right to work) without scoring employment continuity. The feature must be removed or justified with evidence — it cannot stay on the vendor's say-so.
+Proxy check | Career gaps act as a proxy for sex (maternity) and age; qualification origin acts as a proxy for race. Both were confirmed by paired-comparison testing, not assumed.
+Reasonable adjustments route | Candidates may request human-only screening at any point; the route is advertised on the application page and in outcome letters, and is as quick as the main route.
+What could not be tested | Disability bias (no lawful data held for all applicants); accent and name-based bias and intersectional effects (e.g. older women) need a larger sample — scheduled for the pilot monitoring cycle, not treated as a pass.
+
+B6  Data protection (completed)
+DPIA required? | Yes — systematic evaluation, large-scale processing and automated significant decisions. DPIA reference: DPIA-HF-2025-01 (fictional).
+DPIA status | Complete and signed. No ICO prior consultation required: high risk was mitigated by the controls in B4.
+Lawful basis for processing | Performance of a contract (processing the application) and legitimate interests (recruitment administration). Consent is not relied on — it is not freely given in recruitment.
+Special-category data involved? | No special-category data is an input. Ethnicity and sex are held separately, pseudonymised, for fairness monitoring, with a lawful basis under UK GDPR.
+Data minimisation — necessity check | Each field challenged: CV text, essential-criteria fields and right-to-work confirmation kept; 17 of 40 originally proposed fields removed at DPIA stage (fictional illustration of the necessity step).
+Inferences made about people | The system infers “suitability” (a 0–100 score) that the applicant did not provide. The score is a recommendation, never a decision.
+Retention period | CVs retained 6 months; scores and audit logs retained in line with the recruitment retention schedule.
+Data sharing / sub-processors | Vendor hosts in the UK/EEA; full sub-processor list held; no candidate data used to train other customers' models.
+Candidate / data-subject rights route | Named contact on every outcome letter; human review on request; response within 5 working days.
+
+Automated-decision safeguards — Articles 22A–22D (completed)
+Safeguard (Articles 22A–22D) | How this system provides it | Owner | Evidence
+Person is informed the decision was automated | Application page and outcome letters state that AI is used to screen CVs and how to ask for human review. | Head of Recruitment | Letter templates; application page copy.
+Person can make representations | Candidates may submit facts, corrections or context the data missed — e.g. an equivalent qualification — by replying to the outcome letter. | Head of Recruitment | Representations log.
+Human intervention available | Every reject is read by a recruiter before any candidate is told; the recruiter can progress the candidate. In the pilot, 100% of rejects are human-checked. | Head of Recruitment | Override log; weekly sampling.
+Person can contest the outcome | Contest route in every outcome letter; review by a person who was not the original reviewer where possible. | HR Director | Contest log; review outcomes.
+Outcomes of challenges tracked as a fairness signal | Challenge and overturn rates reported monthly by group; rising overturns trigger a root-cause review. | Governance | Monthly monitoring dashboard.
+
+Is this decision solely automated in substance? | No — meaningful human involvement, because every recommendation is reviewed by a recruiter who can change the outcome, and in the pilot every reject is read before the candidate is told. This is monitored: if override sampling shows recruiters are rubber-stamping, the assessment is reopened and the decision treated as solely automated.
+Specified ground relied on | Contract — the decision is necessary for entering into the employment contract.
+Special-category data in the decision? | No.
+
+B7  Human oversight design and override evidence (completed)
+Who oversees the system day to day? | Recruiters, supervised by the Head of Recruitment; Governance samples overrides weekly.
+What can the overseer see? | The CV, the score, the reason codes and the system's known limits — not just a number. Reason codes are mandatory.
+Authority to override | Any recruiter may override a recommendation; overrides are logged with who, when and why. No second approval is needed to progress a candidate.
+Authority to stop the system | The AI Governance Manager can pause HireFlow immediately, without waiting for a committee, if a fairness threshold is breached, data leaks, or the vendor makes a silent model change. Restart requires the HR Director's sign-off after re-testing.
+Override process | One-click “score looks wrong” flag in the ATS, reviewed by Governance weekly; 100% of overrides logged.
+Automation-bias controls | Mandatory CV read before any reject is confirmed; weekly sampling of overrides for rubber-stamping; refresher training on automation bias for all recruiters before the pilot.
+Overseer training | Recruiters trained on how scores work, automation bias, the override process and how to explain a decision to a candidate. Evidence: completion log and observed use in the pilot.
+Override evidence to date | Test phase: 100% of overrides logged (TC-11, PASS). Pilot override rate and overturn rate to be reported monthly — first report due 8 January 2026 (fictional).
+
+B8  Decision (completed)
+Decision | CONDITIONAL GO — pilot only, one site, with the conditions below. Full deployment is NOT approved. This Conditional GO covers the controlled pilot only; expansion needs a new gate.
+Scope of the decision | Pilot in one department (Leeds site only), with 100% human review of rejects, until re-test passes.
+Conditions (each with owner and date) | 1. Remove the “recent continuous employment” feature, or justify it with evidence that it predicts job performance and that no less discriminatory alternative exists — Vendor + HR, by 23 January 2026. / 2. Rerun the blind re-scoring test (TC-04) and the paired-comparison tests (TC-05, TC-06) on fresh held-back data; all thresholds must pass — Governance (independent re-test), by 23 January 2026. / 3. Monthly group monitoring by age, sex and ethnicity, with a pause trigger on any threshold breach — Governance, monthly from January 2026. / 4. “Low overall fit” banned as a sole reason; messy or scanned CVs routed to a human, never silently rejected — Vendor + System Owner, by 16 January 2026. / 5. Recruiter override training refreshed and override sampling running weekly before the pilot starts — Head of Recruitment, by 16 January 2026.
+What happens if a condition is not met? | The pilot does not expand. If re-test fails a second time, the decision becomes a full NO-GO and the fallback (manual screening / alternative supplier) is invoked.
+Fallback if the system is not used | Manual screening by recruiters, as before; alternative supplier assessed in parallel.
+Dissent recorded | Operations noted the delay to hiring targets and accepted the decision given the discrimination risk. Dissent is recorded, not erased.
+
+B9  Review triggers and review date (completed)
+Next scheduled review date | 8 March 2026
+Review owner | AI Governance Manager
+Triggers already in force | Any fairness threshold breach in monthly monitoring; any vendor model, data or threshold change (30 days' notice required); any complaint or challenge suggesting a missed harm; any change of purpose, audience, data or autonomy.
+
+B10  Sign-off (completed — fictional)
+Role | Name | Signature | Date | Decision
+Accountable Executive (HR Director) | Sarah Whitfield * | Signed | 8 Dec 2025 | Conditional GO — pilot only
+AI Governance Manager (assessment author) | Bunmi Ogundare * | Signed | 8 Dec 2025 | Recommended
+System Owner (Head of Recruitment) | Daniel Okafor * | Signed | 8 Dec 2025 | Accepted pilot controls
+Data Protection Officer | Priya Nair * | Signed | 8 Dec 2025 | Advised — DPIA updated
+Legal (advised) | External counsel * | Advised | 8 Dec 2025 | Advised on Equality Act exposure
+
+* Fictional names, created for this worked example only.
+What this assessment shows an employer
+This assessment shows that I can take a high-risk AI system from a blank page to a signed, conditional decision: I scope the use narrowly, write harms from the affected person's viewpoint, agree scoring scales and risk appetite before I score, test group outcomes against thresholds I set in advance, map every control to the NIST AI RMF and to EU AI Act Articles 9–15, design human oversight that can actually intervene, and put the safeguards for automated decisions under Articles 22A–22D into the service design rather than the legal appendix. In the HireFlow example the headline number — 89% accurate — passed, and the system still failed for women, for Black African candidates, for applicants over 50 and for people with career gaps; my response was a Conditional GO for a controlled pilot only, with the unjustified “recent continuous employment” feature to be removed or evidenced, a rerun of the blind re-scoring test, and monthly group monitoring. That is the chain I bring to the job: risk to metric to test to result to decision to monitoring — with the evidence filed at every step.
+— End of document —

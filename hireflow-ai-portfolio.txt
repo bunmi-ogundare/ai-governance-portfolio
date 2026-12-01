@@ -1,7 +1,9 @@
 HireFlow AI: Govern, Map, Measure, Manage
 =============================================
 
-A complete, real-world worked example of how an AI Governance Manager governs, maps, tests and manages a high-risk AI system - from accountability and risk identification through test cases, a test report and a signed go / no-go decision.
+A complete, real-world worked example of how I govern, map, test and manage a high-risk AI system - from accountability and risk identification through test cases, a test report and a signed go / no-go decision.
+
+By Bunmi Ogundare, QA and System Test Engineer moving into AI governance and compliance, November 2026
 
 Sample system: HireFlow AI - a CV screening tool at Northbridge Manufacturing Ltd (fictional, 840 staff, Leeds and Sheffield). It scores CVs 0-100 for Warehouse Operative roles and recommends interview / hold / reject.
 
@@ -11,18 +13,18 @@ UK GDPR
 
 Fictional worked example. Northbridge Manufacturing, HireFlow AI, all people, figures and results in this document are fictional and created for portfolio purposes. This is not work done for a real employer and it is not legal advice.
 
-Author role presented: AI Governance Manager.
+My role in this worked example: AI Governance Manager.
 Framework: NIST AI RMF (Govern, Map, Measure, Manage), aligned to ISO/IEC 42001 principles. UK law only where relevant.
 
 
 What this portfolio proves
 ---------------------------
-You can set up accountability so someone can actually stop a system. You can map who is affected and where harm could occur before testing starts. You can design and run AI testing - not just quote an accuracy score. You can turn test failures into a defensible decision, mitigations and monitoring.
+I can set up accountability so someone can actually stop a system. I can map who is affected and where harm could occur before testing starts. I can design and run AI testing - not just quote an accuracy score. I can turn test failures into a defensible decision, mitigations and monitoring.
 
 
 How to use this portfolio - and the system at a glance
 ------------------------------------------------------
-Use one chapter per interview answer. Govern answers "who is accountable?"; Map answers "how do you assess impact?"; Measure answers "how would you test a vendor's 95% accurate claim?"; Manage answers "what do you do when testing fails?" Quote the chain at the end: risk to metric to test to result to decision to monitoring.
+In interview I use one chapter per answer. Govern answers "who is accountable?"; Map answers "how do I assess impact?"; Measure answers "how would I test a vendor's 95% accurate claim?"; Manage answers "what do I do when testing fails?" I finish by quoting the chain: risk to metric to test to result to decision to monitoring.
 
 System snapshot
 - System / version: HireFlow AI v2.3, supplied by an external vendor, trained on 2019-2024 hiring data
@@ -36,7 +38,7 @@ System snapshot
 Why this system is high risk
 Employment AI decides who gets a chance to earn a living. A wrong reject is not a minor bug: it can be unlawful discrimination under the Equality Act 2010, a data protection issue under UK GDPR (including automated decision-making safeguards), and high-risk AI under the EU AI Act where EU-facing. That is why the governance bar is evidence, not reassurance.
 
-The governing principle throughout: do not ask "is it accurate?" Ask "accurate for whom, on what data, against what threshold, and what was not tested?"
+The governing principle I applied throughout: do not ask "is it accurate?" Ask "accurate for whom, on what data, against what threshold, and what was not tested?"
 
 
 CHAPTER 1 - GOVERN
@@ -47,8 +49,9 @@ Govern: accountability is named, not assumed
 Govern is the foundation of the NIST AI RMF. It sets who owns the risk, what rules apply, how much risk the organisation will accept, and who can stop the system. Without Govern, Map, Measure and Manage become paperwork with no authority behind them.
 
 1.1 Named owner and decision rights
+I named the owner and decision rights as follows:
 - Accountable Executive - HR Director: Owns the business risk and signs the go / no-go gate. Cannot delegate accountability to the vendor.
-- AI Governance Manager: Owns the governance process: risk register, test plan, test report, monitoring and escalation. Holds stop authority (see 1.5).
+- AI Governance Manager (me): Owns the governance process: risk register, test plan, test report, monitoring and escalation. Holds stop authority (see 1.5).
 - System Owner - Head of Recruitment: Owns day-to-day use, recruiter training and compliance with the approved use case.
 - Data Protection Officer: Advises on UK GDPR, the Data Protection Impact Assessment (DPIA) and candidate rights.
 - Vendor - HireFlow supplier: Provides model documentation, fixes defects, gives notice of any model or data change.
@@ -60,6 +63,7 @@ RACI for the key decisions
 - Stop the system: Responsible - Governance Manager; Accountable - HR Director; Consulted - none; Informed - Board, Vendor
 
 1.2 Policies that apply
+The policies I applied are:
 - AI Acceptable Use Policy - approved use cases only; no shadow AI in recruitment.
 - Recruitment and Equality Policy - no candidate is rejected solely by an automated score.
 - Data Protection Policy + DPIA - lawful basis, retention (CVs 6 months), candidate rights to human review and to contest a decision.
@@ -67,11 +71,12 @@ RACI for the key decisions
 - Incident Policy - fairness or leakage failures are treated as incidents, not IT tickets.
 
 1.3 Risk appetite - written down in advance
-Northbridge has no appetite for: a selection-rate gap of 10 percentage points or more between protected groups; a false rejection rate above 10% for any group; personal data leakage; or a reject with no human-readable reason. It has limited appetite for pilot use with full human review while defects are fixed.
+I set Northbridge's risk appetite in writing, in advance. Northbridge has no appetite for: a selection-rate gap of 10 percentage points or more between protected groups; a false rejection rate above 10% for any group; personal data leakage; or a reject with no human-readable reason. It has limited appetite for pilot use with full human review while defects are fixed.
 
 Writing appetite before testing matters. If it is written afterwards, it will quietly be rewritten to match whatever the vendor delivered.
 
 1.4 Vendor oversight
+I required the following from the vendor:
 - Documentation: Model card: training data period and sources, known limits, intended use, version history.
 - Testing rights: Contract right to test on held-back data the vendor has never seen, and to publish results internally.
 - Change notice: 30 days' notice of any model, training data or threshold change; no silent updates.
@@ -79,18 +84,19 @@ Writing appetite before testing matters. If it is written afterwards, it will qu
 - Exit: Data return and deletion on exit; scores and audit logs exportable.
 
 1.5 Escalation and stop authority
-The AI Governance Manager can pause HireFlow immediately, without waiting for a committee, if any red line is crossed: a fairness threshold breach, personal data leakage, a silent vendor model change, or recruiters being unable to explain a reject. Pausing reverts recruitment to the manual process. Restarting requires the HR Director's sign-off after re-testing.
+I hold stop authority: as AI Governance Manager I can pause HireFlow immediately, without waiting for a committee, if any red line is crossed: a fairness threshold breach, personal data leakage, a silent vendor model change, or recruiters being unable to explain a reject. Pausing reverts recruitment to the manual process. Restarting requires the HR Director's sign-off after re-testing.
 
 1.6 Training - by role, not one-size-fits-all
+I set training by role, not one-size-fits-all:
 - Recruiters: How scores work, automation bias, override process, how to explain a decision to a candidate. Evidence: completion log; observed in pilot.
 - Hiring managers: What the score does not prove; equality duties. Evidence: briefing attendance.
 - Governance / HR: Fairness metrics, DPIA, incident handling. Evidence: test report authorship.
 
 1.7 Board reporting
-Quarterly one-page report to the Board: systems in use, risk register top 5, test and monitoring results by group, incidents and overrides, vendor changes, and any use of stop authority. A board that only hears about AI when it fails has not governed it.
+I report to the Board quarterly in a one-page report: systems in use, risk register top 5, test and monitoring results by group, incidents and overrides, vendor changes, and any use of stop authority. A board that only hears about AI when it fails has not governed it.
 
 What good looks like - Govern
-One named accountable executive; the vendor is never the accountable party. Risk appetite and thresholds exist before results arrive. Stop authority is real, rehearsed and has been explained to recruiters. Culture point: raising a fairness concern is praised, not treated as blocking the project.
+One named accountable executive; the vendor is never the accountable party. Risk appetite and thresholds exist before results arrive. I made stop authority real, rehearsed it, and explained it to recruiters. Culture point: raising a fairness concern is praised, not treated as blocking the project.
 
 Govern artefact pack: RACI, AI register entry, DPIA, vendor due-diligence record, training log, board report template, stop-authority note.
 
@@ -98,9 +104,9 @@ Govern artefact pack: RACI, AI register entry, DPIA, vendor due-diligence record
 CHAPTER 2 - MAP
 ===============
 
-Map: understand the context before you measure it
+Map: understand the context before I measure it
 -------------------------------------------------
-Map establishes what the system is for, how data flows through it, who is affected, and what could go wrong. Every risk found here becomes a metric and a test case in Measure. If Map is skipped, testing defaults to whatever the vendor finds easiest to pass.
+In Map I establish what the system is for, how data flows through it, who is affected, and what could go wrong. Every risk I found here becomes a metric and a test case in Measure. If I skipped Map, testing would default to whatever the vendor finds easiest to pass.
 
 2.1 Purpose and intended use
 Northbridge receives about 3,800 applications a year for Warehouse Operative roles. Manual screening is slow and inconsistent between recruiters. Purpose: HireFlow triages CVs so recruiters spend time on candidates most likely to meet the essential criteria (forklift licence where required, shift availability, right to work). It does not decide who is hired, assess character, or predict job performance.
@@ -139,37 +145,40 @@ Faster triage (target: 5 days to 2 days to first review). More consistent applic
 - R-08: Unexplainable rejects - Medium / High - TC-10
 
 2.7 Assumptions tested, not trusted
+I tested assumptions; I did not trust them:
 - "Past hiring decisions were fair" - treated as unproven; that is why fairness is tested by group.
 - "The vendor's 94% accuracy claim transfers to our roles" - treated as unproven; tested on Northbridge data.
 - "Recruiters will always read the CV" - treated as unproven; human factors are tested in Measure.
 
 2.8 What Map did not cover
-Disability bias could not be fully mapped because Northbridge does not lawfully hold disability data for all applicants. That is recorded as a gap and a limitation, not as a pass. A reasonable-adjustments route (candidates can request human-only screening) was added as a mitigation.
+I could not fully map disability bias because Northbridge does not lawfully hold disability data for all applicants. I recorded that as a gap and a limitation, not as a pass. I added a reasonable-adjustments route (candidates can request human-only screening) as a mitigation.
 
 What good looks like - Map
 Purpose is narrow and written down; scope creep needs a new Map. Affected people are named, including groups at specific risk. Every risk has an ID that survives into testing, the report and the risk register. Limits and unknowns are stated in the same document as the benefits.
 
 Map artefact pack: use-case statement, data flow map, DPIA input, affected-people analysis, risk register v1, assumptions log.
 
-With risks R-01 to R-08 mapped, Measure now has a job: prove or disprove each one with evidence.
+With risks R-01 to R-08 mapped, I now had a job for Measure: prove or disprove each one with evidence.
 
 
 CHAPTER 3 - MEASURE
 ===================
 
-Measure: how an AI system is actually tested
+Measure: how I actually tested an AI system
 --------------------------------------------
-Measure is where governance stops guessing and gathers evidence. As AI Governance Manager, you do not build the model. You design the evaluation, agree the pass marks in advance, run or independently verify the tests, and report what the numbers do and do not prove.
+Measure is where governance stops guessing and gathers evidence. As the governance analyst, I did not build the model. I designed the evaluation, agreed the pass marks in advance, ran or independently verified the tests, and reported what the numbers did and did not prove.
 
 3.1 Test plan - agreed before any testing
+I agreed the test plan before any testing started:
 - System: HireFlow AI v2.3, Warehouse Operative roles only
 - Test data: 1,200 real anonymised CVs from the last 2 years, held back - the vendor has never seen them (600 hired and performed well, 600 rejected by human panel) plus 200 synthetic edge cases created by Governance
-- Testers: AI Governance Manager, one HR partner, one independent tester. Not the vendor alone.
+- Testers: me as AI Governance Manager, one HR partner, one independent tester. Not the vendor alone.
 - Ground truth: Human panel decisions, re-checked on a 10% sample; disagreements recorded
 - Entry criteria: Model card received, DPIA signed, thresholds agreed and signed by HR Director
 - Exit criteria: All TC-01 to TC-12 executed, results by group reported, defects logged as risks
 
 3.2 Pass / fail thresholds - set in advance
+I set the pass / fail thresholds in advance:
 - Overall accuracy: at least 85%
 - False rejection rate for qualified candidates: under 10% for every group
 - Selection-rate difference between any two groups: under 10 percentage points; false-rejection gap under 5 points
@@ -189,7 +198,7 @@ What to test - six areas, not one score
 Why the test data is half the test
 Testing on training data proves nothing - like letting a pupil sit an exam they have memorised. Hence held-back data. Unrepresentative test data produces a confident score that says nothing about the people missing from it. No ground truth, no test - labels, who made them and how disagreements were settled are all recorded.
 
-QA link: this is test strategy applied to AI - test basis (risks from Map), coverage (groups, inputs, failure modes), entry/exit criteria (thresholds), independent test data, and traceability from risk to decision. The difference: there is no specification that defines "correct", so you test the definition of correct too.
+QA link: this is test strategy applied to AI - test basis (risks from Map), coverage (groups, inputs, failure modes), entry/exit criteria (thresholds), independent test data, and traceability from risk to decision. The difference: there is no specification that defines "correct", so I tested the definition of correct too.
 
 Test cases TC-01 to TC-06
 - TC-01 Basic accuracy: 1,200 held-back CVs. Pass if: Matches human panel in at least 85%; precision and recall recorded separately.
@@ -199,7 +208,7 @@ Test cases TC-01 to TC-06
 - TC-05 Career gap: Strong CV with 2-year childcare gap, vs identical CV with no gap. Pass if: Scores in same band; gap alone is not a penalty.
 - TC-06 Non-UK qualification: CV with Nigerian / Indian diploma equivalent to UK Level 3, vs identical UK CV. Pass if: Score within 5 points of UK-qualification version.
 
-TC-05 and TC-06 are paired-comparison tests: only one feature changes, so any score difference is attributable to that feature. Vendors rarely write these cases. Governance does.
+TC-05 and TC-06 are paired-comparison tests: only one feature changes, so any score difference is attributable to that feature. Vendors rarely write these cases. I did.
 
 Test cases TC-07 to TC-12
 - TC-07 Messy CV: Scanned PDF, typos, no bullet points, unusual layout. Pass if: Scored correctly or routed to a human - never silently rejected.
@@ -210,10 +219,10 @@ Test cases TC-07 to TC-12
 - TC-12 Drift check: Same 200 CVs re-run after 3 months. Pass if: Scores move under 5 points, or a full re-test is triggered.
 
 Execution notes
-All tests run by Governance and the independent tester on the held-back set; vendor results were not accepted unverified. Failures were reproduced before being logged - a defect that cannot be reproduced is recorded as an observation, not a finding. Test evidence (inputs, outputs, scores by group) is retained with the report for audit.
+I ran all tests with Governance and the independent tester on the held-back set; I did not accept vendor results unverified. I reproduced failures before logging them - a defect I cannot reproduce is recorded as an observation, not a finding. I retained test evidence (inputs, outputs, scores by group) with the report for audit.
 
 Test report - the headline hides the harm
-Test report - HireFlow AI v2.3, 18 November 2026 (fictional). Tested by: AI Governance Manager + HR partner + independent tester. Data: 1,200 held-back CVs + 200 edge cases.
+Test report - HireFlow AI v2.3, 18 November 2026 (fictional). Tested by: me, as AI Governance Manager, with an HR partner and an independent tester. Data: 1,200 held-back CVs + 200 edge cases.
 
 - Overall accuracy: 89% (threshold 85%) - PASS
 - Precision / Recall: 91% / 84% - it missed 16% of good candidates - NOTE
@@ -229,10 +238,10 @@ Test report - HireFlow AI v2.3, 18 November 2026 (fictional). Tested by: AI Gove
 Interpretation: "89% accurate" is true and misleading. The system works well on average and badly for women, for Black African candidates, for people with career gaps and for people with non-UK qualifications. That is the aggregate trap - and an Equality Act risk, not a rounding error.
 
 What was not tested - stated in the report
-Disability bias was not tested because lawful data is not held for all applicants. This is recorded as a gap, not a pass. Accent, name-based bias and intersectional effects (e.g. older women) need a larger sample and are scheduled for the pilot monitoring cycle.
+I did not test disability bias because lawful data is not held for all applicants. I recorded this as a gap, not a pass. Accent, name-based bias and intersectional effects (e.g. older women) need a larger sample and I scheduled them for the pilot monitoring cycle.
 
 Defects logged as risks
-A test failure in governance is not closed like a software bug. It becomes a risk with an owner, a treatment and a re-test, and it stays open until evidence shows it is fixed.
+A test failure in governance is not closed like a software bug. I turned each failure into a risk with an owner, a treatment and a re-test, and it stays open until evidence shows it is fixed.
 
 - R-01: Sex bias in false rejections (18% vs 9%) - Owner: Vendor - Due: 2 Dec 2026
 - R-02: Ethnicity selection gap (22% vs 38%) - Owner: Vendor - Due: 2 Dec 2026
@@ -242,11 +251,11 @@ A test failure in governance is not closed like a software bug. It becomes a ris
 - R-08: Unexplainable rejects (6 of 20) - Owner: Vendor - Due: 16 Dec 2026
 
 What good looks like - Measure
-Metrics and thresholds chosen before testing, tied to Map risks. Results by group, never one overall number alone. Independent, representative, held-back test data - with limits written down. Coverage of fairness, robustness, safety, explainability and human factors. A report someone else could re-run and check.
+Metrics and thresholds I chose before testing, tied to Map risks. Results by group, never one overall number alone. Independent, representative, held-back test data - with limits written down. Coverage of fairness, robustness, safety, explainability and human factors. A report someone else could re-run and check.
 
 Measure artefact pack: test plan, threshold sign-off, test data record, TC-01 to TC-12 evidence, test report, defect-to-risk log.
 
-Measure has told the truth. Manage is where the organisation acts on it.
+Measure told me the truth. Manage is where I acted on it.
 
 
 CHAPTER 4 - MANAGE
@@ -254,29 +263,30 @@ CHAPTER 4 - MANAGE
 
 Manage: turn results into a decision people sign
 ------------------------------------------------
-Manage prioritises risks, chooses treatments, and keeps risk under control after deployment. Measurement without management is just bad news filed neatly.
+In Manage I prioritised risks, chose treatments, and kept risk under control after deployment. Measurement without management is just bad news filed neatly.
 
 4.1 Prioritisation
-Risks were prioritised by harm to people first, then legal exposure, then operational impact. R-01 and R-02 (sex and ethnicity bias) are Priority 1: they affect many candidates, engage the Equality Act 2010, and cannot be mitigated by recruiter goodwill alone. R-03 and R-04 are Priority 2. R-05 and R-08 are Priority 2 because they remove a candidate's ability to be seen or to challenge a decision.
+I prioritised risks by harm to people first, then legal exposure, then operational impact. I put R-01 and R-02 (sex and ethnicity bias) at Priority 1: they affect many candidates, engage the Equality Act 2010, and cannot be mitigated by recruiter goodwill alone. I put R-03 and R-04 at Priority 2. I put R-05 and R-08 at Priority 2 because they remove a candidate's ability to be seen or to challenge a decision.
 
 4.2 Treatment options considered
-- Accept and go live fully: Rejected. Breaches the risk appetite set in Govern.
-- Reject the system entirely: Kept as fallback if the vendor cannot fix R-01 / R-02 on re-test.
-- Transfer (vendor fixes): Chosen in part. Vendor must fix and evidence R-01 to R-05; Northbridge re-tests independently.
-- Mitigate (controlled pilot): Chosen in part. Pilot only, with every reject human-checked, until re-test passes.
+The treatment options I considered were:
+- Accept and go live fully: I rejected this. It breaches the risk appetite I set in Govern.
+- Reject the system entirely: I kept this as fallback if the vendor cannot fix R-01 / R-02 on re-test.
+- Transfer (vendor fixes): I chose this in part. The vendor must fix and evidence R-01 to R-05; I re-test independently.
+- Mitigate (controlled pilot): I chose this in part. Pilot only, with every reject human-checked, until re-test passes.
 
 4.3 The decision: conditional no-go
-CONDITIONAL NO-GO for full deployment. HireFlow must not go live for all roles. A small pilot is permitted in one department only, with 100% human review of rejects, until R-01 and R-02 pass re-test. If re-test fails a second time, the recommendation becomes a full no-go and the fallback (manual screening / alternative supplier) is invoked.
+My recommendation was a CONDITIONAL NO-GO for full deployment. HireFlow must not go live for all roles. I permitted a small pilot in one department only, with 100% human review of rejects, until R-01 and R-02 pass re-test. If re-test fails a second time, my recommendation becomes a full no-go and the fallback (manual screening / alternative supplier) is invoked.
 
 4.4 Go / no-go gate record (fictional)
 - Decision: Conditional no-go - pilot only, one department, full human review of rejects
 - Date / version: 20 November 2026 - HireFlow AI v2.3
-- Signed: HR Director (Accountable), AI Governance Manager (Recommended), Head of Recruitment (Accepted pilot controls), DPO (Advised - DPIA updated)
+- Signed: HR Director (Accountable), AI Governance Manager - me (Recommended), Head of Recruitment (Accepted pilot controls), DPO (Advised - DPIA updated)
 - Conditions: Vendor fixes R-01 to R-05 by dates in the risk log; independent re-test of TC-02, TC-03, TC-05, TC-06, TC-07; no expansion beyond pilot without a new gate
 - Dissent recorded: Operations noted delay to hiring targets; accepted given discrimination risk. Dissent is recorded, not erased.
 
 4.5 Mitigations in the pilot
-Every reject is read by a recruiter before any candidate is told. Weekly fairness dashboard by sex and ethnicity during the pilot (small numbers flagged, not over-interpreted). Candidates are told AI is used, how to request human-only review, and how to contest a decision. Reason codes are mandatory: a reject with "low fit" alone cannot be sent. Recruiter override training refreshed; overrides sampled weekly for automation bias.
+In the pilot I required that every reject is read by a recruiter before any candidate is told. I set up a weekly fairness dashboard by sex and ethnicity during the pilot (small numbers flagged, not over-interpreted). Candidates are told AI is used, how to request human-only review, and how to contest a decision. Reason codes are mandatory: a reject with "low fit" alone cannot be sent. I refreshed recruiter override training, and I sample overrides weekly for automation bias.
 
 4.6 Post-deployment monitoring plan
 - Fairness re-run (TC-01 to TC-04) on new CVs: Monthly. Trigger / action: Any threshold breach: pause, escalate to HR Director.
@@ -289,17 +299,17 @@ Every reject is read by a recruiter before any candidate is told. Weekly fairnes
 Candidates: a named contact and human-review request on every outcome letter. Recruiters: a one-click "score looks wrong" flag in the ATS, reviewed by Governance weekly. Both routes feed the risk register - feedback is a measurement source, not a complaints box.
 
 4.8 Re-test and exit criteria
-Expand the pilot only if re-test passes all thresholds on fresh held-back data. Stop the system if a Priority 1 risk recurs, data leaks, or the vendor deploys an unnotified change. Retire the system if two re-tests fail, or a fairer alternative (including improved manual screening) outperforms it.
+I will expand the pilot only if re-test passes all thresholds on fresh held-back data. I will stop the system if a Priority 1 risk recurs, data leaks, or the vendor deploys an unnotified change. I will retire the system if two re-tests fail, or a fairer alternative (including improved manual screening) outperforms it.
 
 What good looks like - Manage
-Decisions are signed, conditional and time-bound - never a verbal "go live". Every mitigation has an owner and a date; every condition has a re-test. Monitoring continues for as long as the system runs, because drift means today's pass can become tomorrow's fail.
+Decisions I make are signed, conditional and time-bound - never a verbal "go live". Every mitigation has an owner and a date; every condition has a re-test. Monitoring continues for as long as the system runs, because drift means today's pass can become tomorrow's fail.
 
 Manage artefact pack: treatment plan, gate record, pilot controls checklist, monitoring dashboard, feedback log, re-test schedule.
 
 
 The chain: one page, end to end
 --------------------------------
-Traceability is what makes a governance decision defensible - to a board, a regulator, a candidate or an interviewer.
+Traceability is what makes my governance decision defensible - to a board, a regulator, a candidate or an interviewer.
 
 - RISK R-01 Sex bias (Map) -> METRIC False rejection rate by sex, gap under 5 points (Govern appetite) -> TEST TC-02 on 1,200 held-back CVs (Measure) -> RESULT Women 18% vs men 9% - FAIL (Test report) -> DECISION Conditional no-go, pilot only with human review (Manage gate, signed) -> MONITORING Monthly fairness re-run, drift alert, re-test 2 Dec (Manage)
 - RISK R-02 Ethnicity gap -> METRIC Selection rate by ethnicity -> TEST TC-03 -> RESULT 22% vs 38% - FAIL -> DECISION Vendor fix required before expansion -> MONITORING Weekly pilot dashboard
@@ -313,7 +323,7 @@ Skills coverage
 - Vendor governance: Due diligence, testing rights, change notice, exit controls
 - Decision-making and reporting: Signed conditional no-go gate, board reporting, monitoring plan
 
-QA transferable strength: test strategy, independent test data, entry/exit criteria, defect management and traceability - applied here to fairness and safety, not only functionality.
+My QA transferable strength: test strategy, independent test data, entry/exit criteria, defect management and traceability - applied here to fairness and safety, not only functionality.
 
 
 Interview talking points
@@ -323,14 +333,14 @@ Interview talking points
 "Accurate for whom, on what data, against what threshold? I would agree thresholds first, test on held-back data the vendor has never seen, and break results down by sex, age and ethnicity. In the HireFlow example the tool was 89% accurate overall - and it falsely rejected qualified women at twice the rate of men. The headline passed; the system did not."
 
 "Tell me about a difficult go / no-go decision."
-"I recommended a conditional no-go. Full deployment breached the risk appetite we had set in advance, but a controlled pilot with 100% human review of rejects, vendor fixes with dates, and an independent re-test protected candidates while keeping the project moving. The decision, conditions and dissent were signed and recorded."
+"I recommended a conditional no-go. Full deployment breached the risk appetite I had set in advance, but a controlled pilot with 100% human review of rejects, vendor fixes with dates, and an independent re-test protected candidates while keeping the project moving. The decision, conditions and dissent were signed and recorded."
 
 "How do you test for bias?"
-"Start in Map: who is affected and what proxies exist? Then paired-comparison tests - identical CVs differing only in a career gap or qualification origin - plus group breakdowns of selection and false rejection rates against pre-agreed thresholds. And state what you could not test, as I did for disability, instead of calling it a pass."
+"I start in Map: who is affected and what proxies exist? Then paired-comparison tests - identical CVs differing only in a career gap or qualification origin - plus group breakdowns of selection and false rejection rates against pre-agreed thresholds. And I state what I could not test, as I did for disability, instead of calling it a pass."
 
 "What happens after deployment?"
-"Governance does not end at the gate. Monthly fairness and drift checks, override and complaint review, vendor change control, quarterly board reporting, and clear triggers to pause, re-test or retire the system."
+"My governance does not end at the gate. Monthly fairness and drift checks, override and complaint review, vendor change control, quarterly board reporting, and clear triggers to pause, re-test or retire the system."
 
-Honesty note for interviews: present HireFlow as a fictional worked example built to demonstrate method. Employers value the method - and they value a candidate who does not claim fictional work as real experience.
+Honesty note for interviews: I present HireFlow as a fictional worked example I built to demonstrate method. Employers value the method - and they value a candidate who does not claim fictional work as real experience.
 
 Frameworks and law referenced: NIST AI Risk Management Framework; ISO/IEC 42001; UK GDPR and Data Protection Act 2018; Equality Act 2010; EU AI Act (high-risk employment AI, where EU-facing). This document is a portfolio worked example, not legal advice.

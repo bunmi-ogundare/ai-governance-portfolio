@@ -9,20 +9,20 @@ Fictional worked example. Northgate Retail Ltd, ShopAssist AI, all organisations
 
 Frameworks: NIST AI Risk Management Framework (Govern, Map, Measure, Manage), NIST Generative AI Profile (NIST AI 600-1), EU AI Act, UK GDPR.
 
-Written in plain English, in a QA and system-test style: every risk has an example, a tier, controls, and a test.
+I wrote this in plain English, in a QA and system-test style: every risk has an example, a tier, controls, and a test.
 
 
 How to use this document - and what to say about it
 ----------------------------------------------------
 
-If you are reading this in an interview, this is the one-page summary. The detail follows.
+If an interviewer is reading this, this is the one-page summary. The detail follows.
 
-What this shows an employer
+What this shows an employer about me
 - Risk tiering is by use, not just by model. Answering "where is my parcel?" is not the same risk as drafting a refund refusal. I tier each use, then tier each of the 12 risk areas inside it.
 - Every tier has a reason and a test. A tier is not an opinion. It comes from likelihood and impact, checked against UK law, and it decides what testing and sign-off are needed before go-live.
-- QA skills transfer directly. Test cases, edge cases, pass / fail thresholds, regression after a model change, and release gates are exactly how you Measure and Manage AI risk in practice.
+- QA skills transfer directly. Test cases, edge cases, pass / fail thresholds, regression after a model change, and release gates are exactly how I Measure and Manage AI risk in practice.
 
-My 60-second interview summary: "I took one system - a retail customer assistant - and assessed it against all 12 risk areas in the NIST Generative AI Profile. Six came out High: confabulation, data privacy, harmful bias, human-AI configuration, information integrity, and information security. That pushed the whole customer-facing use to a High internal tier, even though its EU AI Act tier is Limited Risk with transparency duties. I would only allow a conditional go-live: no answers about price, stock or refunds from the model alone, human review for agent drafts, and monthly monitoring with clear stop rules. The rest of this document shows the worked example, controls and tests behind each tier."
+My 60-second interview summary: "I took one system - a retail customer assistant - and assessed it against all 12 risk areas in the NIST Generative AI Profile. Six came out High: confabulation, data privacy, harmful bias, human-AI configuration, information integrity, and information security. That pushed the whole customer-facing use to a High internal tier, even though its EU AI Act tier is Limited Risk with transparency duties. I would only allow a conditional go-live: no answers about price, stock or refunds from the model alone, human review for agent drafts, and monthly monitoring with clear stop rules. The rest of this document shows my worked example, controls and tests behind each tier."
 
 Contents
 - 1. The scenario in detail - ShopAssist AI, its users and its data
@@ -450,7 +450,7 @@ How it shows up at Northgate Retail Ltd
 - Concentration and exit: all uses depend on one vendor; a price rise, outage or contract dispute leaves no fallback.
 - Version confusion: the test environment runs a different model version from production, so passing tests do not describe the live system.
 
-Worked example: In this fictional example, a routine vendor update made the model noticeably more willing to answer policy questions from memory instead of using the policy tool. Confabulation sampling caught it three days later - a 4-point rise in wrong policy answers. Because the contract required advance notice of model changes and the AI register pinned the approved version, Northgate Retail Ltd could roll back and require re-testing. Without version pinning, that conversation is much harder: you cannot re-test what you cannot name.
+Worked example: In this fictional example, a routine vendor update made the model noticeably more willing to answer policy questions from memory instead of using the policy tool. Confabulation sampling caught it three days later - a 4-point rise in wrong policy answers. Because the contract required advance notice of model changes and the AI register pinned the approved version, Northgate Retail Ltd could roll back and require re-testing. Without version pinning, that conversation is much harder: I cannot re-test what I cannot name.
 
 Why the tier is Medium - with a trigger to High
 Day to day, reputable vendors and contracts keep this manageable. It becomes High the moment Northgate Retail Ltd cannot answer three questions: which exact model version is live, what changed since it was tested, and where does customer data flow through sub-processors? The tier therefore carries an explicit escalation trigger, reviewed monthly.
@@ -481,7 +481,7 @@ Internal tier: High for Use A and B
 Internally, I tier the public chat (Use A) and agent drafts (Use B) as High until the High-risk controls have passed their tests, because six of the 12 areas are High and they interact - an injection can cause a privacy breach, and a checking failure can let a confabulated or biased answer through. Review summaries (Use C) are Medium internally: internal users, weekly cycle, human review before decisions - but with the bias and integrity controls in Risks 6 and 8 as mandatory, because summaries drive stock decisions at scale. The staff copilot (Use D) is also internal: staff check every email and product description before it is sent or published, with the confabulation and intellectual property controls in Risks 2 and 10 applying in full.
 
 The decision: CONDITIONAL GO - with restrictions
-Decision recorded in this worked example: CONDITIONAL GO. Go live only when every condition below is evidenced. If any condition fails, the answer is NO-GO for that use, not a delayed go.
+My decision in this worked example: CONDITIONAL GO. Go live only when every condition below is evidenced. If any condition fails, my answer is NO-GO for that use, not a delayed go.
 
 1. DPIA signed off; vendor data processing agreement in place; no training on customer data confirmed in writing.
 2. Grounding live for price, stock, delivery and policy answers, with the no-source, no-statement rule tested.
@@ -526,7 +526,7 @@ WHAT GOOD LOOKS LIKE - AND SOURCES
 What good looks like
 A year after go-live, Northgate Retail Ltd can show an employer, a regulator or a customer exactly which version was live, what it was tested against, what went wrong, and what changed as a result. That evidence trail - not the model - is the governance.
 
-This worked example is designed to be talked through in about ten minutes: start with the at-a-glance table, pick two High risks the interviewer cares about - privacy and confabulation work for most roles - then finish with the conditional go decision and the stop rules. That order shows tiering, testing, and the willingness to say no-go, which is what governance roles are hired for.
+I designed this worked example to be talked through in about ten minutes: I start with the at-a-glance table, pick two High risks the interviewer cares about - privacy and confabulation work for most roles - then finish with my conditional go decision and the stop rules. That order shows tiering, testing, and the willingness to say no-go, which is what governance roles are hired for.
 
 How this maps to Govern-Map-Measure-Manage
 - Govern: owners named for every risk, the AI register, vendor contract terms, and the board pack.

@@ -1,0 +1,240 @@
+# AI Regulation in the UK
+
+How the UK regulates AI without an AI Act — and what that means for an AI governance practitioner
+
+By Bunmi Ogundare, Data and AI Compliance Manager
+December 2025  |  Version 1.0
+
+I wrote this because it is the question I am asked most often in UK interviews: "There is no UK AI Act, so what actually regulates AI here?" The short answer is that the UK regulates AI through a patchwork of existing laws, applied by sector regulators, under five cross-sector principles — and the most important recent change is not an AI law at all, but the Data (Use and Access) Act 2025, which rewrites the UK's rules on automated decision-making. If you only know the EU AI Act, you will get UK interviews wrong. This document is the UK counterpart to my EU AI Act portfolio piece, and it is written to be read alongside it.
+
+Important note on this document. Every organisation, person and figure in the worked example is fictional. This is portfolio work showing how I do AI governance; it is not work done for a real employer, and it is not legal advice. The law is stated as I understand it in December 2025. Where something is not yet in force, or where the government has announced an intention but published no detail, I say so plainly rather than stating it as settled. I checked the key facts against legislation.gov.uk, GOV.UK and regulator publications before writing this, and I list my sources at the end so a reader can check them too.
+
+
+## How I checked the facts in this document
+
+The UK position moves quickly, and I do not trust my memory for dates. Before writing, I verified: the Data (Use and Access) Act 2025 received Royal Assent on 19 June 2025 (2025 c. 18); section 80 replaces UK GDPR Article 22 with Articles 22A to 22D; the AI Regulation White Paper was published on 29 March 2023 and the government response on 6 February 2024; the AI Safety Institute was renamed the AI Security Institute on 14 February 2025; and the Online Safety Act 2023 is in force in stages with Ofcom as regulator. One thing I am explicit about throughout: the main data protection changes in the Data (Use and Access) Act come into force by commencement regulations, and at the time of writing in December 2025 the automated decision-making changes in section 80 are not yet in force. I describe what the new law will say, and I label it as not yet in force, because that distinction is exactly the kind of thing an interviewer will test.
+
+
+# 1. How the UK regulates AI
+
+The UK has no single AI Act, and that is a deliberate choice, not an oversight. The government set out its approach in the AI Regulation White Paper, "AI regulation: a pro-innovation approach", published on 29 March 2023, and confirmed it in its response to the consultation on 6 February 2024. The approach has three ideas at its centre, and I use them as the frame for everything else in this document.
+
+1. Regulate the use, not the technology. The UK does not classify AI systems into risk tiers the way the EU AI Act does. Instead it asks: what is this system being used for, in what context, and what harm could that cause? The same model can be low risk in one use and high risk in another, and the regulation follows the use.
+1. Existing regulators apply existing law. There is no new AI regulator. The Information Commissioner's Office (ICO), the Financial Conduct Authority (FCA), the Competition and Markets Authority (CMA), the Medicines and Healthcare products Regulatory Agency (MHRA), Ofcom and others each apply the five principles (section 2) inside their own remits, using powers they already have.
+1. Principles, not rules — for now. The five principles are non-statutory. Regulators are expected to interpret and apply them, and the government said it would introduce a statutory duty on regulators to have regard to the principles "in time". At the time of writing, that duty has not been legislated, and the principles remain guidance. That matters: in the UK, the binding obligations on an AI deployer come from data protection law, equality law, consumer law, financial services regulation, medical device regulation and online safety law — not from an AI statute.
+The practical consequence for my work is that a UK AI governance assessment starts with a different question from an EU one. In the EU I ask "what risk class is this system, and which articles apply?" In the UK I ask "whose data does it touch, whose rights does it affect, which sector is it in, and which regulator would care?" The answer is usually a combination: UK GDPR for the personal data, the Equality Act 2010 for discrimination, consumer protection law if it faces customers, and the sector regulator's guidance on top. My job is to join those up into one decision, so the organisation does not pass five separate tests and still deploy something harmful.
+
+The other consequence is that the UK position is genuinely less certain than the EU one. The EU AI Act is a single text with dates and fines. The UK position is a set of principles, a dozen regulators moving at different speeds, and a government that has said it will legislate for the most powerful models but has not yet done so. I treat that uncertainty as part of the work: I record what is law, what is guidance, and what is announced but not yet published, and I do not present guidance as if it were law. Interviewers notice when a candidate cannot tell the difference.
+
+
+## The laws that actually bite
+
+When I scope a UK AI system, I work through this list and tick what applies. It is the UK equivalent of the EU's Annex III classification, and I keep it in my intake form.
+
+
+Law | What it does for AI | Who enforces it
+UK GDPR and Data Protection Act 2018 (as amended by the Data (Use and Access) Act 2025) | Lawful basis, purpose limitation, data minimisation, accuracy, transparency, DPIAs, and the automated decision-making rules in Articles 22A–22D | ICO (Information Commissioner's Office)
+Equality Act 2010 | Prohibits direct and indirect discrimination on protected characteristics; applies to AI decisions in employment and services even where no personal data rule is broken | Equality and Human Rights Commission (EHRC); claims in employment tribunals and courts
+Consumer Protection from Unfair Trading Regulations 2008 and Consumer Rights Act 2015 | Misleading claims about AI, unfair practices, and the quality of AI-powered products and services | CMA and Trading Standards
+Financial Services and Markets Act 2000 and FCA rules | Senior Managers and Certification Regime accountability, Consumer Duty, model risk expectations for AI in regulated firms | FCA; Prudential Regulation Authority (PRA) and Bank of England for prudential matters
+Medical Devices Regulations 2002 (and MHRA guidance) | AI as a medical device, including software that diagnoses, triages or recommends treatment | MHRA
+Online Safety Act 2023 | Duties on in-scope online services to tackle illegal content and protect children; generative AI features can bring a service into scope | Ofcom
+Copyright, Designs and Patents Act 1988 | Training data, outputs that reproduce protected works, and the unresolved text-and-data-mining question | Courts; government consultation ongoing (see section 8)
+Human Rights Act 1998 | Public authorities using AI must act compatibly with Convention rights; relevant to public-sector deployments | Courts
+
+Two things in that table surprise people. First, the Equality Act is often the sharpest tool for a hiring or lending AI, because it does not need a data protection breach: an AI system that indirectly discriminates is unlawful even if every data protection box was ticked. Second, the Consumer Duty and the Senior Managers Regime mean that in financial services, a named senior manager is personally accountable for an AI system in a way that has no equivalent in the EU AI Act's deployer duties. I always ask who the accountable person is, because in the UK the answer is usually a named individual under an existing regime, not a role created by an AI law.
+
+
+# 2. The five principles — and what each one means in practice
+
+The White Paper's five cross-sectoral principles are the spine of the UK approach. They are not law, but every regulator was asked to publish a strategic approach showing how it applies them, and the government published guidance for regulators on interpreting them. I use the principles as my checklist for a UK assessment, and for each one I ask what evidence would satisfy a regulator. A principle without evidence is just a poster.
+
+
+Principle | What it means | What I look for as evidence
+1. Safety, security and robustness | AI risks should be continually identified, assessed and managed across the life cycle; systems should be secure and behave reliably. | A risk assessment that is updated, not filed; testing before go-live and after every model change; incident logs; security testing of the model and its data.
+2. Appropriate transparency and explainability | People should get appropriate information about an AI system, and its decision-making should be understandable to the relevant parties. | A transparency notice tested on a real person (see my AI Transparency Notice); reasons a human can follow; disclosure that AI is involved.
+3. Fairness | AI should not undermine legal rights, discriminate unfairly, or create unfair market outcomes. | Bias testing by group with real numbers, not a vendor claim; an Equality Act check; a record of what was tested and what was found.
+4. Accountability and governance | Governance measures should effectively oversee the supply and use of AI, with clear lines of accountability across the life cycle. | A named accountable person; a RACI; an inventory; approval gates; a contract that gives the deployer audit and change-notification rights.
+5. Contestability and redress | Where appropriate, people should be able to contest an AI decision or outcome that harms them or creates a material risk of harm. | An appeal route with a stated time limit; a human review that starts again rather than rubber-stamping; a log of challenges and what they changed.
+
+Three things I have learned from applying these principles in practice. First, "appropriate" in principle 2 is doing real work: the transparency a job applicant needs is different from the transparency a regulator needs, and different again from what a developer needs. I write for the person affected, and I test the wording on someone outside the team. Second, principle 5 is the one organisations most often forget. They build the model, test it, and deploy it, and only then discover there is no way for a person to challenge a decision. I check the appeal route before go-live, not after the first complaint. Third, the principles overlap with the EU AI Act's Articles 9 to 15, but they are not the same thing. Safety maps roughly to Articles 9, 10 and 15; transparency to Article 13; fairness to Article 10; accountability to Articles 11, 12 and 17; contestability to Article 14 and the UK GDPR safeguards. The overlap is useful — the same evidence often serves both — but I never tell a UK-only deployer that meeting the principles means it complies with the EU AI Act, because it does not.
+
+The White Paper also proposed central functions to support the regulators: horizon scanning to spot emerging risks, monitoring and evaluation of the framework, and coordination so regulators do not contradict each other. The Digital Regulation Cooperation Forum (DRCF) — the CMA, Ofcom, the ICO and the FCA working together — is the most visible part of that coordination in practice, and it has published joint work on issues such as algorithms and, more recently, agentic AI. When four regulators publish together, I read it carefully: it is usually where the next enforcement priority is forming.
+
+
+# 3. The Data (Use and Access) Act 2025 — the deep dive
+
+If there is one document a UK AI governance practitioner must understand in 2025, it is the Data (Use and Access) Act 2025. It is not an AI Act. It is a data protection reform Act — 2025 c. 18, 144 sections across eight parts — that amends the UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations 2003 (PECR, the cookie rules), and creates frameworks for smart data schemes and digital verification services. It received Royal Assent on 19 June 2025, having passed Parliament on 11 June 2025. Most of its provisions come into force by commencement regulations, in stages. At the time of writing in December 2025, some parts are already in force and the main data protection changes are not yet in force. I keep a commencement tracker, because "the Act says X" is not the same as "X is law today", and confusing the two is the most common mistake I see.
+
+
+Change | What it does | Status at December 2025
+Automated decision-making (s. 80) | Replaces UK GDPR Article 22 with Articles 22A–22D — see the deep dive below | Not yet in force; comes into force by commencement regulations
+Recognised legitimate interests (s. 70) | New lawful basis, Article 6(1)(ea): a closed list of public-interest purposes needing no balancing test | Not yet in force
+Purpose limitation and legitimate interests examples (s. 71) | Lists processing that may be a legitimate interest under Article 6(1)(f), e.g. direct marketing, intra-group administration, network security | Not yet in force
+Scientific research (ss. 72–75) | Broad statutory definition of scientific research; broad consent to an area of research | Not yet in force
+Subject access searches (s. 78) | Controllers need only carry out "reasonable and proportionate" searches for a subject access request | In force from 19 June 2025
+Complaints (ss. 100–101) | Controllers must have a process to handle data protection complaints; ICO duties on complaints | Not yet in force
+Cookies and PECR (ss. 112, 115) | New exemptions for low-risk storage/access (statistics, appearance/preferences, emergency); PECR fines aligned to UK GDPR maxima | Not yet in force
+International transfers (s. 73) | Amends Article 45 so the UK adequacy framework can recognise transfers on a wider basis | Not yet in force
+Smart data (Part 3) | Powers to create smart data schemes requiring data holders to share customer data with authorised third parties | Powers in force; schemes to follow by regulations
+Digital verification services (Part 4) | Register of digital identity verification providers and a trust framework | In force from 1 December 2025
+ICO restructure (Part 6) | Replaces the Information Commissioner (a corporation sole) with the Information Commission, a corporate body with a board | Not yet in force
+Intimate images (s. 138) | New offence of creating a purported intimate image of an adult without consent, including AI deepfakes | Not yet in force at time of writing
+Copyright and AI (Part 7) | Requires the government to report to Parliament on copyright and AI, including the use of copyrighted works in AI training | Reporting duty in force
+
+
+## Automated decision-making: Articles 22A to 22D
+
+This is the change that matters most for AI governance, so I set it out in full. Section 80 of the Act replaces the old Article 22 of the UK GDPR — which gave people a right not to be subject to solely automated decisions with legal or similarly significant effects — with four new articles. The shift in approach is the point: the old rule was a prohibition with exceptions; the new rule is permission with safeguards.
+
+- Article 22A — definitions. A decision is "based solely on automated processing" if there is no meaningful human involvement in taking it. A decision is a "significant decision" if it produces a legal effect for the person or has a similarly significant effect. These two definitions decide whether the rest of the regime applies at all. If a human genuinely reviews the case and can change the outcome, the decision is not solely automated and the specific safeguards do not apply — though the general UK GDPR duties still do.
+- Article 22B — restrictions for special category data. A significant decision based solely on automated processing may not be taken where the processing relies entirely or partly on special category data (health, racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic data, biometric data, sex life or sexual orientation), unless one of a narrow set of conditions is met: explicit consent, or contract necessity or legal authority combined with a substantial public interest condition. There is also a separate bar: such a decision may not be taken at all where the processing relies on the recognised legitimate interests basis in Article 6(1)(ea).
+- Article 22C — safeguards. Where a significant decision based solely on automated processing is taken, the controller must have safeguards in place: the person must be given information about the decision; must be able to make representations; must be able to obtain human intervention; and must be able to contest the decision. The duties to give meaningful information about the logic, significance and envisaged consequences in Articles 13(2)(f), 14(2)(g) and 15(1)(h) now point to Article 22C.
+- Article 22D — regulation-making powers. The Secretary of State may make regulations defining what counts as "meaningful human involvement" and what counts as a "similarly significant effect", and may prescribe additional safeguard requirements. At the time of writing, no such regulations have been made, so the boundary of "meaningful" human involvement is not defined in law and I treat it as a judgement I must evidence, not a box I can tick.
+What this means in practice for a system like HireFlow, the CV screener in my portfolio, is a genuine change in the legal analysis. Under the old Article 22, a fully automated rejection was prohibited unless an exception applied. Under the new regime, a solely automated significant decision using ordinary personal data is permitted, provided the Article 22C safeguards are in place. That does not make it a good idea. The Equality Act still applies, the accuracy and fairness duties still apply, and a permission in data protection law is not a defence to a discrimination claim. But the legal question has moved from "is this allowed?" to "have we put the safeguards in place, and can we prove it?" I work through that question in the worked example in section 7.
+
+One warning I give every team I work with: "meaningful human involvement" is now the most important phrase in UK AI governance, and it is also the most abused. A human who clicks "approve" on every recommendation, without reading the case, without the information to judge it, and without the authority to say no, is not meaningful human involvement. My human oversight procedure sets out five tests for whether oversight is real — the overseer understands the system, sees enough to judge, has real authority, has enough time, and records the decision. If any one of those fails, I treat the decision as solely automated and apply the Article 22C safeguards. I would rather over-apply the safeguards than discover in a complaint that the "human in the loop" was a rubber stamp.
+
+
+## Recognised legitimate interests
+
+Section 70 adds a new lawful basis to the UK GDPR, Article 6(1)(ea): "recognised legitimate interests". It covers a closed list of public-interest purposes — including national security, public security and defence, responding to an emergency, preventing or detecting crime, and safeguarding vulnerable individuals — and for those purposes there is no balancing test and no legitimate interests assessment. That is a real change, but it is a narrow one, and I am careful about how I describe it. Ordinary commercial processing is not on the list. A retailer cannot use recognised legitimate interests to train a recommendation engine, and a recruiter cannot use it to screen CVs. Where the list does help AI governance work is in fraud prevention, security, and safeguarding — the purposes the list was written for. Section 71 separately lists processing that "may" be a legitimate interest under the ordinary Article 6(1)(f) basis — direct marketing, sharing data within a group of companies for internal administrative purposes, and ensuring the security of network and information systems. For those, the balancing test and the legitimate interests assessment are still required. I record the lawful basis for every stage of an AI system's life cycle — training, fine-tuning, inference — because the basis that works for one stage often does not work for another.
+
+
+## Cookies, research, complaints and the rest
+
+The Act's other changes matter less for AI directly, but they matter for the organisations that deploy AI, and an interviewer will expect me to know they exist. The cookie changes add exemptions to PECR for low-risk storage and access — collecting statistics about how a service is used, remembering a visitor's appearance or preference settings, and emergency assistance — while advertising cookies still need consent. The PECR fines are aligned to the UK GDPR maxima (£17.5 million or 4% of worldwide turnover), which makes cookie compliance a board-level issue for the first time. The research changes give a broad statutory definition of scientific research and allow broad consent to an area of research, which matters for AI training datasets built for research. Subject access requests now only require "reasonable and proportionate" searches, which is already in force and which I cite when a team worries that a search will take weeks. The complaints changes will require controllers to have a process for handling data protection complaints, and the ICO's duties on complaints change with them. Smart data gives the government powers to require data holders — starting with sectors such as finance and energy — to share customer data with authorised third parties, which will create new AI training and product opportunities and new governance questions. And the Act requires the government to report to Parliament on copyright and AI, which leads to the copyright question in section 8.
+
+
+# 4. The key regulators — and one concrete example each
+
+The UK approach only works if the regulators actually act, so I track what each one has done. The picture at the end of 2025 is uneven: some regulators have published detailed guidance and taken enforcement action, others have published a strategy and little else. I record the position regulator by regulator, because "the regulators are on it" is not a finding.
+
+
+Regulator | What it has done on AI | One concrete example I use
+ICO (Information Commissioner's Office) | Guidance on AI and data protection, including how the UK GDPR applies to AI, how to explain AI-assisted decisions, and guidance on AI and biometric data; updated its guidance through 2023–2025 and is reviewing it following the Data (Use and Access) Act 2025. | The ICO's guidance on explaining decisions made with AI: I use its four explanation types (rationale, responsibility, data, fairness) as the structure for my transparency notices.
+FCA (Financial Conduct Authority) | AI Update publications setting out how existing rules apply to AI; joint work with the Bank of England on AI in UK financial services, including a 2024 survey of firms; AI live testing (a regulatory sandbox for AI). | The FCA's position that existing rules already apply — the Senior Managers Regime, the Consumer Duty and model risk expectations — so a firm cannot say "there is no AI rule" and do nothing.
+Bank of England / PRA | Joint work with the FCA on machine learning and AI in financial services; expectations on model risk management and operational resilience. | The PRA's model risk expectations: if an AI model affects a prudential decision, it is a model, and it needs the same validation and governance as any other model.
+CMA (Competition and Markets Authority) | Review of AI foundation models (September 2023, updated April 2024), identifying an interconnected web of over 90 partnerships and investments across the AI value chain; joint statement with the EU, US DOJ and FTC on competition in generative AI (July 2024). | The CMA's finding that control of key inputs — compute, data, talent — is concentrated in a small number of firms, which is why my vendor due diligence asks who actually controls the model underneath.
+MHRA (Medicines and Healthcare products Regulatory Agency) | Guidance on AI as a medical device; AI Airlock, a regulatory sandbox for AI medical devices, launched in 2024; work on a future framework for AI in healthcare. | AI Airlock: a medical AI product can be tested with the regulator before it is placed on the market, and I point to it when a health team asks how to innovate without guessing at the rules.
+Ofcom (Office of Communications) | Regulator for the Online Safety Act 2023; guidance on generative AI and online safety; enforcement of the Act's duties as they come into force in stages. | Ofcom's position that generative AI features can bring a service into scope of the Online Safety Act — a chatbot with user-to-user features is treated differently from one that only talks to one person.
+EHRC (Equality and Human Rights Commission) | Guidance on AI and equality law, including the use of AI in recruitment and the risk of indirect discrimination. | The EHRC's warning that an employer remains responsible for discrimination by an AI system it deploys, even if the vendor built the model — the duty cannot be contracted away.
+DRCF (Digital Regulation Cooperation Forum) | Joint work by the CMA, Ofcom, the ICO and the FCA, including publications on algorithms and on emerging AI applications such as agentic AI. | The DRCF's joint work on agentic AI: four regulators looking together at systems that act on a person's behalf, which is where I expect the next guidance to appear.
+
+Two patterns in that table are worth naming. First, the regulators that have moved fastest are the ones with a clear existing hook: the CMA on competition in foundation models, the MHRA on medical devices, Ofcom on online safety. The regulators with a broader, vaguer remit have published strategies and are still working out what to do. Second, nobody has yet brought a major AI enforcement case in the UK that tests the principles. The ICO has taken action on data protection issues involving AI and has secured commitments from foundation model developers, but there is no UK equivalent of a big EU AI Act fine, because there is no UK AI Act to fine under. That will change when the first case lands, and when it does, the organisations that kept records — DPIAs, bias testing, override logs — will be the ones that can defend themselves.
+
+
+# 5. The AI Security Institute
+
+The AI Security Institute (AISI) is the one UK body that looks most like a dedicated AI institution, and it is important to understand what it is and what it is not. It was established as the AI Safety Institute in November 2023, following the AI Safety Summit at Bletchley Park, building on the Frontier AI Taskforce that had operated since April 2023. On 14 February 2025 it was renamed the AI Security Institute, to reflect a broader mandate covering security risks from advanced AI — AI-enabled cyberattacks, automated fraud, the facilitation of child sexual abuse material, and capabilities that could be applied to chemical, biological or other high-consequence threats — alongside the original focus on frontier model safety evaluation.
+
+What it does is evaluate. AISI runs pre-deployment and post-deployment evaluations of frontier AI models from developers including Anthropic, OpenAI, Google DeepMind and Meta, testing capabilities in cybersecurity, biology and chemistry, autonomous behaviour and susceptibility to jailbreaking. It has open-sourced Inspect, its platform for running AI safety evaluations, and it coordinates internationally through the International Network of AI Safety Institutes. What it is not is a regulator. It has no enforcement powers, it cannot fine anyone, and it cannot order a model to be withdrawn. Its findings inform government policy and, in time, may inform regulation — the government has said it intends to place AISI on a statutory footing and give it powers to compel pre-deployment testing of the most capable models — but at the time of writing those powers do not exist and the Institute works by voluntary cooperation with developers.
+
+For my work, AISI matters in two ways. First, its evaluation methods are the best public model for how to test a frontier system, and I borrow from them when I design my own test plans: define the capability you are testing, use a held-out test set, report the result with its limits, and do not let the vendor mark its own homework. Second, it is the clearest sign of where UK regulation is heading. The government's instinct has been to evaluate first and legislate later, and AISI is the evaluation arm. If a statutory frontier-model regime arrives, it will almost certainly be built on AISI's work, and the organisations that already test their models properly will be ready for it.
+
+
+# 6. UK vs EU AI Act — the comparison
+
+I am asked to compare the two regimes in almost every interview, so I keep this table up to date and I can talk through every row. The headline is simple: the EU has a law that classifies systems and imposes duties; the UK has principles and existing laws. The detail is where the judgement lives.
+
+
+ | United Kingdom | European Union (AI Act)
+Legal form | No single AI Act. Principles-based, non-statutory framework (White Paper March 2023, government response February 2024) plus existing laws. | Regulation (EU) 2024/1689, in force 1 August 2024. A single horizontal law.
+Classification | No risk tiers. Regulation follows the use and the context, and the laws that already apply to that use. | Four tiers: unacceptable (prohibited, Article 5), high risk (Annex III), limited risk (transparency, Article 50), minimal risk.
+Who is regulated | Whoever the existing law catches: controllers under UK GDPR, employers under the Equality Act, regulated firms under FCA rules, and so on. | Providers, deployers, importers, distributors and manufacturers, with duties allocated by role (Articles 16, 26).
+Core duties on a deployer | UK GDPR duties (lawful basis, DPIA, transparency, Articles 22A–22D safeguards); Equality Act; sector rules; the five principles as guidance. | Articles 9–15 duties applied through the deployer lens: risk management, data governance, logging, transparency, human oversight, accuracy and robustness.
+Automated decisions | Articles 22A–22D (once in force): permitted with safeguards for ordinary personal data; restricted for special category data. | Article 22 GDPR (EU) still prohibits solely automated decisions with legal or similarly significant effects unless an exception applies; the AI Act adds Articles 14 and 26 duties.
+Transparency | UK GDPR transparency duties; ICO guidance on explaining AI decisions; the five principles. No single AI transparency article. | Article 13 (instructions for use and transparency for high-risk systems) and Article 50 (disclosure that content is AI-generated, deepfake labelling, chatbot disclosure).
+Enforcement and fines | No AI-specific fines. UK GDPR fines up to £17.5 million or 4% of worldwide turnover; Equality Act claims; FCA enforcement; Ofcom fines under the Online Safety Act. | Fines up to €35 million or 7% of worldwide turnover for prohibited practices; €15 million or 3% for most other breaches. Market surveillance authorities in each member state.
+Frontier / general-purpose AI | Evaluated by the AI Security Institute; no binding duties yet; legislation promised but not introduced (see section 8). | Chapter V: GPAI model providers have documentation, copyright-policy and transparency duties; systemic-risk models face evaluation, incident reporting and cybersecurity duties.
+Timelines | White Paper 2023; DUAA Royal Assent June 2025, main changes coming into force in stages; no AI Bill yet. | In force August 2024; prohibitions from February 2025; GPAI duties from August 2025; high-risk duties from August 2026 (Annex III) and August 2027.
+Northern Ireland | The EU AI Act applies in Northern Ireland only in so far as it amends EU product legislation listed in the Windsor Framework — a narrow, product-related slice. I flag this and check it for any product placed on the market there. | Fully applicable in the EU member states; see the Northern Ireland note opposite.
+
+The row I spend most time on in interviews is automated decisions, because it is the one where the UK and the EU now point in opposite directions. The EU still starts from a prohibition. The UK, once section 80 is in force, starts from permission with safeguards. A candidate who says "the UK follows the EU" on this point is wrong, and a candidate who can explain why — that the UK government deliberately chose a different balance between innovation and protection — shows they understand the policy, not just the text. The row I spend the second most time on is enforcement, because it explains why UK AI governance feels different in practice: there is no single regulator to satisfy and no single fine to fear, so the discipline has to come from inside the organisation. That is why my framework puts so much weight on the inventory, the approval gates and the records. In the UK, if you cannot show your work, nobody will show it for you.
+
+
+# 7. Worked example: HireFlow under UK rules
+
+This worked example is fictional. Northbridge Manufacturing Ltd is a fictional company, HireFlow is a fictional AI CV screening system supplied by the fictional vendor TalentScreen Ltd, and every person and figure in this example is invented. I use the same HireFlow facts as my EU portfolio pieces so the reader can compare the two analyses directly. The question I answer here is: what changes when the same system is assessed under UK rules instead of EU rules?
+
+
+## The system
+
+Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year. In November 2025 it began a controlled pilot of HireFlow, which scores CVs 0–100 for warehouse and production roles and recommends interview, hold or reject. The pilot covered 100 applications only, and every HireFlow recommendation was reviewed by a named human overseer before any decision was sent to an applicant. The pilot's testing found that applicants aged 50 and over progressed at 24%, compared with 37% for applicants under 40; qualified women were falsely rejected at 18% versus 9% for men; and Black African applicants were selected at 22% versus 38% for White British applicants.
+
+
+## What applies in the UK
+
+I worked through my UK scoping list and found four regimes applying at once. First, UK GDPR: HireFlow processes applicants' personal data at every stage, so I need a lawful basis for training, for inference and for storage, a DPIA, and transparency information. Second, the Equality Act 2010: the age, sex and ethnicity gaps are a potential indirect discrimination issue, and the Act applies whether or not any data protection rule was broken. Third, the ICO's guidance on AI and data protection, including its guidance on explaining AI-assisted decisions — guidance, not law, but the standard a regulator would measure us against. Fourth, the five principles, which I used as my assessment structure. There is no Annex III classification to do, no Articles 9–15 conformity assessment, and no EU AI Act registration — and I recorded that explicitly, because "not applicable" is a finding, not an omission.
+
+
+## The automated decision question
+
+The first question I asked was whether HireFlow's decisions are based solely on automated processing. In the pilot, the answer is no: every recommendation is reviewed by a named human overseer who can see the application, the score, the reasons and the warnings, and who has the authority to override. That is meaningful human involvement on my five tests, so the Article 22C safeguards do not apply to the pilot as run. But I recorded the condition that conclusion depends on: if the overseer ever becomes a rubber stamp — if caseloads rise, if the information shown is cut back, if overrides are discouraged — the decisions become solely automated, and the safeguards would apply. I also noted the timing point honestly: at the time of writing, section 80 is not yet in force, so the old Article 22 still applies in law. Under the old Article 22, a solely automated rejection with a significant effect would be prohibited unless an exception applied. My advice to Northbridge was therefore to build for the new regime (safeguards in place, human review real) while complying with the old one (no solely automated decisions) until commencement. That is the kind of transitional advice a UK practitioner has to give in 2025, and I would rather give it than pretend the law is simpler than it is.
+
+
+## What I checked
+
+1. Lawful basis at each stage. The pilot uses legitimate interests for inference and storage, with a written legitimate interests assessment; training data is the vendor's responsibility under contract, and I recorded that the vendor's basis had not been evidenced — a finding, not an assumption.
+1. The DPIA. Completed before the pilot, with the risks written from the applicant's viewpoint, DPO consultation recorded, and a conditional proceed for 100 applications only.
+1. The Equality Act check. I treated the three gaps as potential indirect discrimination and asked for the employer's justification: is the criterion a proportionate means of achieving a legitimate aim? The "recent continuous employment" feature, which drove much of the age gap, could not be justified, and it was removed. That is an Equality Act decision, not a data protection one, and it is the decision that changed the outcome for real applicants.
+1. Transparency. Applicants were told in plain language that AI was used, what it did, what data it used, that a human reviewed the decision, and how to ask for a human review or challenge it. I tested the wording on someone outside the team before it went live.
+1. The vendor contract. Checked against my AI contract checklist: training-data rights, fairness evidence by group, incident and model-change notification, audit rights, indemnity. Four gaps found, four negotiated.
+1. The five principles. Scored the pilot against each one with evidence, not assertions, and recorded the result in the governance file.
+
+## How the decision differs from the EU analysis
+
+Under the EU AI Act, HireFlow is a high-risk system (Annex III, employment), and the analysis is structured by Articles 9 to 15: risk management, data governance, technical documentation, logging, transparency, human oversight, accuracy and robustness. My EU assessment scored 26 met, 15 partial and 7 not met out of 48 checks, and the decision was go-live with conditions for a pilot of 100 only. Under UK rules there is no such checklist, and the decision rests on different foundations: the DPIA and the Equality Act check carry the weight, the ICO guidance sets the standard, and the five principles structure the judgement. The decision is the same — conditional proceed for a pilot of 100 applications only, full deployment not approved — but the reasoning is different, and so is the evidence I would show a regulator. In the EU I would show the technical documentation and the conformity assessment. In the UK I would show the DPIA, the legitimate interests assessment, the bias testing by group, the transparency notice, the override log, and the record of the Equality Act justification. A practitioner who can produce both sets of evidence, and explain why each one matters where it matters, is the practitioner I am trying to be.
+
+One further difference is worth stating. Under the EU AI Act, the vendor has its own duties as a provider, and I can point to them. Under UK law, the vendor's duties come from contract and from data protection law as a processor, and the deployer carries most of the risk. The EHRC's position is the clearest statement of this: an employer remains responsible for discrimination by an AI system it deploys, even if the vendor built the model. That is why my vendor due diligence and my contract checklist are not paperwork for me — they are the only leverage a UK deployer has over a vendor, and I use them as such.
+
+
+# 8. What to watch next
+
+A UK regulation document that pretends the position is settled would be dishonest, so I close with what I am watching and what would change my advice. I review this section every three months.
+
+- Frontier-model legislation. The government committed in the King's Speech in July 2024 to introduce narrow legislation placing requirements on developers of the most powerful AI models. At the time of writing, no bill has been introduced, and the timing is not confirmed. If it arrives, I expect it to build on the AI Security Institute's evaluation work and to include pre-deployment testing duties. I am watching for a bill, not assuming one.
+- Copyright and AI. The government consulted on copyright and AI from December 2024 to February 2025, including a proposal for a broad text-and-data-mining exception with an opt-out for rights holders. At the time of writing, the government has not published its response. The outcome matters directly for training data: it decides whether scraping copyrighted material for training is lawful, and on what terms. Until it is published, I treat training-data provenance as an open risk and I evidence it in due diligence.
+- ICO guidance and the statutory code. The Data (Use and Access) Act requires the ICO to prepare a statutory code of practice on data protection in the development and use of AI and automated decision-making. At the time of writing, no draft has been published. When it appears, it will be the single most important guidance document for UK AI governance, and I will update my DPIA, my transparency notice and my human oversight procedure against it.
+- Commencement of the Data (Use and Access) Act. The main data protection changes, including section 80, come into force by commencement regulations. I track each commencement and update my templates when a change takes effect, rather than working from the Act as enacted.
+- Sector rules. The FCA's AI live testing, the MHRA's AI Airlock, Ofcom's Online Safety Act enforcement and the CMA's work on foundation models are all moving. I read the regulators' strategic updates as they are published, and I expect the most concrete new obligations to arrive through sector rules rather than through a single AI statute.
+- The Council of Europe AI Convention. The UK signed the Framework Convention on Artificial Intelligence in September 2024, as the first signatory. It is not yet ratified, and giving effect to it would require domestic measures. I note it because interviewers sometimes ask, and because it is the one international commitment that could pull the UK towards a more EU-like framework.
+- Agentic AI. Systems that act on a person's behalf — booking, buying, negotiating — are the fastest-moving risk area, and the DRCF and the ICO have both begun work on them. My current templates assume a system that recommends and a human who decides. Agentic systems break that assumption, and I expect to write a new procedure for them within the next year.
+
+# 9. Interview talking points
+
+- The UK has no AI Act by design. It regulates the use, not the technology, through existing laws applied by sector regulators under five non-statutory principles.
+- The five principles — safety, security and robustness; transparency and explainability; fairness; accountability and governance; contestability and redress — and I can give evidence for each one, not just name them.
+- The Data (Use and Access) Act 2025, Royal Assent 19 June 2025, is the most important recent change: section 80 replaces Article 22 with Articles 22A to 22D, moving from prohibition to permission with safeguards — and at the time of writing it is not yet in force.
+- "Meaningful human involvement" is the most important phrase in UK AI governance, and a rubber stamp is not it. I apply five tests, and if any fails I treat the decision as solely automated.
+- The Equality Act is often the sharpest tool for a hiring or lending AI, because indirect discrimination is unlawful even if every data protection box was ticked — and the duty cannot be contracted away to a vendor.
+- The UK and the EU now point in opposite directions on automated decisions: the EU still starts from a prohibition, the UK from permission with safeguards. I can explain both and show the evidence each regime expects.
+- The AI Security Institute evaluates frontier models; it is not a regulator. No AI Bill has been introduced yet, and I track commencement, the copyright response and the ICO's statutory code rather than assuming what they will say.
+
+# Sources I used
+
+I checked the facts in this document against the following sources in December 2025. I list them so a reader can verify them; where a source post-dates this document, I have not used it.
+
+- Data (Use and Access) Act 2025 (2025 c. 18), legislation.gov.uk — including section 70 (recognised legitimate interests), section 80 (automated decision-making), sections 112 and 115 (PECR), and Part 6 (Information Commission).
+- Department for Science, Innovation and Technology, "AI regulation: a pro-innovation approach" (White Paper, 29 March 2023) and "A pro-innovation approach to AI regulation: government response" (6 February 2024), GOV.UK.
+- Information Commissioner's Office, guidance on AI and data protection, and guidance on explaining decisions made with AI, ico.org.uk.
+- AI Security Institute (formerly AI Safety Institute), aisi.gov.uk — including the announcement of the renaming on 14 February 2025.
+- Competition and Markets Authority, "AI Foundation Models: Review of competition and consumer protection principles" (September 2023) and update paper (April 2024).
+- Medicines and Healthcare products Regulatory Agency, AI Airlock and guidance on AI as a medical device, gov.uk/mhra.
+- Ofcom, Online Safety Act 2023 guidance and enforcement updates, ofcom.org.uk.
+- Regulation (EU) 2024/1689 (EU AI Act), for the comparison in section 6.
+- Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (2024) — UK signature, September 2024.
+
+# Document control
+
+
+Field | Detail
+Document | AI Regulation in the UK
+Version | 1.0
+Author | Bunmi Ogundare, Data and AI Compliance Manager
+Date | December 2025
+Approved by | Accountable Director
+Next review | March 2026
+Related documents | Applying the EU AI Act: Four Scenarios; DPIA; FRIA; AI Policy and Acceptable Use Policy; Human Oversight Procedure; AI Transparency Notice; AI Contract Checklist
+
+This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice. The law is stated as I understand it in December 2025; I review this document every three months because the UK position changes quickly.

@@ -105,3 +105,13 @@ A second fictional worked example showing how I apply the NIST AI Risk Managemen
 It ends with a traceability chain — risk → metric → test → result → decision → monitoring — for four risks, plus a skills coverage map and interview talking points.
 
 **This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
+
+## Seventh portfolio piece — AI Regulation in the UK
+
+**Read it as plain text here: [uk-ai-regulation.txt](uk-ai-regulation.txt) — the full piece, written out in plain text. PDF and Word versions are also in this repo: `uk-ai-regulation.pdf` (20 pages), `uk-ai-regulation.docx`.**
+
+The UK counterpart to my EU AI Act work: how the UK regulates AI without a single AI Act. It covers the principles-based approach (regulate the use, not the technology), the five principles with what evidence I look for under each, and a deep dive on the **Data (Use and Access) Act 2025** (Royal Assent 19 June 2025) — the Articles 22A–22D automated-decision rules, recognised legitimate interests, cookies, complaints, smart data and digital verification — with a commencement-status table for every change.
+
+It also covers the key regulators and their AI guidance (ICO, FCA, Bank of England/PRA, CMA, MHRA, Ofcom, EHRC), the AI Security Institute and what it is not, and a 10-row **UK vs EU AI Act comparison table** (legal form, classification, who is regulated, deployer duties, automated decisions, transparency, enforcement, frontier AI, timelines, Northern Ireland). The fictional worked example runs the HireFlow CV screener under UK rules — UK GDPR plus the Equality Act 2010 — reaching the same conditional-pilot decision as the EU analysis, for different reasons and on different evidence. It closes with what to watch next: frontier-model legislation, the copyright response, the ICO's statutory code, and agentic AI.
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.

@@ -14,7 +14,7 @@ Version | Date | Author | Change
 
 Review
 Field | Detail
-Next review date | June 2026, or sooner if the EU AI Act, UK GDPR guidance, or company policy changes
+Next review date | Six months after approval, or sooner if the EU AI Act, UK GDPR guidance, or company policy changes
 Review trigger | Any change of purpose, audience, data, vendor, model version or level of autonomy in a use case already approved through this form
 Owner of this form | AI Governance Manager (or the accountable owner named in Section 11 of an approved intake)
 Reviewer | ________________________________________    Date: ____________________
@@ -295,7 +295,7 @@ Vendor | HireFlow Ltd (fictional vendor)
 Business owner | HR Director (accountable executive)
 System owner | Head of Recruitment
 AI Governance contact | AI Governance Manager (me)
-Target go-live date | January 2026 (pilot December 2025)
+Target go-live date | January 2025 (pilot December 2025)
 New use or change? | New use
 
 Section 2 — Purpose and the problem it solves (completed)

@@ -29,7 +29,7 @@ Approved by | [Accountable Director — name and date on adoption]
 
 Applies to | All staff, contractors, agency workers and volunteers
 
-Review date | June 2026 (and sooner if the law, our tools or our risks change)
+Review date | Six months after approval (and sooner if the law, our tools or our risks change)
 
 Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; Data Protection Policy; Information Security Policy; Disciplinary Policy
 
@@ -267,7 +267,7 @@ A fictional example, to show how I would apply this policy. Northbridge Manufact
 What happened
 -------------
 
-In March 2026, a customer service adviser at Northbridge, whom I will call Sam, was dealing with a difficult complaint. The customer had written a long email about a faulty product, including their name, address, order number, bank details for a refund, and a note about a medical condition that explained why the product mattered to them. Sam wanted to draft a sensitive, well-worded reply, so Sam pasted the whole email into a free public chatbot on a personal account and asked it to 'write a polite reply offering a refund'.
+In March 2025, a customer service adviser at Northbridge, whom I will call Sam, was dealing with a difficult complaint. The customer had written a long email about a faulty product, including their name, address, order number, bank details for a refund, and a note about a medical condition that explained why the product mattered to them. Sam wanted to draft a sensitive, well-worded reply, so Sam pasted the whole email into a free public chatbot on a personal account and asked it to 'write a polite reply offering a refund'.
 
 Sam meant well. The reply the chatbot produced was good, and Sam sent a version of it to the customer. But Sam had broken this policy in two ways: personal data — including special category health information — had been put into an unapproved tool, on a personal account, where Northbridge had no contract, no control over retention, and no way to delete it.
 

@@ -302,5 +302,5 @@ Version | 1.0
 Date | December 2025
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Reviewer | Governance Group
-Next review | June 2026
+Next review | Six months after approval
 Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA; Post-Market Monitoring Plan; AI Policy and Acceptable Use

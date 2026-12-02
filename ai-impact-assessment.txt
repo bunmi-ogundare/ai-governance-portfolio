@@ -230,7 +230,7 @@ No appeal route | Appeal route in every rejection letter; human re-review within
 Silent model change | Contract clause requiring 30 days' notice of model changes; monitoring plan with weekly group checks during a pilot | Data and AI Governance and Compliance Manager (me) | 12 Dec 2025 | Signed contract amendment; monitoring reports
 Vendor testing gaps | Vendor to provide group-level results, not a single accuracy figure, before any renewal | Data and AI Governance and Compliance Manager (me) | 12 Dec 2025 | Vendor evidence pack received and checked
 Staff judgement eroding | Oversight procedure: case before score; blind samples; override rate measured monthly | Data and AI Governance and Compliance Manager (me) | 28 Nov 2025 | Blind-sample agreement rate; override rate 5–20%
-Dependency on vendor | Exit plan: export of all data and logs; no auto-renewal without a governance review | System Owner | 16 Jan 2026 | Exit plan tested on a sample export
+Dependency on vendor | Exit plan: export of all data and logs; no auto-renewal without a governance review | System Owner | 16 Jan 2025 | Exit plan tested on a sample export
 
 I rejected two mitigations and recorded why. First, I rejected lowering the shortlist threshold for older applicants — it would have hidden the gap rather than fixing it, and it would have been positive discrimination without a lawful basis. Second, I rejected asking the vendor to "tune" the model without showing me the evidence — tuning without evidence is how the gap was created in the first place.
 
@@ -274,7 +274,7 @@ Version | 1.0
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
-Next review | June 2026
+Next review | Six months after approval
 Related documents | DPIA; FRIA; AI Intake Form; AI Inventory Record; Initial Risk Assessment; Vendor AI Due Diligence Questionnaire; AI Contract Checklist; Post-Market Monitoring Plan; AI Incident Response Plan; Human Oversight Procedure; EU AI Act Articles 9–15 Compliance Checklist; AI Risk Register; AI Audit / Assurance Report; AI Transparency Notice; Data Flow Map
 
 This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.

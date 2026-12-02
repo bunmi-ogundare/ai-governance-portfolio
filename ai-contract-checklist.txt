@@ -173,7 +173,7 @@ Title | AI Contract Checklist
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Version | 1.0
 Date | December 2025
-Next review | June 2026
+Next review | Six months after approval
 Applies to | Every AI purchase — built, bought or embedded; depth follows the risk tier
 Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA template; FRIA template; AI policy; Vendor AI Due Diligence Questionnaire; AI Governance Framework and Operating Model
 Status | Portfolio work — fictional worked examples only; not legal advice

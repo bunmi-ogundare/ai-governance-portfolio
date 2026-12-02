@@ -110,13 +110,13 @@ I reviewed the DPIA, FRIA, initial risk assessment, vendor due diligence questio
 
 
 No. | Finding | Severity | Owner | Due
-1 | Age gap in outcomes not detected by the vendor's testing | High | Data and AI Governance and Compliance Manager | 16 January 2026
+1 | Age gap in outcomes not detected by the vendor's testing | High | Data and AI Governance and Compliance Manager | 16 January 2025
 2 | Silent vendor model change (v2.3 to v2.4) with no notification | Critical | System Owner | 19 December 2025
-3 | Covering letters not passed to the system | High | System Owner | 16 January 2026
-4 | No evidence for the 'recent continuous employment' feature | High | Vendor (via System Owner) | 16 January 2026
-5 | Override log reviewed, but no action taken on the pattern | Medium | Data and AI Governance and Compliance Manager | 30 January 2026
-6 | Training-data licence evidence not provided by the vendor | Medium | System Owner | 30 January 2026
-7 | Applicant notice tested and understood, but appeal route not in the first letter | Low | System Owner | 13 February 2026
+3 | Covering letters not passed to the system | High | System Owner | 16 January 2025
+4 | No evidence for the 'recent continuous employment' feature | High | Vendor (via System Owner) | 16 January 2025
+5 | Override log reviewed, but no action taken on the pattern | Medium | Data and AI Governance and Compliance Manager | 30 January 2025
+6 | Training-data licence evidence not provided by the vendor | Medium | System Owner | 30 January 2025
+7 | Applicant notice tested and understood, but appeal route not in the first letter | Low | System Owner | 13 February 2025
 
 
 ## Finding 1 — High: age gap in outcomes not detected by the vendor's testing
@@ -127,7 +127,7 @@ Risk: Risk: Qualified older applicants are being rejected for reasons that have 
 
 Recommendation: Recommendation: I will re-run blind re-scoring on the full pilot sample by age, sex and ethnicity before any decision on full deployment, and I will require the vendor to provide group results for every protected characteristic it holds, or to confirm in writing that it does not hold the data and why.
 
-Owner and due date: Owner: Data and AI Governance and Compliance Manager. Due: 16 January 2026.
+Owner and due date: Owner: Data and AI Governance and Compliance Manager. Due: 16 January 2025.
 
 Management response: The system owner accepted the recommendation and agreed that no full-deployment decision will be taken until the re-scoring is complete.
 
@@ -153,7 +153,7 @@ Risk: Risk: The system judges people on incomplete information, and the people m
 
 Recommendation: Recommendation: I will require covering letters to be passed to the system as part of the input, and I will check that the overseer always sees them. I will re-check every recommendation in the pilot where the gap feature contributed to the score.
 
-Owner and due date: Owner: System Owner. Due: 16 January 2026.
+Owner and due date: Owner: System Owner. Due: 16 January 2025.
 
 Management response: The system owner accepted the recommendation. Covering letters are now included in the input, and four applicants were re-checked; two were invited to interview.
 
@@ -166,7 +166,7 @@ Risk: Risk: A single unexplained feature can quietly exclude a whole group of pe
 
 Recommendation: Recommendation: I will require the vendor to justify the feature with evidence, or remove it. Until then it is suspended for the pilot.
 
-Owner and due date: Owner: Vendor, via the System Owner. Due: 16 January 2026.
+Owner and due date: Owner: Vendor, via the System Owner. Due: 16 January 2025.
 
 Management response: The vendor could not justify the feature, and it has been removed from the model for the pilot.
 
@@ -179,7 +179,7 @@ Risk: Risk: An override log that nobody acts on is a record of problems, not a c
 
 Recommendation: Recommendation: I will add a monthly pattern check to the monitoring plan: any reason appearing three times, or any group appearing in more than a quarter of overrides, is escalated to the AI Governance Group the same month.
 
-Owner and due date: Owner: Data and AI Governance and Compliance Manager. Due: 30 January 2026.
+Owner and due date: Owner: Data and AI Governance and Compliance Manager. Due: 30 January 2025.
 
 Management response: The system owner accepted the recommendation.
 
@@ -192,7 +192,7 @@ Risk: Risk: If the training data was used without a proper licence, the organisa
 
 Recommendation: Recommendation: I will require the vendor to provide the source list and licence evidence within 30 days, and I will record the gap in the risk register until it is provided.
 
-Owner and due date: Owner: System Owner. Due: 30 January 2026.
+Owner and due date: Owner: System Owner. Due: 30 January 2025.
 
 Management response: The system owner accepted the recommendation and has written to the vendor.
 
@@ -205,7 +205,7 @@ Risk: Risk: A right that is not explained in the letter is a right most people w
 
 Recommendation: Recommendation: I will add the appeal route and the five-working-day response time to the first letter, and I will test the revised wording before it goes live.
 
-Owner and due date: Owner: System Owner. Due: 13 February 2026.
+Owner and due date: Owner: System Owner. Due: 13 February 2025.
 
 Management response: The system owner accepted the recommendation.
 
@@ -226,7 +226,7 @@ What would have to change for the opinion to improve: the vendor's change-notifi
 
 ## Follow-up
 
-I will re-test Finding 2 on 19 December 2025, Findings 1, 3 and 4 on 16 January 2026, and Findings 5 and 6 on 30 January 2026. I will issue a short follow-up note after each re-test, and a full re-review before any decision on full deployment. No recommendation will be closed on the strength of a promise; I will close it when I have seen the evidence.
+I will re-test Finding 2 on 19 December 2025, Findings 1, 3 and 4 on 16 January 2025, and Findings 5 and 6 on 30 January 2025. I will issue a short follow-up note after each re-test, and a full re-review before any decision on full deployment. No recommendation will be closed on the strength of a promise; I will close it when I have seen the evidence.
 
 
 # Appendix A — Document control
@@ -238,7 +238,7 @@ Version | 1.0
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
-Next review | June 2026
+Next review | Six months after approval
 Related documents | DPIA; FRIA; AI Governance Framework and Operating Model; Post-Market Monitoring Plan; AI Incident Response Plan; EU AI Act Articles 9–15 Compliance Checklist; AI Risk Register
 
 This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.

@@ -234,7 +234,7 @@ Version | 1.0
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
-Next review | March 2026
+Next review | Six months after approval
 Related documents | Applying the EU AI Act: Four Scenarios; DPIA; FRIA; AI Policy and Acceptable Use Policy; Human Oversight Procedure; AI Transparency Notice; AI Contract Checklist
 
 This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice. The law is stated as I understand it in December 2025; I review this document every three months because the UK position changes quickly.

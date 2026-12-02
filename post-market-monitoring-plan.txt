@@ -158,13 +158,13 @@ To show how I use this plan, here is a fictional worked example. Northbridge Man
 The pilot and the baseline
 Before the pilot, I recorded the baseline from blind re-scoring of past applications: qualified applicants aged 50 and over progressed at 24%, against 37% for applicants under 40; women were falsely rejected at 18% against 9% for men; Black African applicants were selected at 22% against 38% for White British applicants. The vendor had agreed to remove or justify the "recent continuous employment" feature, which was driving much of the age gap. My thresholds for the pilot were: amber if any group gap widened by 5 points from baseline, red if it widened by 10 points; amber if the override rate fell below 2%, red if it hit zero in a month.
 
-Month 1 — January 2026
+Month 1 — January 2025
 82 applications. The age gap narrowed slightly — 50-and-over applicants progressed at 26% against 37% for under-40s — after the feature was removed. The sex gap in false rejections held at 17% against 9%. Overseers overrode 6% of decisions, all with reasons recorded. One candidate challenged a rejection; human review upheld it, and the challenge was answered in 4 working days. No amber thresholds crossed. I recorded the report and the pilot continued.
 
-Month 2 — February 2026
+Month 2 — February 2025
 94 applications. The age gap widened again — 50-and-over applicants progressed at 21% against 38% for under-40s, a 7-point widening from the baseline gap. That crossed my amber threshold. I investigated: the vendor had quietly updated the model to version 2.4 without notifying us, and the new version re-weighted employment history. I suspended use of the new version the same day, reverted to 2.3, and demanded the change evidence and a re-test. The vendor apologised and supplied it. I recorded the incident as a vendor failure and a red threshold for silent model change, and I reported it to the Governance Group.
 
-Month 3 — March 2026
+Month 3 — March 2025
 After the re-test on version 2.4, the age gap was still wider than baseline, so I did not accept the new version. The pilot continued on 2.3, and the age gap settled at 25% against 37%. Overseers overrode 5% of decisions. No new complaints. My recommendation at the end of the pilot: extend the pilot for a further 100 applications on version 2.3, with monthly monitoring continuing, and do not approve full deployment until the vendor can show a version that holds the age gap at or below baseline on our own held-back data. The Governance Group agreed.
 
 What this example shows: monitoring caught two things the pre-launch testing could not — a silent model change, and a fairness gap that moved after launch. Without monthly group monitoring, both would have run for months before anyone noticed. That is the whole point of this plan.
@@ -176,11 +176,11 @@ Appendix A — Monitoring schedule
 The standing schedule for the systems on our inventory. I update this table whenever a system is added, retired, or re-tiered.
 
 System | Tier | Routine monitoring | Next full review | Owner
-HireFlow CV screener (pilot) | High | Monthly | June 2026 | Me, with HR
-ShopAssist retail chatbot | Limited | Quarterly | December 2026 | Me, with Customer Service
-Credit / affordability tool | High | Monthly | June 2026 | Me, with Lending
-Spam / phishing filter | Minimal | Every 6 months | December 2026 | IT Security
-Stock optimiser | Minimal | Every 6 months | December 2026 | Operations
+HireFlow CV screener (pilot) | High | Monthly | Six months after approval | Me, with HR
+ShopAssist retail chatbot | Limited | Quarterly | December 2025 | Me, with Customer Service
+Credit / affordability tool | High | Monthly | Six months after approval | Me, with Lending
+Spam / phishing filter | Minimal | Every 6 months | December 2025 | IT Security
+Stock optimiser | Minimal | Every 6 months | December 2025 | Operations
 
 All systems, owners and dates in this schedule are fictional, for the worked example.
 
@@ -190,5 +190,5 @@ Version | 1.0
 Date | December 2025
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Reviewer | Governance Group
-Next review | June 2026
+Next review | Six months after approval
 Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA; Incident Response Plan

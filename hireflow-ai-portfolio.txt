@@ -3,7 +3,7 @@ HireFlow AI: Govern, Map, Measure, Manage
 
 A complete, real-world worked example of how I govern, map, test and manage a high-risk AI system - from accountability and risk identification through test cases, a test report and a signed go / no-go decision.
 
-By Bunmi Ogundare, Data and AI Governance and Compliance Manager, November 2026
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager, November 2025
 
 Sample system: HireFlow AI - a CV screening tool at Northbridge Manufacturing Ltd (fictional, 840 staff, Leeds and Sheffield). It scores CVs 0-100 for Warehouse Operative roles and recommends interview / hold / reject.
 
@@ -222,7 +222,7 @@ Execution notes
 I ran all tests with Governance and the independent tester on the held-back set; I did not accept vendor results unverified. I reproduced failures before logging them - a defect I cannot reproduce is recorded as an observation, not a finding. I retained test evidence (inputs, outputs, scores by group) with the report for audit.
 
 Test report - the headline hides the harm
-Test report - HireFlow AI v2.3, 18 November 2026 (fictional). Tested by: me, as AI Governance Manager, with an HR partner and an independent tester. Data: 1,200 held-back CVs + 200 edge cases.
+Test report - HireFlow AI v2.3, 18 November 2025 (fictional). Tested by: me, as AI Governance Manager, with an HR partner and an independent tester. Data: 1,200 held-back CVs + 200 edge cases.
 
 - Overall accuracy: 89% (threshold 85%) - PASS
 - Precision / Recall: 91% / 84% - it missed 16% of good candidates - NOTE
@@ -243,12 +243,12 @@ I did not test disability bias because lawful data is not held for all applicant
 Defects logged as risks
 A test failure in governance is not closed like a software bug. I turned each failure into a risk with an owner, a treatment and a re-test, and it stays open until evidence shows it is fixed.
 
-- R-01: Sex bias in false rejections (18% vs 9%) - Owner: Vendor - Due: 2 Dec 2026
-- R-02: Ethnicity selection gap (22% vs 38%) - Owner: Vendor - Due: 2 Dec 2026
-- R-03: Career-gap penalty (71 vs 84) - Owner: Vendor + HR - Due: 9 Dec 2026
-- R-04: Non-UK qualification penalty (-12 points) - Owner: Vendor - Due: 9 Dec 2026
-- R-05: Silent rejects on scanned CVs (3 cases) - Owner: Vendor + System Owner - Due: 9 Dec 2026
-- R-08: Unexplainable rejects (6 of 20) - Owner: Vendor - Due: 16 Dec 2026
+- R-01: Sex bias in false rejections (18% vs 9%) - Owner: Vendor - Due: 2 Dec 2025
+- R-02: Ethnicity selection gap (22% vs 38%) - Owner: Vendor - Due: 2 Dec 2025
+- R-03: Career-gap penalty (71 vs 84) - Owner: Vendor + HR - Due: 9 Dec 2025
+- R-04: Non-UK qualification penalty (-12 points) - Owner: Vendor - Due: 9 Dec 2025
+- R-05: Silent rejects on scanned CVs (3 cases) - Owner: Vendor + System Owner - Due: 9 Dec 2025
+- R-08: Unexplainable rejects (6 of 20) - Owner: Vendor - Due: 16 Dec 2025
 
 What good looks like - Measure
 Metrics and thresholds I chose before testing, tied to Map risks. Results by group, never one overall number alone. Independent, representative, held-back test data - with limits written down. Coverage of fairness, robustness, safety, explainability and human factors. A report someone else could re-run and check.
@@ -280,7 +280,7 @@ My recommendation was a CONDITIONAL NO-GO for full deployment. HireFlow must not
 
 4.4 Go / no-go gate record (fictional)
 - Decision: Conditional no-go - pilot only, one department, full human review of rejects
-- Date / version: 20 November 2026 - HireFlow AI v2.3
+- Date / version: 20 November 2025 - HireFlow AI v2.3
 - Signed: HR Director (Accountable), AI Governance Manager - me (Recommended), Head of Recruitment (Accepted pilot controls), DPO (Advised - DPIA updated)
 - Conditions: Vendor fixes R-01 to R-05 by dates in the risk log; independent re-test of TC-02, TC-03, TC-05, TC-06, TC-07; no expansion beyond pilot without a new gate
 - Dissent recorded: Operations noted delay to hiring targets; accepted given discrimination risk. Dissent is recorded, not erased.

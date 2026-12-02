@@ -3,7 +3,7 @@ Risk Tiering: The 12 Generative AI Risk Areas
 
 One real-world scenario, worked end to end. How a UK retailer tiers, controls, tests and monitors every generative AI risk before it lets a customer assistant go live.
 
-By Bunmi Ogundare, Data and AI Governance and Compliance Manager, November 2026
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager, November 2025
 
 Fictional worked example. Northgate Retail Ltd, ShopAssist AI, all organisations, people, figures and test results in this document are fictional and created for portfolio purposes. This is not work done for a real employer and it is not legal advice.
 

@@ -2,7 +2,7 @@ AI GOVERNANCE PORTFOLIO
 Applying the EU AI Act:
 Four Real-Life Scenarios
 How I classify AI systems, assign provider and deployer duties, and turn Articles 9–15, Article 50 and the GPAI rules into controls, tests and evidence — worked through four realistic cases.
-Bunmi Ogundare  •  December 2026
+Bunmi Ogundare  •  December 2025
 Prepared as part of my AI governance training (Phase 3: Law and regulation, Lessons 22–36).
 
 How to read this document

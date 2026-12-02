@@ -2,7 +2,7 @@ Vendor / Third-Party AI
 Due Diligence Questionnaire
 The questions I send a supplier before my organisation buys, builds on, or deploys their AI
 By Bunmi Ogundare, Data and AI Governance and Compliance Manager
-December 2025  •  Version 1.0  •  Next review: June 2026
+December 2025  •  Version 1.0  •  Next review: six months after approval
 This is portfolio work, not work done for a real employer. All companies, people, products, figures and results in this document are fictional worked examples. Real cases named as references are labelled as such. This document is not legal advice. Where a date or a legal detail matters for a real decision, I check the official source first.
 How I use this questionnaire: I send Part A to the vendor before procurement, before a pilot and before any contract is signed. I do not accept a sales brochure as an answer. Every question needs an answer and, where I ask for it, evidence. I score each section red, amber or green, and I record my recommendation in writing. A vendor that will not answer, or cannot evidence its answers, is itself a finding — and it is usually the most important one.
 Document control
@@ -93,7 +93,7 @@ What I found: I tested the log access in the pilot by reconstructing a past deci
 Part B — Summary and my recommendation
 My recommendation: Proceed with conditions — for a controlled pilot only, not for full deployment.
 My conditions, each with an owner and a date, were:
-Remove or justify with evidence the 'recent continuous employment' feature, then rerun the blind re-scoring on our data. No full deployment until the age gap is within the agreed threshold. Owner: vendor, with me verifying. Date: before pilot end, 23 January 2026.
+Remove or justify with evidence the 'recent continuous employment' feature, then rerun the blind re-scoring on our data. No full deployment until the age gap is within the agreed threshold. Owner: vendor, with me verifying. Date: before pilot end, 23 January 2025.
 Vendor to provide a proper training-content summary and the licence basis for its training data, and the contract to forbid use of our data for training. Owner: vendor. Date: before signature.
 Vendor to provide the declaration of conformity and complete registration before delivery. Owner: vendor. Date: before delivery.
 Balancing assessment to be rewritten to address the length-of-service inference. Owner: me, with the vendor's input. Date: before signature.
@@ -108,7 +108,7 @@ Field | Detail
 Document | Vendor / Third-Party AI Due Diligence Questionnaire
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Version | 1.0 — December 2025
-Next review | June 2026, or sooner if the EU AI Act, UK GDPR or my organisation's AI policy changes
+Next review | Six months after approval, or sooner if the EU AI Act, UK GDPR or my organisation's AI policy changes
 Applies to | Any AI system, tool or service bought, licensed, white-labelled or integrated from a third party, including tools with AI features added by an existing supplier
 Status | Template (Part A) plus completed fictional worked example (Part B)
 
@@ -241,5 +241,5 @@ Section | Rating | Key finding
 
 Field | Detail
 Version | 1.0 — December 2025
-Next review | June 2026
+Next review | Six months after approval
 Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA (all in my portfolio)

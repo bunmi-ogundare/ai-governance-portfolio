@@ -3,7 +3,7 @@ HireFlow AI: Govern, Map, Measure, Manage
 
 A complete, real-world worked example of how I govern, map, test and manage a high-risk AI system - from accountability and risk identification through test cases, a test report and a signed go / no-go decision.
 
-By Bunmi Ogundare, QA and System Test Engineer moving into AI governance and compliance, November 2026
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager, November 2026
 
 Sample system: HireFlow AI - a CV screening tool at Northbridge Manufacturing Ltd (fictional, 840 staff, Leeds and Sheffield). It scores CVs 0-100 for Warehouse Operative roles and recommends interview / hold / reject.
 

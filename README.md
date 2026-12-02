@@ -2,7 +2,7 @@
 
 **Read it as plain text here: [hireflow-ai-portfolio.txt](hireflow-ai-portfolio.txt) — the full portfolio, Govern, Map, Measure and Manage, written out in plain text. The PDF version is also in this repo.**
 
-**By Bunmi Ogundare, QA and System Test Engineer moving into AI governance and compliance**
+**By Bunmi Ogundare, Data and AI Governance and Compliance Manager**
 
 ## What this is
 
@@ -43,11 +43,11 @@ It ends with a traceability chain — risk → metric → test → result → de
 
 ## My background
 
-I am a QA and System Test Engineer. This portfolio shows how I transfer that testing mindset — test strategy, edge cases, traceability and release gates — into AI governance: evaluation plans, risk assessments and obligation-to-control work.
+I am a Data and AI Governance and Compliance Manager, with a background in QA and system testing. This portfolio shows how I transfer that testing mindset — test strategy, edge cases, traceability and release gates — into AI governance: evaluation plans, risk assessments and obligation-to-control work.
 
 ## Second portfolio piece — Risk Tiering: The 12 Generative AI Risk Areas
 
-**Read it as plain text here: [risk-tiering-12-areas.txt](risk-tiering-12-areas.txt) — the full risk tiering portfolio, written out in plain text. The PDF version is also in this repo: `ai-governance-risk-tiering-12-areas.pdf` (20 pages).**
+**Read it as plain text here: [risk-tiering-12-areas.txt](risk-tiering-12-areas.txt) — the full risk tiering portfolio, written out in plain text. The PDF version is also in this repo: `ai-governance-risk-tiering-12-areas.pdf` (19 pages).**
 
 A second fictional worked example, using one real-world scenario throughout: **ShopAssist AI**, a generative AI customer assistant at **Northgate Retail Ltd**, a fictional UK retailer with 120 stores plus an online shop. It answers shoppers' questions, drafts replies for agents to check and send, summarises customer reviews, and helps staff as a copilot.
 

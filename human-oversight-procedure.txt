@@ -194,7 +194,7 @@ Priya also noticed the pattern. This was the third applicant over 50 in the pilo
 1. She flagged the pattern to me the same day, as an escalation under section 9, because the same feature had driven three similar recommendations.
 1. I reviewed the override log and the pilot data that week. I asked TalentScreen for the evidence behind the "recent continuous employment" feature, and for the group's results from their bias testing. Their testing had not included this feature broken down by age.
 1. I suspended the use of that feature for the rest of the pilot, and I required every recommendation in the pilot to be re-checked where the feature had contributed to the score. Four applicants were affected; two were invited to interview who would otherwise have been rejected.
-1. The applicant in this case was interviewed on 2 December 2025 and offered the role. She accepted, and started in January 2026.
+1. The applicant in this case was interviewed on 2 December 2025 and offered the role. She accepted, and started in January 2025.
 
 ## What changed because of this override
 
@@ -232,7 +232,7 @@ Version | 1.0
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
-Next review | June 2026
+Next review | Six months after approval
 Related documents | AI Policy and Acceptable Use Policy; AI Governance Framework and Operating Model; DPIA; FRIA; Post-Market Monitoring Plan; AI Incident Response Plan; EU AI Act Articles 9–15 Compliance Checklist
 
 This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.

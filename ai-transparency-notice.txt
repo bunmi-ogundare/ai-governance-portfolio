@@ -149,7 +149,7 @@ Version | 1.0
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
-Next review | June 2026
+Next review | Six months after approval
 Related documents | AI Policy and Acceptable Use Policy; DPIA; FRIA; Human Oversight Procedure; Post-Market Monitoring Plan; EU AI Act Articles 9–15 Compliance Checklist
 
 This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.

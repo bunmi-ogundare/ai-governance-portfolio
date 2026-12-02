@@ -3,7 +3,7 @@ DATA GOVERNANCE POLICY
 
 A company-ready policy for AI and data generally, with a worked example
 By Bunmi Ogundare, Data and AI Governance and Compliance Manager
-December 2025  |  Version 1.0  |  Next review: June 2026
+December 2025  |  Version 1.0  |  Next review: six months after approval
 
 This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, presented to show how I govern data in practice. It is not work done for a real employer, and it is not legal advice. Where a decision matters for a real system, check the law and the Information Commissioner's guidance, and take advice from your Data Protection Officer.
 
@@ -203,6 +203,6 @@ Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Owner | Data and AI Governance and Compliance Manager
 Approved by | Accountable Director — signature and date on file
-Next review | June 2026
+Next review | Six months after approval
 Applies to | All staff, contractors and vendors handling personal data, and all AI systems
 Related documents | AI Policy and Acceptable Use; AI Use Case Intake Form; AI Inventory Record; DPIA template; AI Governance Framework and Operating Model

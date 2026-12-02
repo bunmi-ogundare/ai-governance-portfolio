@@ -133,7 +133,7 @@ Version | 1.0
 Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
-Next review | June 2026
+Next review | Six months after approval
 Related documents | DPIA; FRIA; AI Inventory Record; Vendor AI Due Diligence Questionnaire; AI Contract Checklist; Post-Market Monitoring Plan; AI Incident Response Plan
 
 This document is portfolio work. All organisations, people and figures in it are fictional. It is not work done for a real employer, and it is not legal advice.

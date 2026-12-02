@@ -1,7 +1,7 @@
 Fundamental Rights Impact Assessment (FRIA)
 EU AI Act, Article 27 — a company-ready template, with a completed worked example
 By Bunmi Ogundare, Data and AI Governance and Compliance Manager
-December 2025  |  Version 1.0  |  Next review: June 2026
+December 2025  |  Version 1.0  |  Next review: six months after approval
 
 This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, prepared to show how I carry out a fundamental rights impact assessment. It is not work done for a real employer, and it is not legal advice. Where I refer to a real case or a real law, I say so, and I keep the real reference separate from the fictional worked example.
 
@@ -15,7 +15,7 @@ EU AI Act, Article 27 — a company-ready template, with a completed worked exam
 
 By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 
-December 2025  |  Version 1.0  |  Next review: June 2026
+December 2025  |  Version 1.0  |  Next review: six months after approval
 
 This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, prepared to show how I carry out a fundamental rights impact assessment. It is not work done for a real employer, and it is not legal advice. Where I refer to a real case or a real law, I say so, and I keep the real reference separate from the fictional worked example.
 
@@ -227,7 +227,7 @@ Provider | HireFlow Ltd (fictional) — vendor-supplied tool, version 2.3
 Version | 1.0
 Date started | 3 November 2025
 Date completed | 8 December 2025
-Next review date | 8 March 2026, or after the first 100 applications — whichever comes first
+Next review date | 8 March 2025, or after the first 100 applications — whichever comes first
 Related documents | AI inventory record AI-001; AI use case intake form IF-2025-014; initial risk assessment RA-2025-007; DPIA DPIA-HF-2025-01 (decision: proceed with conditions, pilot only)
 Article 27 basis | Voluntary — this is a high-risk employment system under Annex III. Article 27 as written compels a FRIA for public bodies, private entities providing public services, and deployers of the Annex III credit and insurance systems. Northbridge is a private employer, so Article 27 does not strictly compel this assessment. I carried it out anyway, and I record that honestly, because a high-risk system that decides who gets a job affects fundamental rights whether or not the Article 27 limb applies — and because our German hiring brings the AI Act into scope for the deployment. If a regulator or a court asks what I did about fundamental rights before launch, this document is my answer.
 
@@ -348,7 +348,7 @@ Data and AI Governance and Compliance Manager (author) | Bunmi Ogundare | 8 Dece
 Data Protection Officer | DPO (fictional) | 8 December 2025
 Accountable director | Director (fictional) | 8 December 2025
 
-Review triggers — worked example: I will reopen this FRIA after the first 100 applications; if the vendor changes the model or adds a feature; if a new data item is added; if fairness testing shows a new gap; if an appeal or complaint reveals a problem; if the law or regulator guidance changes; or on the next scheduled review, 8 March 2026, whichever comes first.
+Review triggers — worked example: I will reopen this FRIA after the first 100 applications; if the vendor changes the model or adds a feature; if a new data item is added; if fairness testing shows a new gap; if an appeal or complaint reveals a problem; if the law or regulator guidance changes; or on the next scheduled review, 8 March 2025, whichever comes first.
 
 What I would say about this document in an interview
 

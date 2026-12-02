@@ -1,7 +1,7 @@
 AI Governance Framework and Operating Model
 How I govern artificial intelligence in an organisation —
 from first proposal to retirement
-Bunmi Ogundare, Data and AI Compliance Manager
+Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025
 
 This is portfolio work, not work done for a real employer. All organisations, people, systems and figures in this document are fictional worked examples, created to show how I apply AI governance in practice. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first.
@@ -95,7 +95,7 @@ Appendix B — Document control
 I review this framework at least once a year, and immediately after a serious incident or a material change in the law. Suggestions for improving it are welcome from anyone in the organisation — governance that only the governance team can change is governance that will not survive contact with the real business.
 Role | Owns | Must never do
 Board / accountable executive | Overall accountability for AI risk; approves the framework, risk appetite and any high-risk deployment | Delegate accountability away, or approve a system without seeing its risk assessment
-Data and AI Compliance Manager (me) | Runs the framework day to day; intake, tiering, assessments, registers, reporting | Approve a system I assessed alone — a second person signs off high-risk decisions
+Data and AI Governance and Compliance Manager (me) | Runs the framework day to day; intake, tiering, assessments, registers, reporting | Approve a system I assessed alone — a second person signs off high-risk decisions
 Data Protection Officer (DPO) | Data protection advice; consulted on every DPIA; independent challenge | Be overruled silently — disagreement is recorded
 HR / people lead | Employment AI: fairness testing, candidate and worker rights, reasonable adjustments | Let a vendor's fairness claim replace testing on our own people
 IT and information security | Security, access control, vendor integration, logging and incident response | Connect an AI tool to live data without a security review
@@ -104,7 +104,7 @@ Procurement / commercial | Vendor due diligence, contracts, change notification 
 All staff | Use approved AI only, as instructed; report problems and near-misses | Paste personal or confidential data into an unapproved AI tool
 
 Decision | Who decides | Record
-Tiering of a new system | Data and AI Compliance Manager | Intake form, tiering record
+Tiering of a new system | Data and AI Governance and Compliance Manager | Intake form, tiering record
 Limited / minimal risk go-live | AI Governance Group | Meeting minute
 High-risk conditional go-live | AI Governance Group, second sign-off | Assessment + conditions log
 High residual risk / above appetite | Board / accountable executive | Board minute
@@ -124,7 +124,7 @@ Stage | What happens | Gate
 9. Review | Scheduled review (high-risk at least every 6 months); re-tier on any change of use, data or vendor | Review record
 10. Retire | Data deleted or archived per retention rules; users and affected people told; register closed | Retirement record
 
-Activity | Board / executive | Data and AI Compliance Manager | DPO | Business / system owner | IT / security | HR
+Activity | Board / executive | Data and AI Governance and Compliance Manager | DPO | Business / system owner | IT / security | HR
 Approve framework and risk appetite | A | R | C | I | I | I
 Intake and tiering | I | A / R | C | R | C | C
 DPIA | I | R | A / C | R | C | C
@@ -138,7 +138,7 @@ Training and literacy | I | A / R | C | R | I | R
 
 Field | Detail
 Title | AI Governance Framework and Operating Model
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Version | 1.0
 Date | December 2025
 Next review | June 2026

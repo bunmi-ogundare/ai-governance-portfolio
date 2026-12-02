@@ -2,7 +2,7 @@ AI Incident Response Plan
 
 What I do when an AI system goes wrong — quickly, in the right order, with a record
 
-Bunmi Ogundare, Data and AI Compliance Manager
+Bunmi Ogundare, Data and AI Governance and Compliance Manager
 
 December 2025
 
@@ -101,7 +101,7 @@ Severity is about harm to people, not embarrassment to us. A small incident affe
 An incident is not a one-person job, and it is not a meeting that waits for everyone to be free. I keep the team small, the roles clear, and the authority to stop a system in one person's hands. For a minor incident, the team may be two people. For a critical incident, it is everyone in the table below.
 
 Role | What I expect them to do
-Incident lead — Data and AI Compliance Manager (me) | Own the response; assign severity; decide containment; keep the log; notify the Governance Group and the DPO; decide when the incident is closed.
+Incident lead — Data and AI Governance and Compliance Manager (me) | Own the response; assign severity; decide containment; keep the log; notify the Governance Group and the DPO; decide when the incident is closed.
 System owner | Provide the facts about the system and its data; carry out containment actions; supply logs and test evidence; implement the fix.
 Human overseers / frontline staff | Report what they saw, in their own words, without filtering; stop using the system if told to; help identify who was affected.
 Data Protection Officer | Advised on every data incident and every DPIA-related decision; decides, with me, whether the ICO must be notified; reviews the wording of any notice to affected people.
@@ -284,7 +284,7 @@ Appendix B — Contact and escalation table
 Fill in the names and contact details for your organisation. I keep this table up to date and I test it — I do not want to discover during an incident that a phone number is out of date.
 
 Role | Name | Phone / email | When to contact
-Incident lead (Data and AI Compliance Manager) | ________________________ | ________________________ | Every incident, immediately
+Incident lead (Data and AI Governance and Compliance Manager) | ________________________ | ________________________ | Every incident, immediately
 System owner | ________________________ | ________________________ | Every incident, immediately
 Data Protection Officer | ________________________ | ________________________ | Every data incident; every S1/S2 incident
 Governance Group chair / accountable executive | ________________________ | ________________________ | S1/S2, same day; restart approval
@@ -300,7 +300,7 @@ Appendix C — Document control
 Field | Detail
 Version | 1.0
 Date | December 2025
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Reviewer | Governance Group
 Next review | June 2026
 Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA; Post-Market Monitoring Plan; AI Policy and Acceptable Use

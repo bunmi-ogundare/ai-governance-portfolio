@@ -2,7 +2,7 @@
 
 Assessing the impact of an AI system on people, on the organisation, and on society — ISO/IEC 42005 style
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this assessment because a DPIA asks whether we may use personal data, and a FRIA asks whether fundamental rights are affected. Neither of those, on its own, asks the wider question: what does this system do to the people it touches, to the organisation that runs it, and to the society around it? That is what an AI impact assessment is for. It is the broadest of the three assessments, and the one I use when a system is new, high risk, or likely to change how people are treated at scale.
@@ -224,12 +224,12 @@ The system runs on the vendor's cloud infrastructure. The vendor could not give 
 
 
 Impact | Mitigation | Owner | Due date | Evidence it worked
-Age, sex and ethnicity gaps | Remove the "recent continuous employment" feature; re-run blind re-scoring by group before any further use | Data and AI Compliance Manager (me) | 12 Dec 2025 | Re-scored group outcomes; gaps closed or pilot stops
+Age, sex and ethnicity gaps | Remove the "recent continuous employment" feature; re-run blind re-scoring by group before any further use | Data and AI Governance and Compliance Manager (me) | 12 Dec 2025 | Re-scored group outcomes; gaps closed or pilot stops
 Wrong decisions | Human review of every recommendation; covering letters passed to the system and seen by the overseer | Recruitment Manager | 28 Nov 2025 | Override log; re-checked decisions
 No appeal route | Appeal route in every rejection letter; human re-review within 5 working days | Recruitment Manager | 28 Nov 2025 | Letters checked; appeal log
-Silent model change | Contract clause requiring 30 days' notice of model changes; monitoring plan with weekly group checks during a pilot | Data and AI Compliance Manager (me) | 12 Dec 2025 | Signed contract amendment; monitoring reports
-Vendor testing gaps | Vendor to provide group-level results, not a single accuracy figure, before any renewal | Data and AI Compliance Manager (me) | 12 Dec 2025 | Vendor evidence pack received and checked
-Staff judgement eroding | Oversight procedure: case before score; blind samples; override rate measured monthly | Data and AI Compliance Manager (me) | 28 Nov 2025 | Blind-sample agreement rate; override rate 5–20%
+Silent model change | Contract clause requiring 30 days' notice of model changes; monitoring plan with weekly group checks during a pilot | Data and AI Governance and Compliance Manager (me) | 12 Dec 2025 | Signed contract amendment; monitoring reports
+Vendor testing gaps | Vendor to provide group-level results, not a single accuracy figure, before any renewal | Data and AI Governance and Compliance Manager (me) | 12 Dec 2025 | Vendor evidence pack received and checked
+Staff judgement eroding | Oversight procedure: case before score; blind samples; override rate measured monthly | Data and AI Governance and Compliance Manager (me) | 28 Nov 2025 | Blind-sample agreement rate; override rate 5–20%
 Dependency on vendor | Exit plan: export of all data and logs; no auto-renewal without a governance review | System Owner | 16 Jan 2026 | Exit plan tested on a sample export
 
 I rejected two mitigations and recorded why. First, I rejected lowering the shortlist threshold for older applicants — it would have hidden the gap rather than fixing it, and it would have been positive discrimination without a lawful basis. Second, I rejected asking the vendor to "tune" the model without showing me the evidence — tuning without evidence is how the gap was created in the first place.
@@ -262,7 +262,7 @@ Decision: PROCEED WITH CONDITIONS — controlled pilot of 100 applications only.
 
 Review triggers: any model change; any complaint or appeal that suggests a pattern; any weekly check showing a group gap above the threshold; a change in the law; or the scheduled review on 12 December 2025, whichever comes first. On that date I re-checked the pilot and extended it rather than approving full deployment, because the fairness gaps had narrowed but not closed. That decision is recorded in the DPIA and the FRIA for this system, and in the audit report.
 
-Signed: Bunmi Ogundare, Data and AI Compliance Manager — 28 November 2025.
+Signed: Bunmi Ogundare, Data and AI Governance and Compliance Manager — 28 November 2025.
 
 
 # Appendix A — Document control
@@ -271,7 +271,7 @@ Signed: Bunmi Ogundare, Data and AI Compliance Manager — 28 November 2025.
 Field | Detail
 Document | AI Impact Assessment
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | June 2026

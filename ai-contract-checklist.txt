@@ -1,7 +1,7 @@
 AI Contract Checklist
 Clauses that must be in a vendor AI contract —
 and how I check them before I sign
-Bunmi Ogundare, Data and AI Compliance Manager
+Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025
 
 This is portfolio work, not work done for a real employer. All organisations, people, systems and figures in this document are fictional worked examples, created to show how I apply AI governance in practice. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first — and have a qualified lawyer review the contract before it is signed.
@@ -160,7 +160,7 @@ I review this checklist at least once a year, and immediately after a material c
 24 | Governing law and dispute | Governing law and forum we can actually use; no clause that forces us abroad for a small dispute | Should have
 
 Field | Detail
-Checked by | Bunmi Ogundare, Data and AI Compliance Manager
+Checked by | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Vendor / system | 
 Risk tier | 
@@ -170,7 +170,7 @@ Review date |
 
 Field | Detail
 Title | AI Contract Checklist
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Version | 1.0
 Date | December 2025
 Next review | June 2026

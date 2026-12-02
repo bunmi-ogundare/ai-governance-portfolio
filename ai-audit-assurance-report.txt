@@ -2,7 +2,7 @@
 
 An independent-style review of an AI system and its governance — EU AI Act Articles 9–15, UK GDPR and the organisation's own framework
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this report template because a governance framework is only as good as the evidence that it is actually working. An assurance review is how I test that: I pick a system, I look at the documents, I re-run the checks myself, I talk to the people doing the work, and I write down plainly what I found — including what is not working. A review that finds nothing is a review that did not look hard enough.
@@ -96,7 +96,7 @@ Use | Shortlisting applications for warehouse and production roles; controlled p
 Period covered | 3 November – 12 December 2025
 Standard | EU AI Act Articles 9–15; UK GDPR Articles 22A–22D; Northbridge AI Policy and Acceptable Use Policy; AI Governance Framework and Operating Model
 Requested by | Accountable Director, Northbridge Manufacturing
-Reviewer | Bunmi Ogundare, Data and AI Compliance Manager
+Reviewer | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Report date | 15 December 2025
 Independence note | I designed the pilot's governance arrangements (DPIA, FRIA, monitoring plan). To keep this review honest I re-ran all tests from the raw application data, blind re-scored a sample of 20 applications myself, and had my findings reviewed by the DPO before issue.
 
@@ -110,11 +110,11 @@ I reviewed the DPIA, FRIA, initial risk assessment, vendor due diligence questio
 
 
 No. | Finding | Severity | Owner | Due
-1 | Age gap in outcomes not detected by the vendor's testing | High | Data and AI Compliance Manager | 16 January 2026
+1 | Age gap in outcomes not detected by the vendor's testing | High | Data and AI Governance and Compliance Manager | 16 January 2026
 2 | Silent vendor model change (v2.3 to v2.4) with no notification | Critical | System Owner | 19 December 2025
 3 | Covering letters not passed to the system | High | System Owner | 16 January 2026
 4 | No evidence for the 'recent continuous employment' feature | High | Vendor (via System Owner) | 16 January 2026
-5 | Override log reviewed, but no action taken on the pattern | Medium | Data and AI Compliance Manager | 30 January 2026
+5 | Override log reviewed, but no action taken on the pattern | Medium | Data and AI Governance and Compliance Manager | 30 January 2026
 6 | Training-data licence evidence not provided by the vendor | Medium | System Owner | 30 January 2026
 7 | Applicant notice tested and understood, but appeal route not in the first letter | Low | System Owner | 13 February 2026
 
@@ -127,7 +127,7 @@ Risk: Risk: Qualified older applicants are being rejected for reasons that have 
 
 Recommendation: Recommendation: I will re-run blind re-scoring on the full pilot sample by age, sex and ethnicity before any decision on full deployment, and I will require the vendor to provide group results for every protected characteristic it holds, or to confirm in writing that it does not hold the data and why.
 
-Owner and due date: Owner: Data and AI Compliance Manager. Due: 16 January 2026.
+Owner and due date: Owner: Data and AI Governance and Compliance Manager. Due: 16 January 2026.
 
 Management response: The system owner accepted the recommendation and agreed that no full-deployment decision will be taken until the re-scoring is complete.
 
@@ -179,7 +179,7 @@ Risk: Risk: An override log that nobody acts on is a record of problems, not a c
 
 Recommendation: Recommendation: I will add a monthly pattern check to the monitoring plan: any reason appearing three times, or any group appearing in more than a quarter of overrides, is escalated to the AI Governance Group the same month.
 
-Owner and due date: Owner: Data and AI Compliance Manager. Due: 30 January 2026.
+Owner and due date: Owner: Data and AI Governance and Compliance Manager. Due: 30 January 2026.
 
 Management response: The system owner accepted the recommendation.
 
@@ -235,7 +235,7 @@ I will re-test Finding 2 on 19 December 2025, Findings 1, 3 and 4 on 16 January 
 Field | Detail
 Document | AI Audit / Assurance Report
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | June 2026

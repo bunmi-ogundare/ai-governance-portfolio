@@ -1,6 +1,6 @@
 AI Inventory Record
 The single register of every AI system in use — what it does, who it affects, what tier it sits in, and who is accountable for it.
-Bunmi Ogundare — Data and AI Compliance Manager
+Bunmi Ogundare — Data and AI Governance and Compliance Manager
 December 2025  •  Version 1.0
 Document control
 Field | Detail

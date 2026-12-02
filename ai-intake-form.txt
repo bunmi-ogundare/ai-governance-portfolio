@@ -1,7 +1,7 @@
 AI Use Case Intake Form
 A governance gate for every new AI use — before procurement, before pilot, before go-live.
  | 
-Author | Bunmi Ogundare — Data and AI Compliance Manager
+Author | Bunmi Ogundare — Data and AI Governance and Compliance Manager
 Date | December 2025
 Version | 1.0
 Status | Portfolio template — ready for company adoption

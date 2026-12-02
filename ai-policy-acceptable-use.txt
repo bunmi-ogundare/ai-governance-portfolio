@@ -1,7 +1,7 @@
 AI Policy and Acceptable Use Policy
 What staff may and may not do with artificial intelligence — and how new AI use is approved
 By Bunmi Ogundare
-Data and AI Compliance Manager
+Data and AI Governance and Compliance Manager
 December 2025
 
 
@@ -21,9 +21,9 @@ Version | 1.0
 
 Date | December 2025
 
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 
-Owner | Data and AI Compliance Manager
+Owner | Data and AI Governance and Compliance Manager
 
 Approved by | [Accountable Director — name and date on adoption]
 
@@ -69,7 +69,7 @@ If you are unsure whether something counts as AI, treat it as if it does and ask
 
 This policy applies to everyone who works for us or on our behalf: all employees, contractors, agency workers, volunteers and secondees, at every level, including senior managers and directors. No one is exempt because of seniority — in fact, the more senior the person, the more important it is that they follow it, because their use sets the example.
 
-My role as Data and AI Compliance Manager is to own this policy, keep the approved-tools list up to date, run the intake process for new AI uses, and advise staff. But responsibility for following it sits with each individual. Your line manager is responsible for making sure your team knows the policy and has had the training.
+My role as Data and AI Governance and Compliance Manager is to own this policy, keep the approved-tools list up to date, run the intake process for new AI uses, and advise staff. But responsibility for following it sits with each individual. Your line manager is responsible for making sure your team knows the policy and has had the training.
 
 
 4. Approved and unapproved AI tools
@@ -191,7 +191,7 @@ Step | What happens | Who
 
 1. Propose | Requester completes the AI Use Case Intake Form: purpose, people affected, data, vendor/model, expected benefit. | Requester
 
-2. Classify | I classify the use (prohibited / high / limited / minimal), check the DPIA trigger, and record the reasoning. | Data and AI Compliance Manager
+2. Classify | I classify the use (prohibited / high / limited / minimal), check the DPIA trigger, and record the reasoning. | Data and AI Governance and Compliance Manager
 
 3. Assess | Initial Risk Assessment, and a DPIA/FRIA where required. Vendor due diligence where a supplier is involved. | Compliance Manager with requester and DPO
 

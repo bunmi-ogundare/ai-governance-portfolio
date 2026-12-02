@@ -2,7 +2,7 @@
 
 What to tell people when AI is used on them — EU AI Act Articles 13 and 50; UK GDPR Articles 22A–22D
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this notice template because transparency is where AI governance meets a real person. A candidate, a customer or a tenant does not care about our risk register. They care about one thing: was a machine involved in a decision about me, what did it do, and can I challenge it? If we cannot answer those three questions in plain language, we are not ready to use the system.
@@ -70,7 +70,7 @@ If you are not happy with how we handled your request, you can complain to [inte
 
 ### 7. Where to get more information
 
-Our privacy notice explains how we handle your personal data: [link or location]. If you want more detail about how this system works, email [email address] and ask for [the data protection officer / the Data and AI Compliance Manager]. We will answer within [number] working days.
+Our privacy notice explains how we handle your personal data: [link or location]. If you want more detail about how this system works, email [email address] and ask for [the data protection officer / the Data and AI Governance and Compliance Manager]. We will answer within [number] working days.
 
 
 ## Drafter's checklist — before this notice goes live
@@ -146,7 +146,7 @@ Why I wrote it this way. Credit is a high-risk use under the EU AI Act, and the 
 Field | Detail
 Document | AI Transparency Notice
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | June 2026

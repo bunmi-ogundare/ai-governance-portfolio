@@ -2,7 +2,7 @@
 DATA GOVERNANCE POLICY
 
 A company-ready policy for AI and data generally, with a worked example
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0  |  Next review: June 2026
 
 This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, presented to show how I govern data in practice. It is not work done for a real employer, and it is not legal advice. Where a decision matters for a real system, check the law and the Information Commissioner's guidance, and take advice from your Data Protection Officer.
@@ -140,7 +140,7 @@ Transfers outside the UK are checked before they happen. I record where data is 
 Role | Responsibilities under this policy
 Accountable director | Owns this policy; signs off high-risk processing; owns residual risk.
 Data Protection Officer (DPO) | Advises on lawful basis, DPIAs and breaches; must be consulted on DPIAs; is the contact for the ICO.
-Data and AI Compliance Manager (me) | Applies this policy day to day; approves training data; maintains the inventory; tests deletion and access.
+Data and AI Governance and Compliance Manager (me) | Applies this policy day to day; approves training data; maintains the inventory; tests deletion and access.
 Data owner (named per dataset) | Accountable for a dataset's provenance, quality, retention and deletion.
 System owner (named per AI system) | Accountable for the system's data, controls and review dates.
 All staff and contractors | Follow this policy; report breaches immediately; do not paste personal data into unapproved AI tools.
@@ -199,9 +199,9 @@ DOCUMENT CONTROL
 
 Field | Detail
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
-Owner | Data and AI Compliance Manager
+Owner | Data and AI Governance and Compliance Manager
 Approved by | Accountable Director — signature and date on file
 Next review | June 2026
 Applies to | All staff, contractors and vendors handling personal data, and all AI systems

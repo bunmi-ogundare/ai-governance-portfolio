@@ -1,6 +1,6 @@
 Data Protection Impact Assessment (DPIA)
 A company-ready template, with a completed worked example
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0  |  Next review: June 2026
 This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, presented to show how I carry out a data protection impact assessment. It is not work done for a real employer, and it is not legal advice. Where a decision matters for a real system, check the law and the Information Commissioner's guidance, and take advice from your Data Protection Officer.
 How I use this document: Part A is the blank template I use for any new AI system or high-risk processing. Part B is the same template completed for a fictional CV-screening system, so a reader can see what good looks like — including the parts where I said no, or not yet.
@@ -127,7 +127,7 @@ If an interviewer asks me about a DPIA, I talk through this one. I start with th
 Field | Entry
 System / project name | 
 System owner | 
-DPIA author | Bunmi Ogundare, Data and AI Compliance Manager
+DPIA author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Data Protection Officer consulted | Name and date
 Version | 1.0
 Date started | 
@@ -153,14 +153,14 @@ Risk ID | Inherent score | Controls applied | Residual score | Acceptable?
  |  |  |  | 
 Role | Name | Signature | Date
 System owner |  |  | 
-Data and AI Compliance Manager (author) | Bunmi Ogundare |  | 
+Data and AI Governance and Compliance Manager (author) | Bunmi Ogundare |  | 
 Data Protection Officer |  |  | 
 Accountable director |  |  | 
 Field | Entry
 System / project name | HireFlow AI CV screener — pilot
 Organisation | Northbridge Manufacturing Ltd (fictional), 840 staff
 System owner | Head of Recruitment (fictional)
-DPIA author | Bunmi Ogundare, Data and AI Compliance Manager
+DPIA author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Data Protection Officer consulted | DPO (fictional), consulted 14 November 2025; advice recorded in Section 7
 Version | 1.0
 Date started | 3 November 2025
@@ -197,6 +197,6 @@ R-06 | 8 | Contract amended; deletion confirmed | 4 | Yes
 R-07 | 12 | Fields reduced; prediction switched off | 6 | Yes
 Role | Name | Date
 System owner | Head of Recruitment (fictional) | 8 December 2025
-Data and AI Compliance Manager (author) | Bunmi Ogundare | 8 December 2025
+Data and AI Governance and Compliance Manager (author) | Bunmi Ogundare | 8 December 2025
 Data Protection Officer | DPO (fictional) | 8 December 2025
 Accountable director | Operations Director (fictional) | 8 December 2025

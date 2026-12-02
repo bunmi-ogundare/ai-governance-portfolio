@@ -2,7 +2,7 @@
 
 Articles 9–15 — the requirements for high-risk AI systems
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this checklist because Articles 9 to 15 of the EU AI Act are where the law stops being principles and starts being work. Each article sets a duty for the provider of a high-risk AI system — risk management, data governance, technical documentation, record-keeping, transparency, human oversight, and accuracy, robustness and cybersecurity — and each duty has to be evidenced, not just claimed. This checklist turns those seven articles into questions I can answer with a yes, a partial or a no, and for every question it says what evidence I expect to see. If I cannot point to the evidence, the answer is not "met".
@@ -27,7 +27,7 @@ The statuses I use are:
 - Not applicable — the requirement does not apply to this system, with a reason recorded. I use this rarely, and I always write the reason down, because "not applicable" is the easiest box to tick and the hardest to defend.
 A system is ready to go live when every check is Met or Not applicable, or when any Partial items are low-risk, have a dated fix, and have been accepted in writing by the accountable executive. A single Not met on a high-risk system is a stop. I do not work around it.
 
-Who completes it matters. I complete it as Data and AI Compliance Manager, with the system owner and the provider's evidence in front of me. The provider supplies their documentation; I test it. A vendor summary that says "no bias found" is not evidence — I want the group results, the test method and the date it was run.
+Who completes it matters. I complete it as Data and AI Governance and Compliance Manager, with the system owner and the provider's evidence in front of me. The provider supplies their documentation; I test it. A vendor summary that says "no bias found" is not evidence — I want the group results, the test method and the date it was run.
 
 
 ## Article 9 — Risk management system
@@ -158,7 +158,7 @@ My decision rule: a system may go live only when every check is Met or Not appli
 Field | Detail
 System | 
 Version assessed | 
-Assessed by | Data and AI Compliance Manager
+Assessed by | Data and AI Governance and Compliance Manager
 Date assessed | 
 Decision | Go live  /  Go live with conditions  /  Do not go live  /  Pause
 Conditions (if any) | 
@@ -173,7 +173,7 @@ This worked example is fictional. Northbridge Manufacturing Ltd is a fictional c
 
 ## The system and the assessment
 
-Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year. In November 2025 it began a controlled pilot of HireFlow, a CV screening system, to shortlist applications for warehouse and production roles. HireFlow is high risk under the EU AI Act: recruitment and selection is an Annex III category, so Articles 9 to 15 apply in full. I completed this checklist as the Data and AI Compliance Manager on 28 November 2025, before the pilot began, using the vendor's documentation, the pilot plan, and my own testing.
+Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year. In November 2025 it began a controlled pilot of HireFlow, a CV screening system, to shortlist applications for warehouse and production roles. HireFlow is high risk under the EU AI Act: recruitment and selection is an Annex III category, so Articles 9 to 15 apply in full. I completed this checklist as the Data and AI Governance and Compliance Manager on 28 November 2025, before the pilot began, using the vendor's documentation, the pilot plan, and my own testing.
 
 
 ## What passed
@@ -223,7 +223,7 @@ The decision on 28 November 2025 was: go live with conditions, for a controlled 
 Field | Detail
 Document | EU AI Act Compliance Checklist — Articles 9–15
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | June 2026

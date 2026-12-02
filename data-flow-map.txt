@@ -2,7 +2,7 @@
 
 Following personal data through an AI system, end to end
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this document because you cannot govern data you cannot see. Every AI system I am responsible for gets a data flow map before it goes live: one page-by-page account of where personal data comes from, where it goes, who touches it, how long it is kept, and where it is deleted. If I cannot draw the map, the system is not ready — something in the chain is unknown, and unknown data flows are where breaches, unlawful sharing and silent model training hide.
@@ -130,7 +130,7 @@ All five gaps were recorded in the DPIA and the FRIA for this system, and in my 
 Field | Detail
 Document | Data Flow Map
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | June 2026

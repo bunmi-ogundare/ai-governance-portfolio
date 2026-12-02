@@ -1,13 +1,13 @@
 Initial Risk Assessment — AI Systems
 A company-ready template with a completed fictional worked example
-Bunmi Ogundare — Data and AI Compliance Manager
+Bunmi Ogundare — Data and AI Governance and Compliance Manager
 December 2025  •  Version 1.0
 I designed this template so that any organisation can assess an AI system before it is deployed — and so that the assessment itself is evidence: dated, owned, scored and signed. Part A is the blank template. Part B is the same template completed for a fictional CV-screening system, so you can see what good looks like before you fill it in yourself.
 Document control
 Document title | Initial Risk Assessment — AI Systems
 Version | 1.0
 Date issued | December 2025
-Author | Bunmi Ogundare — Data and AI Compliance Manager
+Author | Bunmi Ogundare — Data and AI Governance and Compliance Manager
 Status | Final — version 1.0
 Next review date | 8 March 2026 (or sooner if any review trigger in Section A10 / B9 is met)
 Reviewer | Accountable Executive (named in the sign-off, Section A11)

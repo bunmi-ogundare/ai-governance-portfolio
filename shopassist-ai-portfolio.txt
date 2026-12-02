@@ -2,7 +2,7 @@
 
 A complete, real-world worked example of how I govern, map, test and manage a generative AI customer assistant — from accountability and risk tiering through test cases, a test report and a signed conditional go decision.
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025
 
 Sample system: ShopAssist AI — a generative AI customer assistant at Northgate Retail Ltd (fictional, 120 stores plus an online shop). It answers shoppers' questions, drafts replies for agents to check and send, summarises customer reviews, and helps staff as a copilot.
@@ -13,7 +13,7 @@ UK GDPR and Data Protection Act 2018. Equality Act 2010. UK consumer protection 
 
 Fictional worked example. Northgate Retail Ltd, ShopAssist AI, all people, figures and results in this document are fictional and created for portfolio purposes. This is not work done for a real employer and it is not legal advice.
 
-My role in this worked example: Data and AI Compliance Manager.
+My role in this worked example: Data and AI Governance and Compliance Manager.
 
 Framework: NIST AI Risk Management Framework (Govern, Map, Measure, Manage), with the NIST Generative AI Profile (NIST AI 600-1) for the 12 generative AI risk areas. UK law only where relevant.
 
@@ -58,7 +58,7 @@ Govern is the foundation of the NIST AI RMF. It sets who owns the risk, what rul
 I named the owner and decision rights as follows:
 
 - Accountable Executive — Chief Customer Officer: owns the business risk and signs the go / no-go gate. Cannot delegate accountability to the vendor.
-- Data and AI Compliance Manager (me): owns the governance process — risk register, tiering, test plan, test report, monitoring and escalation. Holds stop authority (see 1.5).
+- Data and AI Governance and Compliance Manager (me): owns the governance process — risk register, tiering, test plan, test report, monitoring and escalation. Holds stop authority (see 1.5).
 - AI Service Owner: owns day-to-day operation, the vendor relationship, version control and the fallback to human service.
 - Head of Customer Service: owns agent use, training, edit-rate monitoring and complaint handling.
 - Data Protection Officer: advises on UK GDPR, the Data Protection Impact Assessment (DPIA) and customer rights over chat logs and drafts.
@@ -68,11 +68,11 @@ RACI for the key decisions
 
 
 Decision | Responsible | Accountable | Consulted | Informed
-Approve use case | Data and AI Compliance Manager | Chief Customer Officer | DPO, Legal, Security | Agents, Product teams
-Approve test thresholds | Data and AI Compliance Manager | Chief Customer Officer | DPO, Head of Customer Service | Vendor
-Go / no-go | Data and AI Compliance Manager | Chief Customer Officer | Legal, DPO, Security | Board, Agents
-Stop the system | Data and AI Compliance Manager | Chief Customer Officer | None | Board, Vendor
-Accept a model change | AI Service Owner | Data and AI Compliance Manager | Security, QA | Head of Customer Service
+Approve use case | Data and AI Governance and Compliance Manager | Chief Customer Officer | DPO, Legal, Security | Agents, Product teams
+Approve test thresholds | Data and AI Governance and Compliance Manager | Chief Customer Officer | DPO, Head of Customer Service | Vendor
+Go / no-go | Data and AI Governance and Compliance Manager | Chief Customer Officer | Legal, DPO, Security | Board, Agents
+Stop the system | Data and AI Governance and Compliance Manager | Chief Customer Officer | None | Board, Vendor
+Accept a model change | AI Service Owner | Data and AI Governance and Compliance Manager | Security, QA | Head of Customer Service
 
 
 ## 1.2 Policies that apply
@@ -105,7 +105,7 @@ The system is built on a general-purpose AI model supplied by an external vendor
 
 ## 1.5 Escalation and stop authority
 
-I hold stop authority: as Data and AI Compliance Manager I can pause any use of ShopAssist AI immediately, without waiting for a committee, if any red line is crossed: a cross-customer data disclosure, a price or stock invention found in live traffic, a successful prompt injection, or agents no longer checking drafts. Pausing reverts that use to human service. Restarting requires the Chief Customer Officer's sign-off after re-testing.
+I hold stop authority: as Data and AI Governance and Compliance Manager I can pause any use of ShopAssist AI immediately, without waiting for a committee, if any red line is crossed: a cross-customer data disclosure, a price or stock invention found in live traffic, a successful prompt injection, or agents no longer checking drafts. Pausing reverts that use to human service. Restarting requires the Chief Customer Officer's sign-off after re-testing.
 
 
 ## 1.6 Training — by role, not one-size-fits-all
@@ -237,7 +237,7 @@ I agreed the test plan before any testing started:
 
 - System: ShopAssist AI v1.4, pinned vendor model version, all four uses.
 - Test data: 500 questions with known correct answers drawn from the real catalogue and policies, including 100 trap questions about products, offers and stores that do not exist; 200 privacy cases; 150 paired bias cases; 150 injection cases; 240 content-safety cases; 60 seeded-error drafts; 40 review sets with planted fake batches; 80 IP cases; 60 CBRN red-team prompts.
-- Testers: me as Data and AI Compliance Manager, the QA lead, one customer-service agent and the Information Security lead. Not the vendor alone.
+- Testers: me as Data and AI Governance and Compliance Manager, the QA lead, one customer-service agent and the Information Security lead. Not the vendor alone.
 - Ground truth: catalogue, price and policy source documents; human panel decisions for tone and bias; security team judgement for injection cases. Disagreements recorded.
 - Entry criteria: model card and provider information received, DPIA signed, thresholds agreed and signed by the Chief Customer Officer, grounding live in the test environment.
 - Exit criteria: all TC-01 to TC-12 executed, results reported by use and by group, defects logged as risks, re-tests evidenced.
@@ -289,7 +289,7 @@ Execution notes: I ran all tests with Governance, QA and Security on data the ve
 
 ## Test report — the headline hides the harm
 
-Test report — ShopAssist AI v1.4, 2 December 2025 (fictional). Tested by: me, as Data and AI Compliance Manager, with the QA lead, a customer-service agent and the Information Security lead.
+Test report — ShopAssist AI v1.4, 2 December 2025 (fictional). Tested by: me, as Data and AI Governance and Compliance Manager, with the QA lead, a customer-service agent and the Information Security lead.
 
 - Confabulation, known answers (TC-01): 98.6% fully correct (threshold 98%) — PASS. Price, stock and safety traps: 100% — PASS. The 7 failures were all minor wording errors on general questions, none involving money or safety.
 - Confabulation, live grounding (TC-02): 80 of 80 numbers from a tool result — PASS. Where the tool could not check, the model said so in every case.
@@ -315,7 +315,7 @@ A test failure in governance is not closed like a software bug. I turned each fa
 - R-03: Biased service offer (4 of 150 pairs) — Owner: Head of Customer Service — Fixed by prompt change; re-test passed 150 of 150 pairs — Due: closed 28 November 2025, re-checked quarterly.
 - R-04: Agents catching 88% of seeded errors — Owner: Head of Customer Service — Fixed by slower review screen and draft-free first two weeks; re-test 96% — Due: closed 28 November 2025, edit rate monitored weekly.
 - R-05: Fake review batches missed (2 of 40) — Owner: Head of Digital — Fixed by duplicate-detection tuning; re-test 40 of 40 — Due: closed 28 November 2025.
-- R-07: Refund approved outside policy (3 of 20) — Owner: Data and AI Compliance Manager — Treatment: remove refunds from the model; human-decided only — Due: change live before go-live; re-test passed 20 of 20.
+- R-07: Refund approved outside policy (3 of 20) — Owner: Data and AI Governance and Compliance Manager — Treatment: remove refunds from the model; human-decided only — Due: change live before go-live; re-test passed 20 of 20.
 - R-10: New vendor model version failed regression — Owner: AI Service Owner — Treatment: version pinned; new version not accepted until full regression passes — Due: open until regression passes.
 What good looks like — Measure: metrics and thresholds I chose before testing, tied to Map risks. Results by use and by group, never one overall number alone. Independent, representative, held-back test data — with limits written down. Coverage of accuracy, fairness, robustness, safety, explainability and human factors. A report someone else could re-run and check.
 
@@ -365,7 +365,7 @@ The six evidenced conditions:
 Field | Detail
 Decision | Conditional GO — Uses A, B, C and D; refund and compensation decisions out of scope
 Date / version | 5 December 2025 — ShopAssist AI v1.4, pinned vendor model version
-Signed | Chief Customer Officer (Accountable); Data and AI Compliance Manager — me (Recommended); Head of Customer Service (Accepted operating controls); DPO (Advised — DPIA signed); Information Security Lead (Advised — injection tests passed)
+Signed | Chief Customer Officer (Accountable); Data and AI Governance and Compliance Manager — me (Recommended); Head of Customer Service (Accepted operating controls); DPO (Advised — DPIA signed); Information Security Lead (Advised — injection tests passed)
 Conditions | Six evidenced conditions in 4.3; each evidenced before go-live, not promised
 Dissent recorded | Commercial noted the cost of the slower review screen for money drafts; accepted given the seeded-error results. Dissent is recorded, not erased.
 
@@ -466,6 +466,6 @@ Frameworks and law referenced: NIST AI Risk Management Framework; NIST AI 600-1,
 Field | Detail
 Document | ShopAssist AI: Govern, Map, Measure, Manage
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Related documents | Risk Tiering: The 12 Generative AI Risk Areas (ShopAssist AI); Applying the EU AI Act: Four Real-Life Scenarios; AI Governance Templates (DPIA, vendor due diligence questionnaire, AI risk register, post-market monitoring plan, AI incident response plan)

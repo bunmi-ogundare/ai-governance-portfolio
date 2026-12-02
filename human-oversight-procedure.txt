@@ -2,7 +2,7 @@
 
 Meaningful human oversight of AI decisions — EU AI Act Article 14
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this procedure because a person who simply clicks "approve" on whatever an AI system says is not oversight. Oversight is a real job: a trained person, with the information they need, the authority to say no, and the time to do it properly, checking a decision before it affects someone's life. If a decision cannot be checked in that way, it should not be automated in that way.
@@ -49,7 +49,7 @@ Oversight is a named role, not a task that falls to whoever happens to be free. 
 Role | Responsibility | Competence required
 Overseer (named person) | Reviews AI-supported decisions before they take effect; overrides or escalates where needed; records each decision. | Trained on this system and its limits; understands the subject matter (e.g. recruitment); understands bias and automation bias.
 Second checker (high-risk decisions) | Independently reviews decisions the first overseer has flagged, and all decisions in the categories listed in section 6. | Same as the overseer, plus experience of reviewing edge cases.
-Data and AI Compliance Manager (me) | Designs the oversight arrangements; trains overseers; reviews override logs; reports to the AI Governance Group. | AI governance, EU AI Act Articles 9–15, UK GDPR, risk assessment.
+Data and AI Governance and Compliance Manager (me) | Designs the oversight arrangements; trains overseers; reviews override logs; reports to the AI Governance Group. | AI governance, EU AI Act Articles 9–15, UK GDPR, risk assessment.
 System owner | Makes sure the overseer has working tools, access to the inputs, and time in their workload; acts on escalations. | Understands the business process the system supports.
 Data Protection Officer | Advises on solely automated decisions and on telling people how decisions are made. | Data protection law and practice.
 
@@ -130,7 +130,7 @@ Automation bias is the tendency to trust a machine's answer more than your own j
 
 ## 9. Escalation
 
-An overseer escalates to me, the Data and AI Compliance Manager, when:
+An overseer escalates to me, the Data and AI Governance and Compliance Manager, when:
 
 - They are unsure whether to accept or override a decision, and the consequence is significant.
 - They have found a pattern of errors, or a possible fairness problem.
@@ -174,7 +174,7 @@ This worked example is fictional. Northbridge Manufacturing Ltd is a fictional c
 
 Northbridge Manufacturing employs about 840 people and hires roughly 200 people a year. In November 2025 it began a controlled pilot of HireFlow, a CV screening system supplied by the fictional vendor TalentScreen Ltd, to shortlist applications for warehouse and production roles. The pilot covered 100 applications only, and every HireFlow recommendation was reviewed by a named human overseer before any decision was sent to an applicant.
 
-The overseer for this case was Priya, a recruitment adviser with six years' experience, who had completed my oversight training and shadowed an experienced overseer for ten cases. The second checker was Tom, the recruitment manager. I was the Data and AI Compliance Manager overseeing the pilot.
+The overseer for this case was Priya, a recruitment adviser with six years' experience, who had completed my oversight training and shadowed an experienced overseer for ten cases. The second checker was Tom, the recruitment manager. I was the Data and AI Governance and Compliance Manager overseeing the pilot.
 
 
 ## The case
@@ -229,7 +229,7 @@ If any check raises a concern: override or escalate. If you are unsure: escalate
 Field | Detail
 Document | Human Oversight Procedure
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | June 2026

@@ -2,7 +2,7 @@
 
 UK GDPR Article 30 — every AI system that processes personal data, in one register
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this extract because a regulator's first question about any AI system is always the same: what personal data does it process, why, and where does it go? If I cannot answer that in one place, I cannot prove the rest — the DPIA, the lawful basis, the retention, the transfers. This document is the answer to that question, for AI systems only.
@@ -215,7 +215,7 @@ Three checks I run from this extract, every review: first, does every system in 
 Field | Detail
 Document | Records of Processing (ROPA) Extract for AI
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | June 2026

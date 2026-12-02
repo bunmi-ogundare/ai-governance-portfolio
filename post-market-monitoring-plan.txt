@@ -1,6 +1,6 @@
 Post-Market Monitoring Plan
 Watching AI systems after go-live — and knowing when to stop them
-Bunmi Ogundare, Data and AI Compliance Manager
+Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025
 
 This is portfolio work, not work done for a real employer. All organisations, people, systems and figures in this document are fictional worked examples, created to show how I apply AI governance in practice. It is not legal advice. Where a date or a legal detail matters for a real decision, check the official source first.
@@ -92,7 +92,7 @@ I also monitor out of cycle whenever a trigger fires (see Section 11) — a comp
 
 6. Roles and responsibilities
 Role | What I expect them to do
-Data and AI Compliance Manager (me) | Own this plan; set metrics and thresholds; review monitoring reports; escalate breaches; recommend pause or stop; keep the monitoring record.
+Data and AI Governance and Compliance Manager (me) | Own this plan; set metrics and thresholds; review monitoring reports; escalate breaches; recommend pause or stop; keep the monitoring record.
 System owner | Own the system day to day; make sure data is collected; act on amber findings within the agreed deadline; report incidents promptly.
 Human overseers | Review decisions properly; record overrides with reasons; raise concerns when the system looks wrong — even if they cannot prove it.
 Data Protection Officer | Advised on DPIA-related monitoring; consulted when personal-data risks change; informed of serious data incidents.
@@ -188,7 +188,7 @@ Appendix B — Document control
 Field | Detail
 Version | 1.0
 Date | December 2025
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Reviewer | Governance Group
 Next review | June 2026
 Related documents | AI Use Case Intake Form; AI Inventory Record; Initial Risk Assessment; DPIA; FRIA; Incident Response Plan

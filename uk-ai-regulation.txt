@@ -2,7 +2,7 @@
 
 How the UK regulates AI without an AI Act — and what that means for an AI governance practitioner
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0
 
 I wrote this because it is the question I am asked most often in UK interviews: "There is no UK AI Act, so what actually regulates AI here?" The short answer is that the UK regulates AI through a patchwork of existing laws, applied by sector regulators, under five cross-sector principles — and the most important recent change is not an AI law at all, but the Data (Use and Access) Act 2025, which rewrites the UK's rules on automated decision-making. If you only know the EU AI Act, you will get UK interviews wrong. This document is the UK counterpart to my EU AI Act portfolio piece, and it is written to be read alongside it.
@@ -231,7 +231,7 @@ I checked the facts in this document against the following sources in December 2
 Field | Detail
 Document | AI Regulation in the UK
 Version | 1.0
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Date | December 2025
 Approved by | Accountable Director
 Next review | March 2026

@@ -1,7 +1,7 @@
 Vendor / Third-Party AI
 Due Diligence Questionnaire
 The questions I send a supplier before my organisation buys, builds on, or deploys their AI
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  •  Version 1.0  •  Next review: June 2026
 This is portfolio work, not work done for a real employer. All companies, people, products, figures and results in this document are fictional worked examples. Real cases named as references are labelled as such. This document is not legal advice. Where a date or a legal detail matters for a real decision, I check the official source first.
 How I use this questionnaire: I send Part A to the vendor before procurement, before a pilot and before any contract is signed. I do not accept a sales brochure as an answer. Every question needs an answer and, where I ask for it, evidence. I score each section red, amber or green, and I record my recommendation in writing. A vendor that will not answer, or cannot evidence its answers, is itself a finding — and it is usually the most important one.
@@ -106,7 +106,7 @@ If an interviewer asks how I assess a vendor, I walk them through this questionn
 Document control
 Field | Detail
 Document | Vendor / Third-Party AI Due Diligence Questionnaire
-Author | Bunmi Ogundare, Data and AI Compliance Manager
+Author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Version | 1.0 — December 2025
 Next review | June 2026, or sooner if the EU AI Act, UK GDPR or my organisation's AI policy changes
 Applies to | Any AI system, tool or service bought, licensed, white-labelled or integrated from a third party, including tools with AI features added by an existing supplier

@@ -1,6 +1,6 @@
 Fundamental Rights Impact Assessment (FRIA)
 EU AI Act, Article 27 — a company-ready template, with a completed worked example
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 December 2025  |  Version 1.0  |  Next review: June 2026
 
 This document is portfolio work. All organisations, people, figures and results in it are fictional worked examples, prepared to show how I carry out a fundamental rights impact assessment. It is not work done for a real employer, and it is not legal advice. Where I refer to a real case or a real law, I say so, and I keep the real reference separate from the fictional worked example.
@@ -13,7 +13,7 @@ Fundamental Rights Impact Assessment (FRIA)
 
 EU AI Act, Article 27 — a company-ready template, with a completed worked example
 
-By Bunmi Ogundare, Data and AI Compliance Manager
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
 
 December 2025  |  Version 1.0  |  Next review: June 2026
 
@@ -65,7 +65,7 @@ Field | Entry
 System / project name | 
 Organisation (deployer) | 
 System owner | 
-FRIA author | Bunmi Ogundare, Data and AI Compliance Manager
+FRIA author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Provider (if bought in) | Name, contact, and whether provider documentation has been received
 Version | 1.0
 Date started | 
@@ -206,7 +206,7 @@ Sign-off: the accountable owner signs, the author signs, and the DPO signs where
 
 Role | Name | Signature | Date
 System owner |  |  | 
-Data and AI Compliance Manager (author) | Bunmi Ogundare |  | 
+Data and AI Governance and Compliance Manager (author) | Bunmi Ogundare |  | 
 Data Protection Officer |  |  | 
 Accountable director |  |  | 
 
@@ -222,7 +222,7 @@ Field | Entry
 System / project name | HireFlow AI CV screener — pilot
 Organisation (deployer) | Northbridge Manufacturing Ltd (fictional), 840 staff, hiring in the UK and Germany
 System owner | Head of Recruitment (fictional)
-FRIA author | Bunmi Ogundare, Data and AI Compliance Manager
+FRIA author | Bunmi Ogundare, Data and AI Governance and Compliance Manager
 Provider | HireFlow Ltd (fictional) — vendor-supplied tool, version 2.3
 Version | 1.0
 Date started | 3 November 2025
@@ -344,7 +344,7 @@ What would change my decision: if the re-scoring shows the age gap has not close
 
 Role | Name | Date
 System owner | Head of Recruitment (fictional) | 8 December 2025
-Data and AI Compliance Manager (author) | Bunmi Ogundare | 8 December 2025
+Data and AI Governance and Compliance Manager (author) | Bunmi Ogundare | 8 December 2025
 Data Protection Officer | DPO (fictional) | 8 December 2025
 Accountable director | Director (fictional) | 8 December 2025
 

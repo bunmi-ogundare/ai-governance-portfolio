@@ -115,3 +115,17 @@ The UK counterpart to my EU AI Act work: how the UK regulates AI without a singl
 It also covers the key regulators and their AI guidance (ICO, FCA, Bank of England/PRA, CMA, MHRA, Ofcom, EHRC), the AI Security Institute and what it is not, and a 10-row **UK vs EU AI Act comparison table** (legal form, classification, who is regulated, deployer duties, automated decisions, transparency, enforcement, frontier AI, timelines, Northern Ireland). The fictional worked example runs the HireFlow CV screener under UK rules — UK GDPR plus the Equality Act 2010 — reaching the same conditional-pilot decision as the EU analysis, for different reasons and on different evidence. It closes with what to watch next: frontier-model legislation, the copyright response, the ICO's statutory code, and agentic AI.
 
 **This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
+
+## Eighth portfolio piece — My First 90 Days as Data and AI Governance and Compliance Manager
+
+**Read it as plain text here: [first-90-days-plan.txt](first-90-days-plan.txt) — the full plan, written out in plain text. PDF and Word versions are also in this repo: `first-90-days-plan.pdf` (10 pages), `first-90-days-plan.docx`.**
+
+My plan for my first 90 days in the role, at **Northbridge Manufacturing**, a fictional manufacturer with around 2,400 employees across three sites — 1 October to 29 December 2025. It is written to be judged against: each phase ends with concrete outputs, and the plan closes with a scorecard of measures, starting points and day-90 targets.
+
+- **Days 1–30: Listen and map** — meet my manager, the Data Protection Officer, Legal, IT and HR; read the existing pack; sit with the HR and lending teams while they use HireFlow and the credit tool; interview the owner of each of the five inventoried systems; hunt for shadow AI. Outputs: an updated inventory with a named owner for every system, a risk register whose owners have confirmed their risks, and a four-page 30-day report.
+- **Days 31–60: Build the foundations** — the AI intake form goes live, inventory rules and review dates are agreed, every risk gets a confirmed owner and a dated mitigation, vendor questionnaires go to both high-risk vendors, monthly HireFlow monitoring starts, and the first AI governance forum meets and publishes its decisions. An incident tabletop exercise is run before we ever need the real thing.
+- **Days 61–90: Deliver and embed** — a limited assurance review of HireFlow, tested on real decisions from October and November; a six-page report to leadership, presented in person; a one-hour awareness session for the teams who use AI; and an agreed plan for the next quarter.
+
+It also covers how I will work (five principles, including listen first and no surprises), who I will work with and how often, the quick wins of the first month, what I will not do, the risks to the plan itself, and the tools I will use — the templates and case studies elsewhere in this portfolio.
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.

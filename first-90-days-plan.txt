@@ -1,0 +1,136 @@
+My First 90 Days as Data and AI Governance
+and Compliance Manager
+Northbridge Manufacturing  •  1 October – 29 December 2025
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager, September 2025
+This is my plan for my first 90 days in the role. I wrote it before I started, so my new manager and I could agree what good looks like before day one — and so I could be judged against it at day 90. It is written for a real first quarter in a real company, using the governance work I had already built: my AI inventory, my intake form, my risk register, my DPIA and FRIA templates, my monitoring plan and my incident response plan. Everything in it is fictional, including the company and the people, but the work itself is the work I would actually do.
+Northbridge Manufacturing is a manufacturer with around 2,400 employees across three sites. It uses five AI systems that I know about, two of them high risk under the EU AI Act. The best known is HireFlow, the CV screening tool our HR team uses to shortlist job applicants. There is no AI intake process yet, no single owner for AI risk, and no regular monitoring of the systems already in use. That is why the role exists, and that is what this plan is for.
+1. How I will work
+I have five principles for the first 90 days. I will hold myself to them, and I expect my manager to hold me to them too.
+Listen first. In the first month I will spend more time asking questions than giving answers. People who already run these systems know things no document will tell me, and if I arrive telling them their tool is non-compliant, I will lose them before I have started.
+Governance that helps, not blocks. My job is to make it easy to do the right thing and hard to do the wrong thing by accident. If a control slows a team down without reducing a real risk, I will change the control, not blame the team.
+Evidence over opinion. Every claim in this plan about a system's risk will be checked against a test, a log, a contract or a conversation — not assumed. Where I cannot evidence something, I will say so.
+Quick wins, then foundations. I will deliver something useful in the first two weeks so people see the value, and then build the slower, structural work underneath it.
+No surprises. My manager will never first hear about a problem with our AI from someone else. If I find something serious, I will raise it the same day, with what I know, what I do not know yet, and what I recommend.
+2. Where I am starting from
+I have read the papers I was given before I started. This is my honest picture of the starting point — what is already good, and what is missing.
+What is already in place
+HireFlow has a DPIA and a fundamental rights impact assessment, completed before I started. The assessments are thorough and they reached a conditional go, with conditions attached.
+There is an AI inventory with five systems on it, including HireFlow and a credit and affordability tool. Each entry records the vendor, the data used, the risk tier and the human oversight in place.
+There is a risk register with sixteen AI risks, each with an owner, a likelihood, an impact and a mitigation.
+HR already reviews every HireFlow shortlist, and no candidate is rejected without a human decision. That is the single most important control we have, and it works.
+What is missing
+There is no intake process. A team can start using a new AI tool without anyone in governance, legal or IT knowing about it until something goes wrong.
+The inventory is a snapshot, not a living record. There is no owner, no review date and no process for adding or retiring a system.
+The risk register has owners on paper, but several of them have never seen it. Nobody is tracking whether the mitigations are actually happening.
+Vendor contracts do not require vendors to tell us when they change a model, retrain it, or change what data it was trained on. We would find out from our own monitoring, if we were monitoring.
+There is no regular monitoring of HireFlow's decisions. We tested it once, before go-live. We have not checked since whether its outcomes are still fair.
+There is no incident plan for AI. If a system started behaving badly tomorrow, nobody owns the response.
+None of this is a criticism of the people who built what exists. It is a new function, and this is the normal shape of a new function. My first 90 days are about turning a good set of documents into a working system.
+3. Days 1–30: Listen and map — October 2025
+My first month has one purpose: understand the company, the systems and the people before I change anything. I will not write a new policy in October. I will not stop any system in October unless I find an active harm, in which case I will escalate it the same day. By 31 October I will be able to answer three questions: what AI do we actually use, what are the real risks, and who needs to be involved in governing it?
+Week 1 — Settle in (1–3 October)
+Meet my manager and agree how we will work: what decisions are mine, what needs their sign-off, and what a good first 90 days looks like from their side. I will bring this plan to that meeting and ask them to challenge it.
+Meet the Data Protection Officer, the Head of Legal, the Head of IT and the Head of HR. My first question to each of them will be the same: what worries you most about how we use AI?
+Read the full pack: the AI policy, the HireFlow DPIA and FRIA, the AI inventory, the risk register, the HireFlow test report, and the vendor contracts for HireFlow and the credit tool.
+Set up my working notes: one page per AI system, one page per stakeholder, and a running list of things I do not yet know.
+Weeks 2–3 — Go and see (6–17 October)
+Sit with the HR team while they use HireFlow. I want to see a real shortlist being reviewed, including how often a recruiter disagrees with the tool and what happens when they do.
+Sit with the lending team while they use the credit and affordability tool, and ask the underwriters which recommendations they trust and which they override.
+Interview the owner of each of the five inventoried systems. For each one I will ask: what does it decide, who is affected, what data does it use, what happens when it is wrong, and who would notice?
+Ask IT and the business teams a direct question: is there any AI tool in use that is not on the inventory? I expect the answer to be yes. Shadow AI is normal, and finding it is a win, not a failure.
+Meet the HireFlow account manager and ask how they notify customers of model changes, retraining and data changes — and what the contract actually requires them to tell us.
+Week 4 — Baseline and report (20–31 October)
+Update the AI inventory with what I found: add any systems I discovered, correct anything that is out of date, and record a named owner and a review date for every entry.
+Review the risk register line by line with each named owner. Where an owner does not recognise their risk, I will reassign it or rewrite it. A risk with an owner who does not know they own it is not owned.
+Write my 30-day report to my manager: what I found, the three biggest risks as I see them, and what I plan to do in November and December. No more than four pages, with the inventory and the risk picture attached.
+Outputs by day 30: an updated AI inventory with a named owner for every system; a risk register whose owners have confirmed their risks; a stakeholder map; and a four-page 30-day report to my manager.
+4. Days 31–60: Build the foundations — November 2025
+In my second month I will build the machinery that makes governance routine instead of heroic: an intake process, a living inventory, an owned risk register, vendor discipline and a monitoring cadence. I will also hold the first meeting of the AI governance forum, and I will test the incident plan with a tabletop exercise before we ever need it for real.
+Intake and inventory
+Put my AI intake form live. From 3 November, any new AI tool — bought, built or tried as a free trial — goes through the form before it touches real data or real people. The form takes fifteen minutes and asks the questions that matter: what it decides, whose data it uses, what the risks are, and who is accountable.
+Agree the inventory rules: who can add a system, who approves it, how often each entry is reviewed, and what happens to a system that is retired. High-risk systems are reviewed monthly, the rest quarterly.
+Publish the inventory where the people who need it can find it, with a one-page guide on how to read it.
+Risk, vendors and monitoring
+Take ownership of the risk register. Every risk gets a named owner who has agreed to it, a mitigation with a date, and a review date. I will close any risk that is no longer real and add any I found in October.
+Send my vendor due diligence questionnaire to our two high-risk vendors, HireFlow and the credit tool provider, and ask for their answers by 28 November. I will check their answers against the contracts, and I will raise any gap — especially on model-change notification — with Legal.
+Start the monitoring cadence for HireFlow: a monthly check of selection rates by age and sex, false rejection rates, override rates and the number of candidates rejected without human review. The first check will use October's decisions, so I will have a baseline before the end of the month.
+Run a tabletop exercise on an AI incident: the vendor changes a model without telling us, and we find out from our own monitoring. Who does what, in what order, and who tells the affected people? I will run it with HR, Legal, IT and Communications, and I will write up what we learned.
+First governance forum
+On 10 November I will chair the first AI governance forum, with HR, Legal, IT, Data Protection and the business owners of our high-risk systems. The agenda will be short: the inventory, the top five risks, the vendor answers so far, and the two decisions I need from the group. I will keep it to an hour, send the papers three days before, and publish the decisions the same day. If a forum is a talking shop, people stop coming. If it makes decisions, they do not.
+Outputs by day 60: a live intake process with its first completed forms; an inventory with rules and review dates; a risk register with confirmed owners and dated mitigations; vendor questionnaires issued to both high-risk vendors; the first monthly HireFlow monitoring check; a tested incident exercise; and the first forum meeting with published decisions.
+5. Days 61–90: Deliver and embed — December 2025
+In my final month I will show the work: my first assurance review, my first report to leadership, and training that helps people use AI well. I will also hand my manager a plan for the next quarter, so the 90 days end with momentum rather than a pause.
+First assurance review
+Carry out a limited assurance review of HireFlow, using my audit and assurance template. I will test whether the conditions from the DPIA and FRIA are actually being met: human review of every shortlist, no solely automated rejections, bias testing each quarter, and full audit logs.
+I will do the testing myself, with the HR team and one independent tester, on a sample of real decisions from October and November. I will report what I find, including anything that is not working, and I will agree the fixes and their dates with the owners before I publish.
+The review will reach a conclusion I can stand behind: either the controls are working, or they are not and here is what changes. An assurance review that finds nothing is a review that did not look.
+Report, train and plan
+Write my 90-day report to leadership: what I found in October, what I built in November, what the assurance review showed in December, and the three things I recommend we do next. I will keep it to six pages and I will present it in person.
+Deliver a one-hour awareness session for the teams who use AI: what the EU AI Act expects of us, what good human oversight looks like in practice, and what to do when something looks wrong. I will use real examples from our own systems, not slides about the law.
+Agree the plan for the next quarter with my manager: the systems to be assessed next, the vendor contract changes to pursue, the training for new joiners, and the date of the next assurance review.
+Outputs by day 90: a completed assurance review of HireFlow with agreed fixes; a six-page report to leadership, presented in person; one awareness session delivered; and an agreed plan for the next quarter.
+6. Week by week at a glance
+7. Who I will work with
+8. Quick wins — and what I will not do
+Quick wins in the first 30 days:
+A named owner and a review date on every inventory entry. It takes an afternoon and it changes the inventory from a document into a system.
+A one-page guide to the intake form, sent to every team lead, so people know how to ask for a new tool before they buy one.
+A single page listing our five AI systems, their risk tiers and their owners, pinned where the forum and my manager can see it. Visibility is a control.
+A Friday update to my manager, every week, even when there is nothing dramatic to report. Trust is built in the quiet weeks.
+What I will not do in the first 90 days:
+I will not rewrite the AI policy. It is good enough for now, and rewriting it before I understand the company would be the wrong kind of busy.
+I will not stop a system that is working unless I find an active harm. Slowing hiring down to prove a point would cost me the trust I need.
+I will not build a dashboard before I have data worth showing. A monitoring check done properly on a spreadsheet beats a dashboard fed by guesses.
+I will not pretend to know things I have not checked. If I do not know, I will say so and go and find out.
+9. Risks to this plan
+10. How I will know it worked
+11. The tools I will use
+I am not starting from a blank page. I built these before I started, and I will use them from week one. They are all in my public portfolio, in Word, PDF and plain text, so my manager can read them before I arrive.
+My AI inventory record and my AI intake form — for finding and recording every system.
+My initial risk assessment and my AI risk register — for deciding what a system risks and who owns that risk.
+My DPIA and my FRIA — for the assessments that high-risk systems need before they go live.
+My post-market monitoring plan — for the monthly checks that keep a system honest after go-live.
+My AI incident response plan — for the day something goes wrong, so we act from a plan instead of improvising.
+My AI contract checklist and my vendor due diligence questionnaire — for making vendors tell us what we need to know.
+My AI audit and assurance report template — for the HireFlow review in December.
+My EU AI Act four-scenarios piece and my AI regulation in the UK piece — for the legal picture behind every decision I make.
+That is the plan. I know the first 90 days will not go exactly as written — a plan that survives contact with a real company unchanged was not ambitious enough. What I promise is this: I will listen before I change anything, I will build the machinery that makes governance routine, I will show my work in December, and I will tell my manager the truth about what I found, even when it is uncomfortable. If I do that, the next 90 days will be easier than the first, and the company will be able to say, with evidence, that it knows what its AI does and who is accountable for it.
+Week | Dates | Focus | Main output
+1 | 1–3 Oct | Settle in, meet the key people, read the pack | Agreed priorities with my manager
+2 | 6–10 Oct | Go and see: sit with HR and lending | Notes on how each system is really used
+3 | 13–17 Oct | System owner interviews, shadow AI hunt | List of systems found beyond the inventory
+4 | 20–31 Oct | Baseline the inventory and risk register | 30-day report to my manager
+5 | 3–7 Nov | Intake form live, inventory rules agreed | First intake forms completed
+6 | 10–14 Nov | First governance forum, vendor questionnaires | Forum decisions published
+7 | 17–21 Nov | Risk register owned, monitoring starts | First monthly HireFlow check
+8 | 24–28 Nov | Incident tabletop exercise, vendor answers | Exercise write-up, vendor gaps logged
+9 | 1–5 Dec | Assurance review fieldwork | Tested sample of real decisions
+10 | 8–12 Dec | Assurance review write-up, fixes agreed | Review report with agreed actions
+11 | 15–19 Dec | Leadership report, awareness session | 90-day report presented
+12–13 | 22–29 Dec | Handover, next-quarter plan, tidy-up | Agreed plan for the next quarter
+Person or group | What they need from me | How I will work with them
+My manager | Honest reporting, no surprises, decisions escalated early | Weekly 30 minutes; written update every Friday
+Data Protection Officer | DPIAs and FRIAs done properly and on time | Fortnightly; I will bring drafts, not finished papers, for challenge
+Head of HR | HireFlow governed without slowing hiring down | Weekly in October, fortnightly after; I will sit with the team monthly
+Head of Legal | Vendor terms that protect us; contracts that say what we need | As needed on vendors; monthly on the contract gaps
+Head of IT | One inventory, one intake, no shadow systems | Fortnightly; shared ownership of the inventory
+System owners | Clear requirements, fair challenge, credit when it works | Monthly one-to-one; they own their risks, I own the register
+Vendors (HireFlow, credit tool) | Straight questions and straight answers | Quarterly review meetings; written answers to the questionnaire
+AI governance forum | Short papers, real decisions, published outcomes | Monthly, one hour, papers three days ahead
+Risk | What it would mean | How I will handle it
+A team is using an AI tool nobody knows about | We carry a risk we cannot see or control | Ask directly in October; make the intake form easy; treat discovery as a win, never a blame exercise
+A vendor changes a model without telling us | Decisions change silently; our testing becomes out of date | Require change notification in contracts; monitor outcomes monthly so we spot drift ourselves
+Risk owners do not engage | The register becomes my document, not the company's | Meet each owner in person; rewrite risks they do not recognise; escalate to my manager if one stays unowned
+The forum becomes a talking shop | People stop coming and decisions stall | One hour, papers in advance, decisions published the same day
+I find a serious problem in a live system | We may need to pause or restrict a system people rely on | Raise it the same day with evidence and options; recommend, do not hide; let my manager decide with the facts
+I try to do too much | The foundations are half-built and nothing is finished | This plan is the limit. If something new comes in, I will agree with my manager what drops out
+Measure | Where we start | Target by day 90
+Systems on the inventory | 5 known, ownership unclear | Every system found has a named owner and a review date
+New tools going through intake | None — no process exists | Every new tool since 3 November has a completed intake form
+Risks with a confirmed owner | 16 listed, several unconfirmed | Every risk confirmed by its owner, with a dated mitigation
+Vendor questionnaires returned | 0 | Both high-risk vendors answered; gaps logged with Legal
+HireFlow monitoring checks done | 0 — tested once, before go-live | Monthly checks running; October and November reported
+Assurance reviews completed | 0 | One limited assurance review of HireFlow, with agreed fixes
+Incident exercises run | 0 | One tabletop exercise run, with a written record of what we learned
+Governance forum meetings held | 0 | Three meetings held, decisions published each time
+People trained | 0 | One awareness session delivered to the teams who use AI

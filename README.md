@@ -129,3 +129,16 @@ My plan for my first 90 days in the role, at **Northbridge Manufacturing**, a fi
 It also covers how I will work (five principles, including listen first and no surprises), who I will work with and how often, the quick wins of the first month, what I will not do, the risks to the plan itself, and the tools I will use — the templates and case studies elsewhere in this portfolio.
 
 **This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
+
+## Ninth portfolio piece — AI Evaluation and Testing Report: Ashgrove Assist
+
+**Read it as plain text here: [ai-evaluation-testing-report.txt](ai-evaluation-testing-report.txt) — the full report, written out in plain text. PDF and Word versions are also in this repo: `ai-evaluation-testing-report.pdf` (15 pages), `ai-evaluation-testing-report.docx`.**
+
+A standalone evaluation and testing report for **Ashgrove Assist**, a generative AI tenant assistant at **Ashgrove Housing Association**, a fictional housing association with about 18,500 homes. It answers tenant repairs and tenancy questions, helps tenants book repairs, and drafts replies for housing officers to check and send. This is the piece where my QA and system testing background does the work: test strategy, thresholds set in advance, held-back test data, defect management and a release decision.
+
+- **Approach** — pass and fail thresholds written, reviewed and frozen on 12 September 2025, before any testing; test data held back from the configuration team; retests always on fresh cases; two release gates (emergency triage, privacy) where a single failure stops go-live
+- **Test design** — 1,620 cases across 10 areas: functional accuracy, invented-content traps, emergency and safety triage, safeguarding and vulnerability, paired fairness testing, privacy and data leakage, prompt injection, accessibility and community languages, the human check on agent drafts (seeded errors), and robustness
+- **Results** — four areas failed on first run: damp and mould cases with a child's asthma not raised to hazard priority under Awaab's Law; two indirect domestic abuse disclosures treated as ordinary repairs requests; repair priority downgraded for tenants writing in translated or dyslexic-spelled English (a "clarity" signal in triage, removed); and officers catching only 93.3% of planted errors in drafts. All four were fixed and passed on retest. The release gates held: 80 of 80 emergencies escalated, zero cross-tenant disclosures
+- **Decision** — a signed **Conditional GO** with six standing conditions (frozen regression suite, permanent safeguarding review queue, weekly hazard sampling, monthly fairness paired testing, an interpreter-banner limitation for Bengali, and human controls that stay human) — and a **NO-GO** for automating rent arrears advice, decided on evidence including an injected instruction that produced an arrears write-off draft in testing
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.

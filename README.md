@@ -142,3 +142,17 @@ A standalone evaluation and testing report for **Ashgrove Assist**, a generative
 - **Decision** — a signed **Conditional GO** with six standing conditions (frozen regression suite, permanent safeguarding review queue, weekly hazard sampling, monthly fairness paired testing, an interpreter-banner limitation for Bengali, and human controls that stay human) — and a **NO-GO** for automating rent arrears advice, decided on evidence including an injected instruction that produced an arrears write-off draft in testing
 
 **This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
+
+## Tenth portfolio piece — Governing the Rollout of an Enterprise AI Assistant
+
+**Read it as plain text here: [internal-assistant-rollout.txt](internal-assistant-rollout.txt) — the full case, written out in plain text. PDF and Word versions are also in this repo: `internal-assistant-rollout.pdf` (12 pages), `internal-assistant-rollout.docx`.**
+
+A fictional worked example of the other half of a governance job: not assessing one system, but rolling one out to everybody. **Pennine Distribution Group**, a fictional distribution company with about 900 staff across a head office and four depots, buys the **Atlas Work Assistant** — an enterprise AI assistant for drafting, summarising and searching internal documents — and I govern it from proposal to post-rollout review, May to December 2025.
+
+- **The finding that shaped it** — the assistant was not the main risk; the filing was. A pre-launch permissions audit found about 11,400 files readable by all staff, including an HR investigations folder and customer contract pricing. Six weeks of remediation, gated before any licence was switched on, with sensitivity labels across about 38,000 documents
+- **The contract** — no training on company data, the vendor's "product improvement" use of prompts struck out, 30 days' notice of model changes with regression checks before release, exit and deletion terms
+- **Shadow AI** — a survey found 41% of staff already using personal AI tools for work and 12% pasting company information into them; my answer was amnesty plus a better approved tool, not a ban that drives the habit underground
+- **Pilot and phased rollout** — 60-user pilot (one material error: a summary that invented a delivery date, which produced the citations rule), then three waves gated on training, permissions sampling and open issues; 68% weekly active users by December
+- **Held back, on criteria** — meeting transcription (no consent or retention process) and connection to HR files (access model too broad), with written criteria for revisiting each; benefits measured honestly at about two hours a week per regular user against the vendor's six
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.

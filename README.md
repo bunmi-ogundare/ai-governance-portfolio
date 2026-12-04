@@ -156,3 +156,30 @@ A fictional worked example of the other half of a governance job: not assessing 
 - **Held back, on criteria** — meeting transcription (no consent or retention process) and connection to HR files (access model too broad), with written criteria for revisiting each; benefits measured honestly at about two hours a week per regular user against the vendor's six
 
 **This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
+
+## Eleventh portfolio piece — GPAI Due Diligence Pack
+
+**Read it as plain text here: [gpai-due-diligence-pack.txt](gpai-due-diligence-pack.txt) — the full pack, written out in plain text. PDF and Word versions are also in this repo: `gpai-due-diligence-pack.pdf` (12 pages), `gpai-due-diligence-pack.docx`.**
+
+Due diligence on a general-purpose AI model, done the way the EU AI Act structures it. **Meridian Claims Services Ltd**, a fictional claims handling company with about 450 staff, adopts the fictional **Lumina Foundation 3** model as the model layer for three systems — summarising claims documents, drafting customer correspondence, and an internal knowledge assistant — and I run the diligence, allocate the duties, and record the decision, September to November 2025.
+
+- **The question set** — 24 questions in six sections (model identity and versioning, training data and copyright, downstream documentation, safety and incidents, data protection, commercial), each with why I asked it, the provider's answer, and my rating: 18 green, 4 amber, and 2 red in the first round
+- **The two reds** — the provider's first answer on prompt retention was vague until follow-up pinned it to 30 days in a contract clause, and model change notice was "reasonable efforts" until negotiation made it 30 days' written notice plus version pinning and a regression window
+- **Duties allocated** — a provider vs deployer RACI across 12 duties, making the point this piece exists to make: the provider's Chapter V compliance covers the model, not our use of it
+- **The contract** — 8 clauses I required, including no training on our data, the retention limit, change control, 48-hour incident notification, and exit and deletion
+- **Decision** — a signed **Conditional GO** for the three uses under six conditions, and a recorded **NO-GO** for using the model to assess liability or value claims, scoped out before diligence began
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
+
+## Twelfth portfolio piece — Post-Market Monitoring Report: HomeLine
+
+**Read it as plain text here: [post-market-monitoring-report.txt](post-market-monitoring-report.txt) — the full report, written out in plain text. PDF and Word versions are also in this repo: `post-market-monitoring-report.pdf` (10 pages), `post-market-monitoring-report.docx`.**
+
+Not a plan — a report from live service. **HomeLine**, the housing chatbot of fictional **Eastvale Borough Council** (about 11,000 homes), completes its first quarter live, 7 July to 5 October 2025, with 20,470 conversations, and I report on it as the officer who owns the monitoring framework and holds the authority to pause it.
+
+- **The framework** — 8 monitored metrics (accuracy, invented content, repairs triage, safeguarding escalation, fairness paired testing, privacy, human handoff, resolution), each with thresholds frozen before go-live, a stated sampling method, and three pause triggers agreed in advance
+- **July and August** — a clean first month, then two ambers that were the council's own fault: a repairs policy change nobody updated in the knowledge base, and a privacy near-miss on a shared device, fixed with session controls
+- **September, the red month** — the supplier applied a model update on six days' notice against a contracted thirty; accuracy fell to 91.3% and sampling caught three answers inventing a compensation scheme the council does not run. I paused repairs and policy answers on 22 September, issued a breach notice, retested to 96.8% with zero inventions, and reinstated on 6 October with doubled sampling
+- **Transparency** — the public transparency notice was updated on 10 October, before the report was finalised, recording the model change, the incident and the pause in plain English — because the duty runs to tenants first
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.

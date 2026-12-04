@@ -1,0 +1,197 @@
+Building an AI Governance Function from Zero
+Twelve months as the first governance hire: operating model, risk appetite, budget, board reporting — and one launch I had to stop
+By Bunmi Ogundare, Data and AI Governance and Compliance Manager
+This is a fictional worked example. Wrenfield Insurance Group, its people, figures and events are invented to show how I work at function level. It is portfolio work, not work done for a real employer, and it is not legal advice.
+1. The mandate
+On 6 January 2025 I started as the first Data and AI Governance and Compliance Manager at Wrenfield Insurance Group, a fictional personal-lines insurer with about 2,600 staff, roughly 410,000 claims a year, and no AI governance function at all. I reported to the Chief Risk Officer, with a dotted line to the board Risk Committee — a reporting line I asked for at interview, because a governance function that cannot reach the board is a reporting exercise, not a control.
+The mandate, as the CRO put it on my first day: 'AI is already in the building. Find it, get it under control, and build the function that keeps it there — without stopping the business using it.' Three things in that sentence shaped everything that followed. Find it: nobody knew the full estate. Control it: controls proportionate to risk, not a ban. Keep it there: a function, with people, budget and rhythm — not a one-off project with my name on it.
+2. What I found in the first 30 days
+I spent the first month on discovery, not documents: procurement and expense data, SSO and network logs, vendor contracts, and thirty-one conversations with the people who actually used the tools. The headline findings, reported to the CRO on 4 February 2025:
+14 AI systems or material uses — only 5 of them known to IT as AI. The other 9 had arrived as 'software features', pilots and personal subscriptions.
+6 of the 14 had no named owner. Two of those were customer-facing.
+The HR CV-screening tool was unassessed, despite screening every applicant — high-risk use by any framework, and Annex III employment use under the EU AI Act.
+The fraud scoring model's contract was silent on model changes: the vendor could, and twice had, updated the model without telling us.
+A staff survey (612 responses) found 38% using personal AI tools for work and 9% had pasted company information into them — including, in one case, a customer's claim details.
+The eight material systems, as classified in that first inventory:
+I want to be precise about what this list is: it is the normal state of a company that adopted AI faster than it governed it. Nobody at Wrenfield had been careless in a dramatic way. They had bought useful tools under software rules, and the rules for this kind of software did not exist yet. Writing them was the job.
+Three findings could not wait for the roadmap, and I escalated them to the CRO in week two, before the inventory was even complete:
+The CV screener's rejections were final — no human saw them. Interim control from 10 February: a recruiter reviews every rejection before it is sent. Cost: about six hours a week. Risk removed: the largest single legal exposure in the estate.
+The claims chatbot did not disclose that it was AI. A disclosure line and a plain-English help page were live within a fortnight — a transparency fix that needed a decision, not a programme.
+The summarisation vendor's terms allowed training on our documents, which included claim files. Use was restricted to non-customer documents the same week, and contract remediation opened in March (closed in July: no-training clause, 30-day retention, sub-processor list).
+Sequencing lesson I now teach anyone starting a function: contain first, build second. A new governance lead who spends month one writing a framework while a live system rejects job applicants unreviewed has the priorities exactly backwards.
+3. The operating model I built
+I placed the function in the second line: we set the framework, challenge and assure; the business owns its systems and its risks. First-line ownership matters because a central team that 'does governance to' fourteen systems becomes a bottleneck and a blame sink; a framework that makes owners capable scales. The design, agreed with the CRO in February 2025:
+AI Governance Forum — monthly, chaired by me, with Claims, Underwriting, HR, IT, Legal, the DPO and Procurement. Decision rights in writing: the forum approves new uses up to High tier; anything above appetite, or any solely automated decision affecting customers, escalates to the CRO; prohibited uses are refused at intake, by me, without escalation.
+Stop authority — delegated to me in writing by the CRO on 18 February 2025: I can pause any AI use for up to 10 working days on evidence of material harm, illegality or loss of control, with the CRO deciding continuation. Section 7 is the story of the first time I used it.
+One intake door — from 1 April 2025, no AI purchase, renewal or material change without an intake record. Procurement enforced it at the purchase-order stage, which is the only place intake rules actually bite.
+Named owner per system — accountable for the system's risk file, monitoring and review dates. My function's job is to make owners successful: templates, training, and assurance that tests whether the controls work.
+The governance file — one obligation-to-control matrix mapping EU AI Act, UK GDPR, FCA expectations and internal policy to controls, evidence and owners, held on the existing GRC platform rather than a new tool (see Section 5 for why).
+What good looks like, and what I said to the forum at its first meeting: 'By December, every system on this inventory will have an owner, a tier, current evidence and a signed decision — and if any of those is missing, it will be missing in writing, with a name and a date next to it.'
+Decision rights, as agreed — the table the forum actually works to:
+4. Risk appetite: drafted by me, owned by the board
+A governance function without a board-approved appetite is a team with opinions. I drafted the AI risk appetite statement with the CRO through February, it was challenged hard by the non-executive directors on the Risk Committee — two statements were sent back and rewritten — and approved on 20 March 2025. The five statements that survived:
+No solely automated decision that declines a claim, sets an individual's price, or rejects a job applicant. A person decides; AI may inform.
+No emotion inference on staff or customers, in any product, at any price.
+No customer or staff data used to train a vendor's model. Ever. Contracts must say so.
+High-tier systems launch only with evaluation evidence against thresholds set in advance, and a named owner who has signed the decision.
+We accept AI error at human-comparable rates where a human checks the output; we accept no error rate we have not measured.
+Each statement carries a tolerance metric the board sees quarterly — percentage of high-tier systems with current assessments (tolerance: 100%, no amber), unapproved AI spend detected (tolerance: zero after Q2), overdue reviews (tolerance: none over 30 days). Appetite that cannot be measured cannot be breached, and appetite that cannot be breached is decoration.
+5. Budget and team: what I asked for, what I got, what I did with it
+I presented the year-one business case to the CRO and Finance in March 2025. I asked for £385,000. I was approved £290,000. The negotiation is part of the job, so here it is honestly:
+Three decisions in that table are the ones I would defend in any interview. First, people before platform: a register on the existing GRC tool with an analyst keeping it alive beats an expensive platform nobody maintains. Second, I accepted the deferred hire in writing, with the risk recorded — high-tier assessment throughput would cap at two per quarter — rather than pretending the smaller team could do the larger plan. Third, the secondee from testing was deliberate: evaluation skill was the function's scarcest resource, and a tester brought it on day one.
+The analyst, recruited against a job description I wrote around evidence skills rather than AI fashion, started on 1 September 2025. By December the function was: me, one analyst, a half-time secondee, and a network of fourteen named system owners. That is a small function. The operating model's job is to make a small function sufficient.
+Capability was the other half of the build. The AI literacy programme — which is also how we evidenced the EU AI Act's Article 4 literacy duty ahead of any UK equivalent — ran in three layers: a 25-minute all-staff module (what AI is in use here, what never goes into a prompt, how to report a problem); half-day role-based sessions for the fourteen system owners and their deputies; and a one-day evaluation workshop for the people who would run testing, built and delivered with the secondee. I also ran a monthly owners' clinic — sixty minutes, their problems, my templates — because governance spreads through help given early, not through findings issued late. By December, owners were bringing proposals to intake before procurement, not after: eleven uses through the door, none discovered by audit.
+6. The twelve-month roadmap
+Two sequencing choices mattered. Interim controls came before policies: the CV screener got human review of every rejection in February, four months before the policy suite existed, because the risk was live and the paperwork was not the control. And assurance came after the rails: auditing systems before owners had standards to be audited against produces findings nobody can close.
+The year's most valuable single piece of work came out of the Q3 assurance plan: the first fairness testing ever run on the fraud scoring model. On 19,400 closed claims, the model flagged claims from two postcode districts at 2.3 times the rate of the rest of the book — and manual review showed those flags were upheld at a lower rate than average, meaning honest customers in those districts were being investigated more and found innocent more. Postcode was acting as a proxy, and the districts' demographics made that a discrimination risk, not just an accuracy problem. The vendor, presented with paired test evidence rather than an accusation, retrained with the proxy features constrained; re-testing in November brought the flag-rate ratio to 1.2 with no loss of genuine fraud detection. I reported it to the Risk Committee as what it was: the finding that paid for the function — one quarter's budget is a small price against a discrimination finding by a regulator or a journalist.
+7. The hard moment: the launch I paused
+In June 2025 the Claims division, under real cost pressure, prepared to launch automated declinature letters: a general-purpose AI would draft the letter refusing a customer's claim, and — this was the change that mattered — the letters would be sent without a handler reading them, for claims under £500. The business case was honest: 22,000 letters a year, real savings, and handlers freed for complex claims.
+It breached appetite statement one — no solely automated decision that declines a claim — and the assessment had not been done. On 24 June I used the stop authority for the first time, pausing the launch for 10 working days, and took an evidence pack to the CRO: the appetite statement the board had approved in March, the untested drafting accuracy, and the customer-harm scenario — a bereavement claim declined in generated language nobody had read. The Claims Director argued, fairly, that handlers were drowning and that governance was becoming the department of no.
+The decision, minuted at an extraordinary forum on 2 July: no auto-send. Instead, a human-reviewed pilot from 4 August — the AI drafts, a handler reads and sends — with drafting accuracy measured weekly against a 98% threshold and a named owner. The pilot's September results settled the argument better than I could: overall drafting accuracy 97.1%, but 94% on complex claims, and 11 letters in the sample that would have told customers things that were wrong about their own policies. Auto-send would have posted all 11. The Claims Director withdrew the proposal himself and became the forum's most useful member — because the process had tested his idea rather than vetoing it, and because the pilot still saved his handlers roughly a third of the drafting time.
+What I take from it, and what I say in interviews: stop authority works only if it is written down before you need it, used on evidence rather than instinct, and paired with a faster yes — the pilot — rather than a bare no. Governance that only stops things gets routed around by October.
+8. Board reporting: the one page that carries the function
+From Q2 I reported quarterly to the Risk Committee on one page, in five blocks: the estate (systems, tiers, changes); appetite tolerances (the three metrics from Section 4, RAG-rated); incidents and near-misses; assurance findings and overdue conditions; and decisions requested. Nothing else. Detail lived in an appendix the committee could open but did not have to.
+Two examples of the page earning its keep. In Q3 the decisions block asked the committee to accept a residual risk — the underwriting tool's validation backlog would not clear until Q1 of year 2 — and the committee accepted it, minuted, with a review date: a risk the board owned knowingly instead of one I owned silently. In Q4 the same page carried the maturity assessment: I rated the function at 'defined, not yet managed' against the ISO/IEC 42001 structure, with the evidence for the rating. Directors trust a function that grades itself honestly; the year-2 budget conversation that followed was the easiest of the year.
+Two relationships defined the function's credibility. Internal Audit, as third line, audited my function in November — at my request, in its first year. Their opinion was 'generally effective with improvements needed': two findings (review-date discipline in the register, and evidence filing for two forum decisions), both closed within six weeks. A governance function that has never been audited is asking the business to take on trust what it would never accept from a system owner. Externally, the work was built to be shown: the obligation-to-control matrix maps our controls to FCA expectations on model risk and operational resilience and to ICO guidance, so a supervisory conversation starts from evidence rather than narrative. We had no AI-specific regulatory finding in year one; the honest claim is narrower and stronger — when a regulator asks, the file exists.
+9. Month twelve: the function in numbers
+The number I am proudest of is not in the table: zero launches stopped dead. One was paused and redesigned (Section 7), two were re-scoped at intake, and the rest went ahead — most of them faster than they would have without a single front door, because owners stopped negotiating with five departments separately.
+10. What I would do differently
+Start the vendor contract sweep in month one, not month four. The fraud model's missing change-notice clause was the single largest uncontrolled risk I found, and it sat unremediated while I wrote policies. Contracts are controls; I sequenced them too late.
+Educate the board earlier. My first Risk Committee session was in May; the appetite debate would have been shorter — and the June escalation easier — if directors had heard the failure cases in February.
+Buy the evaluation tooling in year 1 after all. The secondee and I hand-built sampling and paired-testing harnesses that a modest tool would have given us in weeks. People before platform was right; people and no tooling was a false economy at the margin.
+Name the function's own risks earlier. For the first two quarters I was a single point of failure — every escalation, every forum paper, every board line ran through me. The analyst hire and the owners' clinic fixed it, but a deputy arrangement should have been in the month-one design, not discovered by workload.
+11. Year two, as I presented it
+EU AI Act readiness programme: two Wrenfield systems have EU-facing exposure; conformity evidence, registration and deployer-duty files complete ahead of the 2 August 2026 duties.
+ISO/IEC 42001 gap closure: move the function from 'defined' to 'managed' — internal audit of the management system itself, and a certification decision for the board by Q3.
+Second hire, as deferred: an evaluation specialist, because assurance demand is now the bottleneck the year-1 plan predicted.
+Model risk deepening: independent validation for the fraud and underwriting models, to a standard closer to banking practice than insurance habit.
+The through-line of the year, and of this piece: senior governance work is mostly not about individual systems. It is about building the conditions — appetite, ownership, evidence, rhythm, and the credibility to pause a launch and survive it — under which hundreds of system-level decisions get made well by other people. The systems work in the rest of my portfolio is how I learned what those conditions need to contain.
+Interview talking points
+'Tell me about building a function': mandate → discovery (14 systems, 5 known) → operating model and written stop authority → board-owned appetite → a budget negotiated honestly (£385k asked, £290k approved) → a roadmap that put interim controls before policies.
+'Tell me about a difficult stakeholder': the June declinature launch — paused on appetite and evidence, replaced with a measured pilot, and the data (94% accuracy on complex claims, 11 wrong letters) ended the argument. The sponsor became an ally.
+'How do you report to a board?': one page, five blocks, tolerances RAG-rated, and a decisions section — the board accepted a residual risk in Q3 because it was asked to, in writing, with a review date.
+'What is the difference between mid-level and senior governance?': mid-level governs systems; senior work builds the function — appetite, budget, people and credibility — that makes system-level governance happen without you in the room.
+System / use
+Tier
+State found
+Fraud scoring model (vendor)
+High
+No change-notice clause; no fairness testing ever run
+HR CV-screening tool
+High
+Unassessed; no candidate notice; no human review of rejections
+Underwriting support tool
+High
+In use 2 years; no validation records kept
+Customer claims chatbot
+Limited / High internal
+Live 8 months; no disclosure it was AI; no sampling of answers
+Claims document summarisation (GPAI)
+Medium
+Vendor terms allowed training on our documents
+Call transcription and summaries
+Medium
+Retention set to 'indefinite' by default
+Marketing copy generator
+Low
+Unapproved personal subscriptions, not a company contract
+Actuarial data assistant (pilot)
+Medium
+Pilot with production data and no assessment
+Decision
+Decides
+My role
+Approve a low / limited-tier use
+System owner
+Set the standard conditions; sample-check
+Approve a high-tier use
+AI Governance Forum
+Chair; present the evidence; hold the pen on conditions
+Pause a live system
+Me, under delegated authority
+Decide; CRO confirms continuation within 10 working days
+Accept a risk above appetite
+CRO / Risk Committee
+Advise in writing; record the acceptance and review date
+Approve a vendor with an AI component
+Procurement, on my sign-off
+Contract clauses are a condition of signature
+Sign off evaluation thresholds
+System owner
+Approve the method; thresholds frozen before testing
+Item
+Asked (£k)
+Approved (£k)
+Note
+People
+148 — two hires
+72 — one analyst
+Second hire deferred to year 2; I took a 6-month secondee from the testing team instead
+Governance platform
+55 — dedicated tool
+18 — configure existing GRC
+Accepted: the register matters, not the logo. Revisit in year 2
+External assurance & evaluation support
+95
+105
+Increased — the board preferred bought-in challenge in year 1
+AI literacy training programme
+45
+50
+Article 4 duty; all-staff module plus role-based depth
+Legal & regulatory advice
+30
+30
+AI Act readiness and contract remediation
+Contingency
+12
+15
+Held by me, reported quarterly
+Total
+385
+290
+Quarter
+Delivered
+Gate at quarter end
+Q1 — Find it
+Inventory of 14 systems with owners and tiers; interim controls on the two highest risks (human review of CV rejections; chatbot disclosure live); risk appetite approved
+CRO sign-off: estate known, worst risks contained
+Q2 — Build the rails
+Intake live with procurement enforcement; policy suite (AI policy, acceptable use, oversight procedure); vendor contract remediation started; AI literacy module launched
+Forum operating; first new uses through intake
+Q3 — Test and challenge
+Evaluation standard adopted; fraud model fairness testing (first ever); assurance reviews of 3 high-tier systems; incident playbook written and tabletop-tested
+Board pack shows first assurance opinions
+Q4 — Prove and plan
+Maturity assessment against ISO/IEC 42001 structure; EU AI Act readiness plan for August 2026 duties; year-2 plan and budget bid; annual report to Risk Committee
+Risk Committee accepts maturity rating and year-2 plan
+Measure
+January 2025
+December 2025
+AI systems known to the company
+5
+14 — all with named owners
+High-tier systems with current assessments
+0 of 4
+4 of 4
+Systems with a signed decision record
+0
+14
+Vendor contracts with change-notice and no-training clauses
+2 of 9
+8 of 9 (1 in legal, dated)
+New AI uses through intake (median triage)
+No route existed
+11 uses; 3 working days
+Assurance reviews completed
+0
+3 high-tier, opinions reported to the board
+AI incidents handled
+Not recorded
+3 — all contained, none reportable; playbook used twice
+Staff completing AI literacy training
+0%
+92%
+Governance conditions closed
+—
+17 of 19 (2 carried with owners and dates)

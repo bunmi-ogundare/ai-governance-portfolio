@@ -183,3 +183,17 @@ Not a plan — a report from live service. **HomeLine**, the housing chatbot of 
 - **Transparency** — the public transparency notice was updated on 10 October, before the report was finalised, recording the model change, the incident and the pause in plain English — because the duty runs to tenants first
 
 **This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
+
+## Thirteenth portfolio piece — Building an AI Governance Function from Zero
+
+**Read it as plain text here: [building-ai-governance-function.txt](building-ai-governance-function.txt) — the full case, written out in plain text. PDF and Word versions are also in this repo: `building-ai-governance-function.pdf` (10 pages), `building-ai-governance-function.docx`.**
+
+The senior-level piece: not governing one system, but building the function that governs all of them. I join fictional **Wrenfield Insurance Group** (about 2,600 staff) as its first Data and AI Governance and Compliance Manager in January 2025, reporting to the Chief Risk Officer with a line to the board Risk Committee — and build the function over twelve months.
+
+- **Discovery** — 14 AI systems found, only 5 known to IT, 6 with no owner; three live risks contained in week two, before any framework existed (human review of CV-screen rejections, chatbot AI disclosure, a vendor training clause restricted)
+- **Operating model and appetite** — a second-line function, an AI Governance Forum with written decision rights, stop authority delegated in writing, and five board-approved risk appetite statements, each with a tolerance metric
+- **Budget and people** — £385k asked, £290k approved, with the trade-offs recorded honestly: people before platform, a secondee from the testing team, one analyst hired in September
+- **The hard moment** — an automated claim-declinature launch paused under stop authority in June and replaced with a measured pilot; the pilot's data (94% accuracy on complex claims, 11 letters that would have been wrong) settled the argument, and the sponsor withdrew the proposal himself
+- **Proof** — the fraud model's postcode-proxy fairness finding (flagged at 2.3× the normal rate, retrained to 1.2), month-12 metrics, Internal Audit's review of the function itself, and the year-2 plan (AI Act readiness, ISO/IEC 42001)
+
+**This is portfolio work, not work done for a real employer.** All companies, people, figures and results are fictional. It is not legal advice.
